@@ -1,0 +1,1489 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AEBRYTS «Fallen» — 2026.12.01 Release Drafts</title>
+  <meta name="description" content="AEBRYTS «Fallen» (2026.12.01) 발매 당일 공개용 X · Instagram 공지 초안 미리보기" />
+  <link rel="icon" type="image/png" href="assets/aebryts-dark-avatar.png" />
+  <link rel="apple-touch-icon" href="assets/aebryts-dark-avatar.png" />
+  <meta property="og:title" content="AEBRYTS «Fallen» — 2026.12.01 Release Drafts" />
+  <meta property="og:description" content="발매 당일 공개용 공지 초안 3종 (X · Instagram @aebryts · Instagram @frostlune.aebryts)" />
+  <meta property="og:image" content="assets/fallen-banner.png" />
+  <script>
+    /* 테마 복원: 페이지가 그려지기 전에 적용해 깜박임을 막는다 (기본: dark) */
+    (function () {
+      try {
+        var t = localStorage.getItem('aebryts_theme');
+        document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --accent: #ff007a;
+      --accent-2: #7c5cff;
+      --accent-glow: rgba(255, 0, 122, 0.28);
+      --ok: #3ddc97;
+      --warn: #ff5470;
+      --radius: 18px;
+      --transition: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* ---------- W/D 테마 ---------- */
+    html[data-theme="dark"] {
+      --bg: #06060a;
+      --surface: #0c0d13;
+      --surface-2: #12131b;
+      --sns: #000000;
+      --sns-2: #0a0a0a;
+      --sns-text: #e7e9ea;
+      --sns-name: #ffffff;
+      --sns-muted: #71767b;
+      --sns-muted-2: #4c5057;
+      --sns-ig-text: #f5f5f5;
+      --sns-ig-muted: #a8a8a8;
+      --sns-tag: #ff6fae;
+      --sns-tag-ig: #8fb8ff;
+      --sns-url: #9db7ff;
+      --sns-border: rgba(255, 255, 255, 0.14);
+      --sns-divider: rgba(255, 255, 255, 0.08);
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --text: #f4f5f9;
+      --muted: #9aa0b4;
+      --muted-2: #6b7186;
+      --soft: rgba(255, 255, 255, 0.05);
+      --soft-2: rgba(255, 255, 255, 0.035);
+      --soft-3: rgba(255, 255, 255, 0.07);
+      --code-bg: rgba(255, 255, 255, 0.05);
+      --cl-hover: rgba(255, 255, 255, 0.035);
+      --back-bg: rgba(255, 255, 255, 0.03);
+      --accent-wash: rgba(255, 0, 122, 0.1);
+      --accent-wash-strong: rgba(255, 0, 122, 0.14);
+      --chip-accent-fg: #ffd0e6;
+      --release-bg: linear-gradient(160deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.012));
+      --bio-link-fg: #8fb8ff;
+      --bio-link-border: rgba(143, 184, 255, 0.35);
+      --bio-link-bg: rgba(143, 184, 255, 0.08);
+      --toast-bg: #14161f;
+      --shadow-sns: 0 18px 44px rgba(0, 0, 0, 0.45);
+      --shadow-toast: 0 14px 40px rgba(0, 0, 0, 0.55);
+    }
+
+    html[data-theme="light"] {
+      --bg: #f4f5f9;
+      --surface: #ffffff;
+      --surface-2: #eef0f6;
+      --sns: #ffffff;
+      --sns-2: #f5f7fb;
+      --sns-text: #0f1419;
+      --sns-name: #0d1021;
+      --sns-muted: #536471;
+      --sns-muted-2: #7a8694;
+      --sns-ig-text: #14161a;
+      --sns-ig-muted: #667085;
+      --sns-tag: #c81e6b;
+      --sns-tag-ig: #1d4ed8;
+      --sns-url: #1d4ed8;
+      --sns-border: rgba(15, 18, 34, 0.12);
+      --sns-divider: rgba(15, 18, 34, 0.08);
+      --border: rgba(15, 18, 34, 0.1);
+      --border-strong: rgba(15, 18, 34, 0.18);
+      --text: #0d1021;
+      --muted: #5a6178;
+      --muted-2: #7c829a;
+      --soft: rgba(15, 18, 34, 0.04);
+      --soft-2: rgba(15, 18, 34, 0.03);
+      --soft-3: rgba(15, 18, 34, 0.06);
+      --code-bg: rgba(15, 18, 34, 0.05);
+      --cl-hover: rgba(15, 18, 34, 0.035);
+      --back-bg: rgba(15, 18, 34, 0.03);
+      --accent-wash: rgba(255, 0, 122, 0.08);
+      --accent-wash-strong: rgba(255, 0, 122, 0.1);
+      --chip-accent-fg: #c81e6b;
+      --release-bg: linear-gradient(160deg, rgba(15, 18, 34, 0.035), rgba(15, 18, 34, 0.012));
+      --bio-link-fg: #1d4ed8;
+      --bio-link-border: rgba(29, 78, 216, 0.3);
+      --bio-link-bg: rgba(29, 78, 216, 0.07);
+      --toast-bg: #ffffff;
+      --shadow-sns: 0 14px 34px rgba(13, 16, 33, 0.1);
+      --shadow-toast: 0 14px 40px rgba(13, 16, 33, 0.18);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", Roboto, "Hiragino Sans", "Noto Sans JP", sans-serif;
+      color: var(--text);
+      line-height: 1.62;
+      background:
+        radial-gradient(900px 520px at 88% -8%, rgba(255, 0, 122, 0.16), transparent 62%),
+        radial-gradient(760px 520px at -12% 18%, rgba(124, 92, 255, 0.14), transparent 62%),
+        radial-gradient(1100px 600px at 50% 118%, rgba(255, 0, 122, 0.08), transparent 65%),
+        var(--bg);
+      background-attachment: fixed;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      transition: color var(--transition);
+    }
+
+    html[data-theme="light"] body {
+      background:
+        radial-gradient(900px 520px at 88% -8%, rgba(255, 0, 122, 0.07), transparent 62%),
+        radial-gradient(760px 520px at -12% 18%, rgba(124, 92, 255, 0.07), transparent 62%),
+        radial-gradient(1100px 600px at 50% 118%, rgba(255, 0, 122, 0.04), transparent 65%),
+        var(--bg);
+      background-attachment: fixed;
+    }
+
+    .wrap {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 28px 22px 96px;
+    }
+
+    /* ---------- Masthead ---------- */
+    .masthead {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 18px;
+      padding-bottom: 26px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .head-tools {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .mode-switch {
+      display: inline-flex;
+      background: var(--soft);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      gap: 4px;
+      transition: background var(--transition), border-color var(--transition);
+    }
+
+    .mode-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .mode-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 4px 16px var(--accent-glow);
+    }
+
+    .mode-btn:not(.active):hover { color: var(--text); }
+
+    .back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      background: var(--back-bg);
+      padding: 8px 14px;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .back:hover { color: var(--text); border-color: var(--accent); }
+
+    .mast-title { flex: 1 1 420px; min-width: 0; }
+
+    .eyebrow {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      font-size: clamp(20px, 3.4vw, 30px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    h1 .quot { color: var(--text); }
+
+    .mast-title p {
+      margin-top: 8px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .mast-title p b { color: var(--text); font-weight: 700; }
+
+    .draft-badge {
+      align-self: center;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      color: var(--accent);
+      border: 1px solid rgba(255, 0, 122, 0.42);
+      background: var(--accent-wash);
+      padding: 8px 14px;
+      border-radius: 999px;
+    }
+
+    /* ---------- Release strip ---------- */
+    .release {
+      display: grid;
+      grid-template-columns: 104px 1fr;
+      gap: 20px;
+      align-items: center;
+      margin: 26px 0 8px;
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--release-bg);
+      transition: background var(--transition), border-color var(--transition);
+    }
+
+    .release-cover {
+      width: 104px;
+      height: 104px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 1px solid var(--border-strong);
+      display: block;
+    }
+
+    .release-body { min-width: 0; }
+
+    .release-body .rel-top {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+
+    .release-body h2 { font-size: 19px; font-weight: 800; letter-spacing: -0.01em; }
+
+    .rel-date {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.04em;
+    }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    .chip {
+      font-size: 11.5px;
+      color: var(--muted);
+      background: var(--soft);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .chip.accent { color: var(--chip-accent-fg); border-color: rgba(255, 0, 122, 0.35); background: var(--accent-wash-strong); }
+
+    .rel-link {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: var(--muted);
+      text-decoration: none;
+      border-bottom: 1px dashed var(--border-strong);
+      word-break: break-all;
+    }
+
+    .rel-link:hover { color: var(--accent); border-color: var(--accent); }
+
+    /* ---------- Channel sections ---------- */
+    .channel { margin-top: 46px; }
+
+    .ch-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 20px;
+    }
+
+    .ch-ico {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      flex: 0 0 auto;
+    }
+
+    .ch-ico svg { width: 17px; height: 17px; }
+
+    .ch-title { display: flex; align-items: baseline; gap: 9px; flex-wrap: wrap; }
+
+    .ch-title h2 { font-size: 17px; font-weight: 800; letter-spacing: -0.01em; }
+
+    .ch-title .handle { font-size: 12.5px; color: var(--muted); }
+
+    .ch-note { margin-left: auto; font-size: 12px; color: var(--muted-2); }
+
+    /* ---------- Draft block ---------- */
+    .draft {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 330px;
+      gap: 20px;
+      align-items: start;
+      margin-bottom: 22px;
+    }
+
+    .draft + .draft { margin-top: 4px; }
+
+    /* SNS preview shells */
+    .sns {
+      background: var(--sns);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 16px 18px 13px;
+      box-shadow: var(--shadow-sns);
+      min-width: 0;
+      transition: background var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .sns-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: var(--sns);
+      border: 1px solid var(--sns-border);
+      flex: 0 0 auto;
+    }
+
+    .sns-id { min-width: 0; line-height: 1.3; }
+
+    .sns-name {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--sns-name);
+    }
+
+    .sns-handle { font-size: 13px; color: var(--sns-muted); }
+
+    .sns-mark { margin-left: auto; opacity: 0.85; }
+    .sns-mark svg { width: 19px; height: 19px; fill: var(--sns-text); }
+
+    .post-text {
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--sns-text);
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+    }
+
+    .post-text .tag { color: var(--sns-tag); }
+    .post-text .url { color: var(--sns-url); }
+
+    /* X link card */
+    .linkcard {
+      margin-top: 12px;
+      border: 1px solid var(--sns-border);
+      border-radius: 14px;
+      overflow: hidden;
+      background: var(--sns-2);
+    }
+
+    .linkcard img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1.91 / 1;
+      object-fit: cover;
+    }
+
+    .linkcard .lc-body { padding: 9px 12px 11px; }
+    .linkcard .lc-domain { font-size: 12px; color: var(--sns-muted); }
+    .linkcard .lc-title { font-size: 13.5px; font-weight: 600; color: var(--sns-text); }
+    .linkcard .lc-desc { font-size: 12.5px; color: var(--sns-muted); }
+
+    .sns-actions {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--sns-divider);
+      color: var(--sns-muted);
+    }
+
+    .sns-actions svg { width: 17px; height: 17px; display: block; }
+
+    .sns-label {
+      margin-top: 10px;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      color: var(--sns-muted-2);
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    /* Instagram specifics */
+    .ig .sns-head { margin-bottom: 12px; }
+
+    .ig-img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 4px;
+      background: var(--sns-2);
+    }
+
+    .ig-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 10px 0 6px;
+      color: var(--sns-ig-text);
+    }
+
+    .ig-actions svg { width: 22px; height: 22px; }
+    .ig-actions .save { margin-left: auto; }
+
+    .ig-caption { font-size: 14px; line-height: 1.5; color: var(--sns-ig-text); }
+    .ig-caption .ig-user { font-weight: 700; margin-right: 3px; }
+    .ig-caption .post-text { font-size: 14px; }
+    .ig-caption .post-text .tag { color: var(--sns-tag-ig); }
+
+    .ig-meta { font-size: 12.5px; color: var(--sns-ig-muted); margin-top: 8px; }
+
+    .ig-profilebar {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      padding: 4px 2px 2px;
+      margin-bottom: 14px;
+    }
+
+    .ig-profilebar .avatar { width: 64px; height: 64px; border: 2px solid rgba(255, 0, 122, 0.65); }
+    .ig-profilebar .pb-name { font-size: 16px; font-weight: 700; color: var(--sns-name); }
+    .ig-profilebar .pb-sub { font-size: 12.5px; color: var(--sns-ig-muted); }
+
+    .bio-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 6px;
+      font-size: 12px;
+      color: var(--bio-link-fg);
+      text-decoration: none;
+      border: 1px solid var(--bio-link-border);
+      border-radius: 999px;
+      padding: 3px 10px;
+      background: var(--bio-link-bg);
+    }
+
+    /* ---------- Draft panel ---------- */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 16px 15px;
+      position: sticky;
+      top: 16px;
+    }
+
+    .panel-top {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+
+    .draft-label {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--text);
+      background: var(--soft-3);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .draft-label.primary { color: var(--chip-accent-fg); background: var(--accent-wash-strong); border-color: rgba(255, 0, 122, 0.4); }
+
+    .panel-flag { margin-left: auto; font-size: 11px; color: var(--muted-2); letter-spacing: 0.08em; }
+
+    .meter { margin-bottom: 12px; }
+
+    .meter-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+
+    .meter-head b { color: var(--text); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+
+    .meter-head b.over { color: var(--warn); }
+
+    .bar {
+      height: 5px;
+      border-radius: 999px;
+      background: var(--soft-3);
+      overflow: hidden;
+    }
+
+    .bar i {
+      display: block;
+      height: 100%;
+      width: 0;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      transition: width 0.4s ease;
+    }
+
+    .bar i.over { background: linear-gradient(90deg, #ff5470, #ff8a5c); }
+
+    .copy-btn {
+      width: 100%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #fff;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      padding: 11px 14px;
+      border-radius: 11px;
+      cursor: pointer;
+      transition: transform 0.16s ease, box-shadow 0.2s ease, background 0.2s ease;
+      box-shadow: 0 8px 22px var(--accent-glow);
+    }
+
+    .copy-btn:hover { transform: translateY(-1px); box-shadow: 0 10px 28px rgba(255, 0, 122, 0.4); }
+    .copy-btn:active { transform: translateY(0); }
+    .copy-btn.done { background: var(--ok); border-color: var(--ok); box-shadow: none; color: #04140d; }
+    .copy-btn svg { width: 15px; height: 15px; }
+
+    .panel-note {
+      margin-top: 10px;
+      font-size: 11.5px;
+      line-height: 1.55;
+      color: var(--muted-2);
+    }
+
+    .panel-note code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 11px;
+      color: var(--muted);
+      background: var(--code-bg);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+
+    /* ---------- Banner preview (X profile) ---------- */
+    .x-profile {
+      margin-bottom: 22px;
+      max-width: 680px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      overflow: hidden;
+      background: var(--sns);
+      transition: background var(--transition), border-color var(--transition);
+    }
+
+    .x-profile .banner {
+      display: block;
+      width: 100%;
+      aspect-ratio: 3 / 1;
+      object-fit: cover;
+    }
+
+    .x-profile .pf-row {
+      display: flex;
+      align-items: flex-end;
+      gap: 14px;
+      padding: 0 18px 14px;
+      margin-top: -34px;
+    }
+
+    .x-profile .avatar { width: 76px; height: 76px; border: 3px solid var(--sns); }
+
+    .x-profile .pf-info { padding-bottom: 2px; min-width: 0; }
+    .x-profile .pf-name { font-size: 16px; font-weight: 800; color: var(--sns-name); line-height: 1.2; }
+    .x-profile .pf-handle { font-size: 12.5px; color: var(--sns-muted); }
+    .x-profile .pf-bio { padding: 0 18px 16px; font-size: 13.5px; color: var(--sns-text); white-space: pre-wrap; }
+    .x-profile .pf-tag {
+      text-align: right;
+      padding: 0 18px 12px;
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      color: var(--sns-muted-2);
+    }
+
+    /* ---------- Checklist ---------- */
+    .checklist {
+      margin-top: 46px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 22px 18px;
+    }
+
+    .cl-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+
+    .cl-head h2 { font-size: 17px; font-weight: 800; }
+    .cl-progress { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+    .cl-sub { font-size: 12.5px; color: var(--muted-2); margin-bottom: 14px; }
+
+    .cl-list { list-style: none; display: grid; gap: 2px; }
+
+    .cl-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      padding: 10px 10px;
+      border-radius: 11px;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.18s ease, border-color 0.18s ease;
+    }
+
+    .cl-item:hover { background: var(--cl-hover); border-color: var(--border); }
+
+    .cl-box {
+      flex: 0 0 auto;
+      width: 19px;
+      height: 19px;
+      margin-top: 2px;
+      border-radius: 6px;
+      border: 1.5px solid var(--border-strong);
+      display: grid;
+      place-items: center;
+      transition: all 0.18s ease;
+    }
+
+    .cl-box svg { width: 12px; height: 12px; opacity: 0; transition: opacity 0.15s ease; }
+
+    .cl-item.on .cl-box { background: var(--accent); border-color: var(--accent); }
+    .cl-item.on .cl-box svg { opacity: 1; }
+
+    .cl-body { min-width: 0; }
+    .cl-text { font-size: 13.5px; color: var(--text); }
+    .cl-item.on .cl-text { color: var(--muted-2); text-decoration: line-through; }
+    .cl-hint { font-size: 11.5px; color: var(--muted-2); margin-top: 2px; }
+    .cl-item.on .cl-hint { opacity: 0.6; }
+
+    .cl-when {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--muted-2);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 1px 7px;
+      margin-right: 6px;
+      white-space: nowrap;
+    }
+
+    .cl-when.now { color: var(--chip-accent-fg); border-color: rgba(255, 0, 122, 0.35); }
+
+    /* ---------- Footer ---------- */
+    .foot {
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--muted-2);
+    }
+
+    .foot a { color: var(--muted); text-decoration: none; border-bottom: 1px dashed var(--border-strong); }
+    .foot a:hover { color: var(--accent); }
+
+    /* ---------- Toast ---------- */
+    #toast {
+      position: fixed;
+      left: 50%;
+      bottom: 26px;
+      transform: translate(-50%, 16px);
+      background: var(--toast-bg);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 11px 18px;
+      border-radius: 999px;
+      box-shadow: var(--shadow-toast);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      z-index: 50;
+      max-width: calc(100vw - 32px);
+      text-align: center;
+    }
+
+    #toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+    #copy-fallback {
+      position: fixed;
+      left: -9999px;
+      top: 0;
+      width: 10px;
+      height: 10px;
+      opacity: 0;
+      border: 0;
+      padding: 0;
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 900px) {
+      .draft { grid-template-columns: 1fr; }
+      .panel { position: static; }
+      .ch-note { margin-left: 0; width: 100%; }
+    }
+
+    @media (max-width: 620px) {
+      .wrap { padding: 20px 15px 80px; }
+      .release { grid-template-columns: 74px 1fr; gap: 14px; padding: 14px; align-items: start; }
+      .release-cover { width: 74px; height: 74px; }
+      .release-body h2 { font-size: 17px; }
+      .sns { padding: 14px 14px 11px; }
+      .post-text { font-size: 14px; }
+      .ig-caption .post-text { font-size: 13.5px; }
+      .sns-actions { gap: 24px; }
+      .x-profile .pf-row { margin-top: -28px; }
+      .x-profile .avatar { width: 62px; height: 62px; }
+      .cl-item { padding: 9px 6px; }
+      .draft-badge { align-self: flex-start; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <div class="head-tools">
+        <a class="back" href="index.html">← Brand Kit</a>
+        <div class="mode-switch" role="group" aria-label="테마 전환">
+          <button class="mode-btn" id="btn-light" type="button">☀️ White</button>
+          <button class="mode-btn" id="btn-dark" type="button">🌙 Dark</button>
+        </div>
+      </div>
+      <div class="mast-title">
+        <span class="eyebrow">AEBRYTS · Frostlune</span>
+        <h1>AEBRYTS «Fallen» — 2026.12.01 Release Drafts</h1>
+        <p>12월 1일 00:00(KST) 발매 당일 공개용 공지 초안 3종 · v1 · <b>아직 게시 전</b></p>
+      </div>
+      <span class="draft-badge">DRAFT</span>
+    </header>
+
+    <section class="release" aria-label="발매 정보">
+      <img class="release-cover" src="assets/fallen-cover.png" alt="AEBRYTS «Fallen» 앨범 커버" />
+      <div class="release-body">
+        <div class="rel-top">
+          <h2>«Fallen»</h2>
+          <span class="rel-date">2026.12.01 00:00 KST</span>
+        </div>
+        <div class="chips">
+          <span class="chip accent">Debut Single</span>
+          <span class="chip">Japanese Vocal</span>
+          <span class="chip">148 BPM</span>
+          <span class="chip">3:30</span>
+          <span class="chip">Electronic / Progressive House</span>
+          <span class="chip">J-Pop</span>
+          <span class="chip">Frostlune</span>
+        </div>
+        <a class="rel-link" href="https://distrokid.com/hyperfollow/aebryts/fallen" target="_blank" rel="noopener">https://distrokid.com/hyperfollow/aebryts/fallen</a>
+      </div>
+    </section>
+
+    <!-- ================= X ================= -->
+    <section class="channel" id="x">
+      <div class="ch-head">
+        <span class="ch-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg>
+        </span>
+        <div class="ch-title">
+          <h2>X</h2>
+          <span class="handle">@AEBRYTS_artist</span>
+        </div>
+        <span class="ch-note">영문 기본안 + 한글·일문 서브안 · 280자(X 가중치) 이내</span>
+      </div>
+
+      <div class="x-profile" aria-label="X 프로필 배너 미리보기">
+        <img class="banner" src="assets/fallen-banner.png" alt="AEBRYTS «Fallen» 배너" />
+        <div class="pf-row">
+          <img class="avatar" src="assets/aebryts-dark-avatar.png" alt="AEBRYTS 프로필 이미지" />
+          <div class="pf-info">
+            <div class="pf-name">AEBRYTS</div>
+            <div class="pf-handle">@AEBRYTS_artist</div>
+          </div>
+        </div>
+        <div class="pf-bio">A dark, cinematic metal &amp; progressive EDM project driven by synthwave.
+Debut single «Fallen» — Dec 1, 2026 | Frostlune</div>
+        <div class="pf-tag">프로필 배너 · fallen-banner.png (3:1) / 아바타 · aebryts-dark-avatar.png</div>
+      </div>
+
+      <!-- X · EN -->
+      <div class="draft">
+        <div class="sns x" aria-label="X 게시 미리보기 — 영문 기본안">
+          <div class="sns-head">
+            <img class="avatar" src="assets/aebryts-dark-avatar.png" alt="AEBRYTS 프로필 이미지" />
+            <div class="sns-id">
+              <div class="sns-name">AEBRYTS</div>
+              <div class="sns-handle">@AEBRYTS_artist</div>
+            </div>
+            <span class="sns-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg>
+            </span>
+          </div>
+          <p class="post-text" data-draft="x-en"></p>
+          <div class="linkcard">
+            <img src="assets/fallen-banner.png" alt="«Fallen» 링크 카드 이미지" />
+            <div class="lc-body">
+              <div class="lc-domain">distrokid.com</div>
+              <div class="lc-title">Fallen by AEBRYTS</div>
+              <div class="lc-desc">Available on December 1, 2026</div>
+            </div>
+          </div>
+          <div class="sns-actions" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H8l-5 3v-4.7A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M17 3l4 4-4 4"/><path d="M21 7H8a4 4 0 0 0-4 4v1"/><path d="M7 21l-4-4 4-4"/><path d="M3 17h13a4 4 0 0 0 4-4v-1"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20.5S4.5 16 4.5 10.5A4.5 4.5 0 0 1 12 7.4a4.5 4.5 0 0 1 7.5 3.1C19.5 16 12 20.5 12 20.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20V11"/><path d="M9 20V4"/><path d="M14 20v-6"/><path d="M19 20V8"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 16V4"/><path d="M8 8l4-4 4 4"/><path d="M5 20h14"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 4h12v17l-6-4-6 4Z"/></svg>
+          </div>
+          <div class="sns-label"><span>X 게시 화면 미리보기</span><span>12:00 AM · Dec 1, 2026</span></div>
+        </div>
+
+        <aside class="panel">
+          <div class="panel-top">
+            <span class="draft-label primary">EN · 기본안</span>
+            <span class="panel-flag">X</span>
+          </div>
+          <div class="meter">
+            <div class="meter-head"><span>X 가중치</span><span><b data-count="x-en">—</b> / 280</span></div>
+            <div class="bar"><i data-bar="x-en" data-max="280"></i></div>
+          </div>
+          <button class="copy-btn" type="button" data-copy="x-en">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 6.5V5.5A2.5 2.5 0 0 0 12.5 3H5.5A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15H6.5"/></svg>
+            초안 복사
+          </button>
+          <p class="panel-note">첫 게시 후 프로필 상단에 <b>고정</b>. 링크 1개는 23자로 계산되는 X 기준 가중치입니다. 첨부: <code>fallen-banner.png</code></p>
+        </aside>
+      </div>
+
+      <!-- X · KO -->
+      <div class="draft">
+        <div class="sns x" aria-label="X 게시 미리보기 — 한글 서브안">
+          <div class="sns-head">
+            <img class="avatar" src="assets/aebryts-dark-avatar.png" alt="AEBRYTS 프로필 이미지" />
+            <div class="sns-id">
+              <div class="sns-name">AEBRYTS</div>
+              <div class="sns-handle">@AEBRYTS_artist</div>
+            </div>
+            <span class="sns-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg>
+            </span>
+          </div>
+          <p class="post-text" data-draft="x-ko"></p>
+          <div class="linkcard">
+            <img src="assets/fallen-banner.png" alt="«Fallen» 링크 카드 이미지" />
+            <div class="lc-body">
+              <div class="lc-domain">distrokid.com</div>
+              <div class="lc-title">Fallen by AEBRYTS</div>
+              <div class="lc-desc">Available on December 1, 2026</div>
+            </div>
+          </div>
+          <div class="sns-actions" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H8l-5 3v-4.7A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M17 3l4 4-4 4"/><path d="M21 7H8a4 4 0 0 0-4 4v1"/><path d="M7 21l-4-4 4-4"/><path d="M3 17h13a4 4 0 0 0 4-4v-1"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20.5S4.5 16 4.5 10.5A4.5 4.5 0 0 1 12 7.4a4.5 4.5 0 0 1 7.5 3.1C19.5 16 12 20.5 12 20.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20V11"/><path d="M9 20V4"/><path d="M14 20v-6"/><path d="M19 20V8"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 16V4"/><path d="M8 8l4-4 4 4"/><path d="M5 20h14"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 4h12v17l-6-4-6 4Z"/></svg>
+          </div>
+          <div class="sns-label"><span>X 게시 화면 미리보기</span><span>12:00 AM · Dec 1, 2026</span></div>
+        </div>
+
+        <aside class="panel">
+          <div class="panel-top">
+            <span class="draft-label">KO · 서브안</span>
+            <span class="panel-flag">X</span>
+          </div>
+          <div class="meter">
+            <div class="meter-head"><span>X 가중치</span><span><b data-count="x-ko">—</b> / 280</span></div>
+            <div class="bar"><i data-bar="x-ko" data-max="280"></i></div>
+          </div>
+          <button class="copy-btn" type="button" data-copy="x-ko">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 6.5V5.5A2.5 2.5 0 0 0 12.5 3H5.5A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15H6.5"/></svg>
+            초안 복사
+          </button>
+          <p class="panel-note">영문 기본안 아래 <b>리플라이</b>로 이어 게시. 한국어는 한 글자가 2로 계산됩니다.</p>
+        </aside>
+      </div>
+
+      <!-- X · JP -->
+      <div class="draft">
+        <div class="sns x" aria-label="X 게시 미리보기 — 일문 서브안">
+          <div class="sns-head">
+            <img class="avatar" src="assets/aebryts-dark-avatar.png" alt="AEBRYTS 프로필 이미지" />
+            <div class="sns-id">
+              <div class="sns-name">AEBRYTS</div>
+              <div class="sns-handle">@AEBRYTS_artist</div>
+            </div>
+            <span class="sns-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117l11.966 15.644Z"/></svg>
+            </span>
+          </div>
+          <p class="post-text" data-draft="x-jp"></p>
+          <div class="linkcard">
+            <img src="assets/fallen-banner.png" alt="«Fallen» 링크 카드 이미지" />
+            <div class="lc-body">
+              <div class="lc-domain">distrokid.com</div>
+              <div class="lc-title">Fallen by AEBRYTS</div>
+              <div class="lc-desc">Available on December 1, 2026</div>
+            </div>
+          </div>
+          <div class="sns-actions" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H8l-5 3v-4.7A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M17 3l4 4-4 4"/><path d="M21 7H8a4 4 0 0 0-4 4v1"/><path d="M7 21l-4-4 4-4"/><path d="M3 17h13a4 4 0 0 0 4-4v-1"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20.5S4.5 16 4.5 10.5A4.5 4.5 0 0 1 12 7.4a4.5 4.5 0 0 1 7.5 3.1C19.5 16 12 20.5 12 20.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 20V11"/><path d="M9 20V4"/><path d="M14 20v-6"/><path d="M19 20V8"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 16V4"/><path d="M8 8l4-4 4 4"/><path d="M5 20h14"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 4h12v17l-6-4-6 4Z"/></svg>
+          </div>
+          <div class="sns-label"><span>X 게시 화면 미리보기</span><span>12:00 AM · Dec 1, 2026</span></div>
+        </div>
+
+        <aside class="panel">
+          <div class="panel-top">
+            <span class="draft-label">JP · 서브안</span>
+            <span class="panel-flag">X</span>
+          </div>
+          <div class="meter">
+            <div class="meter-head"><span>X 가중치</span><span><b data-count="x-jp">—</b> / 280</span></div>
+            <div class="bar"><i data-bar="x-jp" data-max="280"></i></div>
+          </div>
+          <button class="copy-btn" type="button" data-copy="x-jp">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 6.5V5.5A2.5 2.5 0 0 0 12.5 3H5.5A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15H6.5"/></svg>
+            초안 복사
+          </button>
+          <p class="panel-note">일본어 팬층 대상 서브안. 일본어·한국어는 한 글자가 2로 계산됩니다.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= Instagram · Artist ================= -->
+    <section class="channel" id="ig-artist">
+      <div class="ch-head">
+        <span class="ch-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <div class="ch-title">
+          <h2>Instagram</h2>
+          <span class="handle">@aebryts · 아티스트 공식 발매 피드</span>
+        </div>
+        <span class="ch-note">2,200자 이내 · 링크는 프로필 바이오 안내</span>
+      </div>
+
+      <div class="draft">
+        <div class="sns ig" aria-label="Instagram 피드 미리보기 — @aebryts">
+          <div class="sns-head">
+            <img class="avatar" src="assets/aebryts-dark-avatar.png" alt="AEBRYTS 프로필 이미지" />
+            <div class="sns-id">
+              <div class="sns-name">aebryts</div>
+              <div class="sns-handle">Original audio · AEBRYTS</div>
+            </div>
+            <span class="sns-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>
+            </span>
+          </div>
+          <img class="ig-img" src="assets/fallen-cover.png" alt="«Fallen» 앨범 커버 (1:1)" />
+          <div class="ig-actions" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20.5S4.5 16 4.5 10.5A4.5 4.5 0 0 1 12 7.4a4.5 4.5 0 0 1 7.5 3.1C19.5 16 12 20.5 12 20.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H8l-5 3v-4.7A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21.5 2.5 10.8 13.2"/><path d="M21.5 2.5l-6.8 19-3.9-8.3-8.3-3.9Z"/></svg>
+            <svg class="save" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3.5h12v17l-6-4.2-6 4.2Z"/></svg>
+          </div>
+          <div class="ig-caption">
+            <span class="ig-user">aebryts</span> <span class="post-text" data-draft="ig-artist"></span>
+          </div>
+          <div class="ig-meta">댓글 달기…</div>
+        </div>
+
+        <aside class="panel">
+          <div class="panel-top">
+            <span class="draft-label primary">피드 캡션</span>
+            <span class="panel-flag">IG</span>
+          </div>
+          <div class="meter">
+            <div class="meter-head"><span>글자 수</span><span><b data-count="ig-artist">—</b> / 2,200</span></div>
+            <div class="bar"><i data-bar="ig-artist" data-max="2200"></i></div>
+          </div>
+          <div class="meter">
+            <div class="meter-head"><span>해시태그</span><span><b data-tags="ig-artist">—</b> / 30</span></div>
+            <div class="bar"><i data-tagsbar="ig-artist" data-max="30"></i></div>
+          </div>
+          <button class="copy-btn" type="button" data-copy="ig-artist">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 6.5V5.5A2.5 2.5 0 0 0 12.5 3H5.5A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15H6.5"/></svg>
+            캡션 복사
+          </button>
+          <p class="panel-note">이미지: <code>fallen-cover.png</code> (1:1). 캡션에는 링크를 넣지 않고, 게시 직후 <b>첫 댓글</b>에 HyperFollow 링크를 남깁니다. 프로필 링크 제목은 <code>Out Now</code>로.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= Instagram · Label ================= -->
+    <section class="channel" id="ig-label">
+      <div class="ch-head">
+        <span class="ch-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <div class="ch-title">
+          <h2>Instagram</h2>
+          <span class="handle">@frostlune.aebryts · 레이블 서포트 피드</span>
+        </div>
+        <span class="ch-note">Frostlune의 첫 싱글 발매 발표 · 2,200자 이내</span>
+      </div>
+
+      <div class="draft">
+        <div class="sns ig" aria-label="Instagram 피드 미리보기 — @frostlune.aebryts">
+          <div class="ig-profilebar">
+            <img class="avatar" src="assets/frostlune-dark.jpg" alt="Frostlune 프로필 이미지" />
+            <div>
+              <div class="pb-name">frostlune.aebryts</div>
+              <div class="pb-sub">Frostlune — Synthwave Records</div>
+              <a class="bio-link" href="https://distrokid.com/hyperfollow/aebryts/fallen" target="_blank" rel="noopener">🔗 Out Now · Fallen</a>
+            </div>
+          </div>
+          <div class="sns-head">
+            <img class="avatar" src="assets/frostlune-dark.jpg" alt="Frostlune 프로필 이미지" />
+            <div class="sns-id">
+              <div class="sns-name">frostlune.aebryts</div>
+              <div class="sns-handle">Original audio · Frostlune</div>
+            </div>
+            <span class="sns-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>
+            </span>
+          </div>
+          <img class="ig-img" src="assets/fallen-cover.png" alt="«Fallen» 앨범 커버 (1:1)" />
+          <div class="ig-actions" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20.5S4.5 16 4.5 10.5A4.5 4.5 0 0 1 12 7.4a4.5 4.5 0 0 1 7.5 3.1C19.5 16 12 20.5 12 20.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H8l-5 3v-4.7A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21.5 2.5 10.8 13.2"/><path d="M21.5 2.5l-6.8 19-3.9-8.3-8.3-3.9Z"/></svg>
+            <svg class="save" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3.5h12v17l-6-4.2-6 4.2Z"/></svg>
+          </div>
+          <div class="ig-caption">
+            <span class="ig-user">frostlune.aebryts</span> <span class="post-text" data-draft="ig-label"></span>
+          </div>
+          <div class="ig-meta">댓글 달기…</div>
+        </div>
+
+        <aside class="panel">
+          <div class="panel-top">
+            <span class="draft-label">레이블 피드</span>
+            <span class="panel-flag">IG</span>
+          </div>
+          <div class="meter">
+            <div class="meter-head"><span>글자 수</span><span><b data-count="ig-label">—</b> / 2,200</span></div>
+            <div class="bar"><i data-bar="ig-label" data-max="2200"></i></div>
+          </div>
+          <div class="meter">
+            <div class="meter-head"><span>해시태그</span><span><b data-tags="ig-label">—</b> / 30</span></div>
+            <div class="bar"><i data-tagsbar="ig-label" data-max="30"></i></div>
+          </div>
+          <button class="copy-btn" type="button" data-copy="ig-label">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M15 6.5V5.5A2.5 2.5 0 0 0 12.5 3H5.5A2.5 2.5 0 0 0 3 5.5v7A2.5 2.5 0 0 0 5.5 15H6.5"/></svg>
+            캡션 복사
+          </button>
+          <p class="panel-note">이미지: <code>fallen-cover.png</code> (1:1). 아티스트 피드를 <b>리포스트/공유</b>하고 스토리에도 함께 올리면 좋습니다. 크레딧: Produced · Lyrics &amp; Music by Hwon Heo.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= Checklist ================= -->
+    <section class="checklist" id="checklist">
+      <div class="cl-head">
+        <h2>발매 당일 실행 체크리스트</h2>
+        <span class="cl-progress" id="cl-progress">0 / 8 완료</span>
+      </div>
+      <p class="cl-sub">12/1 00:00(KST) 기준 · 아래 항목을 누르면 체크 표시가 저장됩니다.</p>
+      <ul class="cl-list" id="cl-list">
+        <li class="cl-item" data-cl="distrokid">
+          <span class="cl-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <div class="cl-body">
+            <div class="cl-text"><span class="cl-when now">00:00</span>DistroKid에서 «Fallen» 라이브 상태 확인 (22개 스토어)</div>
+            <div class="cl-hint">DistroKid 대시보드 → «Fallen» → 스토어별 배포 상태</div>
+          </div>
+        </li>
+        <li class="cl-item" data-cl="hyperfollow">
+          <span class="cl-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <div class="cl-body">
+            <div class="cl-text"><span class="cl-when now">00:00</span>HyperFollow 링크가 스토어 링크로 열리는지 확인</div>
+            <div class="cl-hint">distrokid.com/hyperfollow/aebryts/fallen — 프리세이브에서 «지금 듣기»로 바뀌는지</div>
+          </div>
+        </li>
+        <li class="cl-item" data-cl="x-pin">
+          <span class="cl-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <div class="cl-body">
+            <div class="cl-text"><span class="cl-when now">게시</span>X @AEBRYTS_artist — EN 기본안 게시 후 프로필에 고정</div>
+            <div class="cl-hint">첨부 fallen-banner.png · 복사 버튼으로 문구 붙여넣기</div>
+          </div>
+        </li>
+        <li class="cl-item" data-cl="x-sub">
+          <span class="cl-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <div class="cl-body">
+            <div class="cl-text"><span class="cl-when">이어서</span>KO · JP 서브안을 기본 트윗 리플라이로 게시</div>
+            <div class="cl-hint">세 개를 동시에 올리기보다 리플라이 체인이 타임라인에서 덜 겹칩니다</div>
+          </div>
+        </li>
+        <li class="cl-item" data-cl="ig-artist">
+          <span class="cl-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <div class="cl-body">
+            <div class="cl-text"><span class="cl-when">게시</span>Instagram @aebryts — 커버 이미지와 함께 피드 게시</div>
+            <div class="cl-hint">첫 댓글에 HyperFollow 링크 · 캡션에는 링크 없음</div>
+          </div>
+        </li>
+        <li class="cl-item" data-cl="ig-label">
+          <span class="cl-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <div class="cl-body">
+            <div class="cl-text"><span class="cl-when">게시</span>Instagram @frostlune.aebryts — 레이블 서포트 피드 게시</div>
+            <div class="cl-hint">AEBRYTS 피드를 리포스트/공유하고 스토리에도 함께</div>
+          </div>
+        </li>
+        <li class="cl-item" data-cl="bio-out-now">
+          <span class="cl-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <div class="cl-body">
+            <div class="cl-text"><span class="cl-when">게시</span>인스타 두 계정 프로필 링크 제목을 <b>Out Now</b>로 변경</div>
+            <div class="cl-hint">@aebryts · @frostlune.aebryts — 링크: distrokid.com/hyperfollow/aebryts/fallen</div>
+          </div>
+        </li>
+        <li class="cl-item" data-cl="spotify">
+          <span class="cl-box" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          <div class="cl-body">
+            <div class="cl-text"><span class="cl-when">발매 직후</span>Spotify for Artists 프로필 클레임 · AI Persona 배지 공개 여부 결정</div>
+            <div class="cl-hint">프로필 이미지·배너·바이오 등록은 브랜드 킷 에셋 사용</div>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <div class="foot">
+      <span>초안 v1 · 2026-11-29 작성 · 게시 전 문구 확인 필요</span>
+      <a href="index.html">Brand Kit으로 돌아가기 →</a>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <textarea id="copy-fallback" tabindex="-1" aria-hidden="true" readonly></textarea>
+
+  <script>
+    const DRAFTS = {
+      'x-en': {
+        text: `«Fallen» — out now.
+
+Debut single from AEBRYTS. Japanese vocal, 148 BPM — a slow fall through synthwave, progressive house, and J-Pop.
+
+Listen everywhere → https://distrokid.com/hyperfollow/aebryts/fallen
+
+Frostlune · 2026.12.01
+#AEBRYTS #Fallen #Frostlune`
+      },
+      'x-ko': {
+        text: `«Fallen» 발매.
+
+AEBRYTS의 첫 싱글. 일본어 보컬, 148 BPM, 신스웨이브 위로 번지는 일렉트로닉 / 프로그레시브 하우스와 J-Pop.
+
+지금 모든 스토어에서 → https://distrokid.com/hyperfollow/aebryts/fallen
+
+Frostlune · 2026.12.01
+#AEBRYTS #Fallen #Frostlune`
+      },
+      'x-jp': {
+        text: `「Fallen」配信開始。
+
+AEBRYTS 初のシングル。日本語ボーカル、148 BPM。シンセウェーブに重なるエレクトロニック / プログレッシブ・ハウスとJ-Pop。
+
+各ストアで聴けます → https://distrokid.com/hyperfollow/aebryts/fallen
+
+Frostlune · 2026.12.01
+#AEBRYTS #Fallen #Frostlune`
+      },
+      'ig-artist': {
+        text: `«Fallen» — out now.
+
+The debut single from AEBRYTS: Japanese vocal, 148 BPM — a slow fall through synthwave, progressive house, and J-Pop.
+
+日本語ボーカル、148 BPM。シンセウェーブの上をゆっくり落ちていく、エレクトロニック / プログレッシブ・ハウスとJ-Popのあいだの一曲です。
+
+Stream everywhere — link in bio.
+Produced · Lyrics & Music by Hwon Heo
+Frostlune · 2026.12.01
+
+#AEBRYTS #Fallen #Frostlune #Synthwave #ProgressiveHouse #JPop #ElectronicMusic #新譜 #NewRelease #DebutSingle`
+      },
+      'ig-label': {
+        text: `Frostlune's first single is out today.
+
+AEBRYTS — «Fallen».
+
+Japanese vocal, 148 BPM, 3:30. Blending synthwave, progressive house, and J-Pop — the first release from Frostlune.
+
+Produced · Lyrics & Music by Hwon Heo
+Listen — link in bio.
+
+Frostlune · 2026.12.01
+
+#Frostlune #AEBRYTS #Fallen #LabelDebut #Synthwave #ProgressiveHouse #JPop #ElectronicMusic #NewRelease #FirstSingle`
+      }
+    };
+
+    /* ---------- X 가중치 계산 (URL 23자, CJK/이모지 2) ---------- */
+    function xWeight(text) {
+      const urls = text.match(/https?:\/\/\S+/g) || [];
+      const rest = text.replace(/https?:\/\/\S+/g, '');
+      let n = urls.length * 23;
+      for (const ch of rest) {
+        const c = ch.codePointAt(0);
+        const wide =
+          (c >= 0x1100 && c <= 0x11ff) || (c >= 0x2e80 && c <= 0xa4cf) ||
+          (c >= 0xac00 && c <= 0xd7a3) || (c >= 0xf900 && c <= 0xfaff) ||
+          (c >= 0xfe30 && c <= 0xfe4f) || (c >= 0xff00 && c <= 0xff60) ||
+          (c >= 0xffe0 && c <= 0xffe6) || c >= 0x1f000;
+        n += wide ? 2 : 1;
+      }
+      return n;
+    }
+
+    function countTags(text) {
+      return (text.match(/#[0-9A-Za-z_가-힣ぁ-んァ-ヶ一-龠ー]+/g) || []).length;
+    }
+
+    /* ---------- 본문 렌더 (해시태그·URL 강조) ---------- */
+    function renderText(el, text) {
+      el.textContent = '';
+      const re = /(https?:\/\/\S+|#[0-9A-Za-z_가-힣ぁ-んァ-ヶ一-龠ー]+)/g;
+      let last = 0, m;
+      while ((m = re.exec(text)) !== null) {
+        if (m.index > last) el.appendChild(document.createTextNode(text.slice(last, m.index)));
+        const span = document.createElement('span');
+        span.className = m[0].startsWith('#') ? 'tag' : 'url';
+        span.textContent = m[0];
+        el.appendChild(span);
+        last = m.index + m[0].length;
+      }
+      if (last < text.length) el.appendChild(document.createTextNode(text.slice(last)));
+    }
+
+    const isX = (id) => id.startsWith('x-');
+
+    document.querySelectorAll('[data-draft]').forEach((el) => {
+      const d = DRAFTS[el.dataset.draft];
+      if (d) renderText(el, d.text);
+    });
+
+    document.querySelectorAll('[data-count]').forEach((el) => {
+      const id = el.dataset.count;
+      const d = DRAFTS[id];
+      if (!d) return;
+      const max = Number(document.querySelector(`[data-bar="${id}"]`)?.dataset.max || 0);
+      const n = isX(id) ? xWeight(d.text) : [...d.text].length;
+      el.textContent = n.toLocaleString('en-US');
+      if (n > max) el.classList.add('over');
+      const bar = document.querySelector(`[data-bar="${id}"]`);
+      if (bar) {
+        bar.style.width = Math.min(100, (n / max) * 100).toFixed(1) + '%';
+        if (n > max) bar.classList.add('over');
+      }
+    });
+
+    document.querySelectorAll('[data-tags]').forEach((el) => {
+      const id = el.dataset.tags;
+      const d = DRAFTS[id];
+      if (!d) return;
+      const n = countTags(d.text);
+      el.textContent = n;
+      const bar = document.querySelector(`[data-tagsbar="${id}"]`);
+      if (bar) {
+        bar.style.width = Math.min(100, (n / Number(bar.dataset.max || 30)) * 100).toFixed(1) + '%';
+        if (n > Number(bar.dataset.max || 30)) bar.classList.add('over');
+      }
+    });
+
+    /* ---------- 복사 ---------- */
+    let toastTimer = null;
+    function toast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+    }
+
+    async function copyText(text) {
+      const fallback = document.getElementById('copy-fallback');
+      fallback.value = text;
+      window.__lastCopied = text;
+      fallback.dataset.copied = '1';
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch (e) { /* fall through */ }
+      }
+      try {
+        fallback.removeAttribute('readonly');
+        fallback.select();
+        const ok = document.execCommand('copy');
+        fallback.setAttribute('readonly', 'readonly');
+        return ok;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    document.querySelectorAll('[data-copy]').forEach((btn) => {
+      const original = btn.innerHTML;
+      btn.addEventListener('click', async () => {
+        const id = btn.dataset.copy;
+        const d = DRAFTS[id];
+        if (!d) return;
+        const ok = await copyText(d.text);
+        if (ok) {
+          const label = btn.closest('.draft')?.querySelector('.draft-label')?.textContent.trim() || '초안';
+          btn.classList.add('done');
+          btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg> 복사됨';
+          toast('복사 완료 — ' + label + (isX(id) ? ' · X ' + xWeight(d.text) + '/280' : ' · ' + [...d.text].length + '자'));
+          setTimeout(() => { btn.classList.remove('done'); btn.innerHTML = original; }, 1800);
+        } else {
+          toast('복사하지 못했습니다. 문구를 길게 눌러 직접 복사해 주세요.');
+        }
+      });
+    });
+
+    /* ---------- 체크리스트 ---------- */
+    const CL_KEY = 'fallen-release-checklist-v1';
+    const items = [...document.querySelectorAll('.cl-item')];
+    let saved = {};
+    try { saved = JSON.parse(localStorage.getItem(CL_KEY) || '{}'); } catch (e) { saved = {}; }
+
+    function updateProgress() {
+      const done = items.filter((i) => i.classList.contains('on')).length;
+      document.getElementById('cl-progress').textContent = done + ' / ' + items.length + ' 완료';
+    }
+
+    items.forEach((item) => {
+      const key = item.dataset.cl;
+      if (saved[key]) item.classList.add('on');
+      item.setAttribute('role', 'checkbox');
+      item.setAttribute('tabindex', '0');
+      item.setAttribute('aria-checked', item.classList.contains('on') ? 'true' : 'false');
+      const toggle = () => {
+        item.classList.toggle('on');
+        item.setAttribute('aria-checked', item.classList.contains('on') ? 'true' : 'false');
+        saved[key] = item.classList.contains('on');
+        try { localStorage.setItem(CL_KEY, JSON.stringify(saved)); } catch (e) {}
+        updateProgress();
+      };
+      item.addEventListener('click', toggle);
+      item.addEventListener('keydown', (e) => {
+        if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); toggle(); }
+      });
+    });
+    updateProgress();
+
+    /* ---------- W/D 테마 전환 (index.html과 aebryts_theme 공유) ---------- */
+    var THEME_KEY = 'aebryts_theme';
+
+    function setTheme(mode) {
+      var theme = mode === 'light' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', theme);
+      try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+      ['light', 'dark'].forEach(function (m) {
+        var btn = document.getElementById('btn-' + m);
+        if (!btn) return;
+        var on = m === theme;
+        btn.classList.toggle('active', on);
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+
+    document.getElementById('btn-light').addEventListener('click', function () { setTheme('light'); });
+    document.getElementById('btn-dark').addEventListener('click', function () { setTheme('dark'); });
+
+    (function initTheme() {
+      var saved = 'dark';
+      try { saved = localStorage.getItem(THEME_KEY) || 'dark'; } catch (e) {}
+      setTheme(saved === 'light' ? 'light' : 'dark');
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AEBRYTS · Frostlune 공식 브랜드 킷 — 통합 로고(Dark·Light)와 «Fallen» 데뷔 싱글 정보." />
+  <title>AEBRYTS · Frostlune — Brand Kit</title>
+  <link rel="icon" type="image/png" href="assets/aebryts-dark-avatar.png" />
+  <link rel="apple-touch-icon" href="assets/aebryts-dark-avatar.png" />
+  <script>
+    /* 테마 복원: 페이지가 그려지기 전에 적용해 깜빡임을 막는다 */
+    (function () {
+      try {
+        var t = localStorage.getItem('aebryts_theme');
+        document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark');
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --accent: #ff007a;
+      --accent-glow: rgba(255, 0, 122, 0.28);
+      --transition: 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html[data-theme="dark"] {
+      --bg: #07070b;
+      --surface: #0f1017;
+      --stage-dark: #000000;
+      --stage-light: #ffffff;
+      --border: rgba(255, 255, 255, 0.1);
+      --hairline: rgba(255, 255, 255, 0.08);
+      --text: #f5f6fa;
+      --muted: #9aa0b4;
+      --pill-bg: #171924;
+      --accent-soft: rgba(255, 0, 122, 0.12);
+      --card-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    html[data-theme="light"] {
+      --bg: #f4f5f9;
+      --surface: #ffffff;
+      --stage-dark: #000000;
+      --stage-light: #ffffff;
+      --border: rgba(15, 18, 34, 0.1);
+      --hairline: rgba(15, 18, 34, 0.08);
+      --text: #0d1021;
+      --muted: #5a6178;
+      --pill-bg: #e8eaf2;
+      --accent-soft: rgba(255, 0, 122, 0.08);
+      --card-shadow: 0 12px 32px rgba(13, 16, 33, 0.06);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+      transition: background var(--transition), color var(--transition);
+    }
+
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 36px 24px 80px;
+    }
+
+    /* Top Bar */
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 36px;
+      transition: border-color var(--transition);
+    }
+
+    .brand-title {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .brand-title .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .brand-title h1 {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .draft-link {
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(255, 0, 122, 0.4);
+      padding: 8px 15px;
+      border-radius: 999px;
+      white-space: nowrap;
+      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .draft-link:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    html[data-theme="light"] .draft-link {
+      background: #ffffff;
+      border-color: rgba(255, 0, 122, 0.45);
+    }
+
+    html[data-theme="light"] .draft-link:hover {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .mode-switch {
+      display: inline-flex;
+      flex-wrap: wrap;
+      background: var(--pill-bg);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      gap: 4px;
+      transition: background var(--transition), border-color var(--transition);
+    }
+
+    .mode-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 15px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    .mode-btn.active {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 4px 16px var(--accent-glow);
+    }
+
+    .mode-btn:not(.active):hover { color: var(--text); }
+
+    /* Section */
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-head h2 {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .section-head span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    /* Unified Logo Grid */
+    .logo-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 20px;
+      max-width: 620px;
+      margin: 0 auto 44px;
+    }
+
+    body.is-parallel .logo-grid {
+      max-width: none;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .logo-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--card-shadow);
+      display: none;
+      flex-direction: column;
+      transition: background var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+
+    html[data-theme="dark"] .logo-card.variant-dark { display: flex; }
+    html[data-theme="light"] .logo-card.variant-light { display: flex; }
+
+    body.is-parallel .logo-card.variant-dark,
+    body.is-parallel .logo-card.variant-light { display: flex; }
+
+    .logo-stage {
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 240px;
+      transition: background var(--transition);
+    }
+
+    .logo-stage.force-dark { background: var(--stage-dark); }
+    .logo-stage.force-light { background: var(--stage-light); }
+
+    .logo-stage img {
+      display: block;
+      width: 100%;
+      max-width: 420px;
+      height: auto;
+    }
+
+    .logo-meta {
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-top: 1px solid var(--border);
+      transition: border-color var(--transition);
+    }
+
+    .logo-meta .title {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .logo-meta .sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .dl-btn {
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      padding: 7px 13px;
+      border-radius: 999px;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .dl-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    @media (max-width: 720px) {
+      body.is-parallel .logo-grid { gap: 10px; }
+
+      body.is-parallel .logo-stage {
+        padding: 12px;
+        min-height: 0;
+      }
+
+      body.is-parallel .logo-stage img {
+        max-width: 100%;
+      }
+
+      body.is-parallel .logo-meta {
+        padding: 10px 12px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+
+      body.is-parallel .logo-meta .title { font-size: 12.5px; }
+      body.is-parallel .logo-meta .sub { font-size: 11px; }
+    }
+
+    @media (max-width: 560px) {
+      .mode-btn { font-size: 12px; padding: 7px 11px; }
+
+      .logo-stage { padding: 14px; min-height: 200px; }
+
+      .logo-meta {
+        padding: 14px 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+    }
+
+    /* Release Card */
+    .release-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 28px;
+      align-items: center;
+      box-shadow: var(--card-shadow);
+      transition: background var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+
+    @media (max-width: 680px) {
+      .release-card {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .release-cover {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: 14px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+    }
+
+    .release-info .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .release-info h3 {
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .release-info p {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .specs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .spec-item {
+      background: var(--pill-bg);
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 12px;
+    }
+
+    .spec-item strong {
+      display: block;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .link-btn {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--pill-bg);
+      transition: all 0.2s ease;
+    }
+
+    .link-btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+
+    .link-btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.92;
+    }
+
+    .spec-item .isrc {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--text);
+    }
+
+    /* Official Lyrics */
+    .lyrics-box {
+      margin-top: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--card-shadow);
+      overflow: hidden;
+      transition: background var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .lyrics-box > summary {
+      list-style: none;
+      cursor: pointer;
+      user-select: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 18px 22px;
+      transition: background 0.2s ease;
+    }
+
+    .lyrics-box > summary::-webkit-details-marker { display: none; }
+    .lyrics-box > summary::marker { content: ""; }
+    .lyrics-box > summary:hover { background: var(--pill-bg); }
+
+    .lyrics-summary-text {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      min-width: 0;
+    }
+
+    .lyrics-summary-text .label {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .lyrics-summary-text .sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .lyrics-chevron {
+      flex: none;
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--pill-bg);
+      color: var(--muted);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform var(--transition), color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .lyrics-chevron svg { width: 13px; height: 13px; }
+
+    .lyrics-box[open] .lyrics-chevron {
+      transform: rotate(180deg);
+      color: var(--accent);
+      border-color: rgba(255, 0, 122, 0.45);
+    }
+
+    .lyrics-body {
+      padding: 0 22px 22px;
+      border-top: 1px solid var(--hairline);
+      transition: border-color var(--transition);
+    }
+
+    .lyrics-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding: 14px 0 12px;
+    }
+
+    .lyrics-meta {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .copy-lyrics {
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text);
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .copy-lyrics svg { width: 14px; height: 14px; }
+
+    .copy-lyrics:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .copy-lyrics.done {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .lyrics-text {
+      white-space: pre-wrap;
+      font-size: 15px;
+      line-height: 2.05;
+      letter-spacing: 0.01em;
+      color: var(--text);
+      background: var(--pill-bg);
+      border: 1px solid var(--hairline);
+      border-radius: 14px;
+      padding: 22px 24px;
+      overflow-wrap: break-word;
+      transition: background var(--transition), border-color var(--transition), color var(--transition);
+    }
+
+    @media (max-width: 560px) {
+      .lyrics-box > summary { padding: 16px 18px; }
+      .lyrics-body { padding: 0 18px 18px; }
+      .lyrics-text { font-size: 14px; line-height: 2; padding: 18px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand-title">
+        <span class="eyebrow">Official Brand Kit</span>
+        <h1>AEBRYTS · Frostlune</h1>
+      </div>
+
+      <div class="controls">
+        <a class="draft-link" href="release-draft.html">Release Drafts →</a>
+        <div class="mode-switch" role="group" aria-label="테마 전환">
+          <button class="mode-btn" id="btn-light" type="button" onclick="setMode('light')" aria-pressed="false">☀️ White (Light)</button>
+          <button class="mode-btn" id="btn-dark" type="button" onclick="setMode('dark')" aria-pressed="false">🌙 Dark</button>
+          <button class="mode-btn" id="btn-parallel" type="button" onclick="setMode('parallel')" aria-pressed="false">🌓 Parallel</button>
+        </div>
+      </div>
+    </header>
+
+    <div class="section-head">
+      <h2>Artist &amp; Label Logos</h2>
+      <span id="mode-caption">아티스트와 레이블 통합 로고 · Dark / Light 2종</span>
+    </div>
+
+    <div class="logo-grid" id="logo-grid">
+      <!-- Unified Dark -->
+      <div class="logo-card variant-dark">
+        <div class="logo-stage force-dark">
+          <img src="assets/aebryts-frostlune-dark.jpg" width="640" height="640"
+               alt="AEBRYTS · Frostlune 통합 로고 — Dark (검정 배경)" />
+        </div>
+        <div class="logo-meta">
+          <div>
+            <div class="title">AEBRYTS · Frostlune — Dark</div>
+            <div class="sub">Unified logo · On Black · 640 × 640 JPG</div>
+          </div>
+          <a class="dl-btn" href="assets/aebryts-frostlune-dark.jpg" download="AEBRYTS-Frostlune-v1-dark.jpg">저장</a>
+        </div>
+      </div>
+
+      <!-- Unified Light -->
+      <div class="logo-card variant-light">
+        <div class="logo-stage force-light">
+          <img src="assets/aebryts-frostlune-light.jpg" width="640" height="640"
+               alt="AEBRYTS · Frostlune 통합 로고 — Light (흰 배경)" />
+        </div>
+        <div class="logo-meta">
+          <div>
+            <div class="title">AEBRYTS · Frostlune — Light</div>
+            <div class="sub">Unified logo · On White · 640 × 640 JPG</div>
+          </div>
+          <a class="dl-btn" href="assets/aebryts-frostlune-light.jpg" download="AEBRYTS-Frostlune-v1-light.jpg">저장</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-head">
+      <h2>Debut Single</h2>
+      <span>Frostlune · DistroKid</span>
+    </div>
+
+    <div class="release-card">
+      <img class="release-cover" src="assets/fallen-cover.png" alt="AEBRYTS Fallen Album Cover" />
+      <div class="release-info">
+        <span class="badge">2026.12.01 00:00 Release</span>
+        <h3>«Fallen»</h3>
+        <p>Dark Symphonic Synthwave · Electronic (Progressive House) · J-Pop · Japanese Vocal</p>
+        <div class="specs">
+          <div class="spec-item"><strong>Tempo / Length</strong>148 BPM · 03:30</div>
+          <div class="spec-item"><strong>Audio Spec</strong>24-bit · 48 kHz WAV</div>
+          <div class="spec-item"><strong>ISRC</strong><span class="isrc">QTAFC2668087</span></div>
+          <div class="spec-item"><strong>Credits</strong>Music &amp; Lyrics by Hwon Heo</div>
+          <div class="spec-item"><strong>AI Persona</strong>AEBRYTS (All audio)</div>
+        </div>
+        <div class="links">
+          <a class="link-btn primary" href="https://distrokid.com/hyperfollow/aebryts/fallen" target="_blank" rel="noopener">HyperFollow (Pre-Save)</a>
+          <a class="link-btn" href="https://suno.com/song/4e28d961-f0b9-4d78-bfaa-81ced3ee4f10" target="_blank" rel="noopener">Suno 원곡 듣기</a>
+          <a class="link-btn" href="https://distrokid.com/lyrics/track/?id=E07DC297-CD97-4F12-848A4F6987CC0A39,1" target="_blank" rel="noopener">DistroKid 가사</a>
+        </div>
+      </div>
+    </div>
+
+    <details class="lyrics-box">
+      <summary>
+        <span class="lyrics-summary-text">
+          <span class="label">Official Lyrics · Japanese</span>
+          <span class="sub" id="lyrics-hint">«Fallen» 정식 가사 · 눌러서 펼치기</span>
+        </span>
+        <span class="lyrics-chevron" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+        </span>
+      </summary>
+      <div class="lyrics-body">
+        <div class="lyrics-toolbar">
+          <span class="lyrics-meta">ISRC · QTAFC2668087</span>
+          <button class="copy-lyrics" id="copy-lyrics" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" /><path d="M5.5 15H4.8A1.8 1.8 0 0 1 3 13.2V4.8A1.8 1.8 0 0 1 4.8 3h8.4A1.8 1.8 0 0 1 15 4.8v.7" /></svg>
+            <span class="copy-label">가사 복사</span>
+          </button>
+        </div>
+        <div class="lyrics-text" id="lyrics-text">今、この世界で 君に出会い
+今日まで生き抜いた 張り裂けそうな胸を掴んで
+終わらない闇さえ 切り裂いていく
+君がいる ただそれだけで 何度でも立ち上がれる
+
+息さえ詰まる 狂いそうな世界で
+ただ生き延びるだけで 血を流してた
+塗り潰された 絶望の淵で
+声さえ枯れて 立ち尽くしていた
+
+それでも 君と出会ってしまったから
+冷え切った心臓が 激しく脈打つ
+
+今、この世界で 君に出会い
+今日まで生き抜いた 張り裂けそうな胸を掴んで
+終わらない闇さえ 切り裂いていく
+君がいる ただそれだけで 何度でも立ち上がれる
+
+誰にも言えない 孤独の傷跡
+夜に溺れて 消えてしまいたかった
+震えるこの手を 掴んだ熱が
+呪いのような過去を 焼き尽くしていく
+
+もしも あの日 全てを捨てていたら
+この痛みさえ 抱えられなかった
+命が叫ぶ 君を失いたくないと
+
+今、この世界で 君に出会い
+今日まで生き抜いた 痛む胸を強く掻きむしった
+声の限り 明日へ叫ぶよ
+この命 燃やし尽くしても 君と生きてく
+
+この世界で、ただ君と</div>
+      </div>
+    </details>
+  </div>
+
+  <script>
+    var THEME_KEY = 'aebryts_theme';
+    var CAPTIONS = {
+      dark: '아티스트와 레이블 통합 로고 · Dark / Light 2종',
+      light: '아티스트와 레이블 통합 로고 · Dark / Light 2종',
+      parallel: '다크 & 라이트 통합 로고 2종 나란히 비교 중'
+    };
+
+    function setMode(mode) {
+      var html = document.documentElement;
+      var body = document.body;
+      var theme = mode === 'light' ? 'light' : 'dark';
+
+      html.setAttribute('data-theme', theme);
+      body.classList.toggle('is-parallel', mode === 'parallel');
+
+      try { localStorage.setItem(THEME_KEY, theme); } catch (e) {}
+
+      ['light', 'dark', 'parallel'].forEach(function (m) {
+        var btn = document.getElementById('btn-' + m);
+        if (!btn) return;
+        var on = m === mode;
+        btn.classList.toggle('active', on);
+        btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+
+      var caption = document.getElementById('mode-caption');
+      if (caption) caption.textContent = CAPTIONS[mode];
+    }
+
+    (function initMode() {
+      var saved = 'dark';
+      try { saved = localStorage.getItem(THEME_KEY) || 'dark'; } catch (e) {}
+      setMode(saved === 'light' ? 'light' : 'dark');
+    })();
+
+    (function initLyricsCopy() {
+      var btn = document.getElementById('copy-lyrics');
+      var box = document.getElementById('lyrics-text');
+      if (!btn || !box) return;
+
+      var panel = btn.closest('.lyrics-box');
+      var hint = document.getElementById('lyrics-hint');
+      if (panel && hint) {
+        var HINT_OPEN = '«Fallen» 정식 가사 · 눌러서 접기';
+        var HINT_CLOSED = '«Fallen» 정식 가사 · 눌러서 펼치기';
+        var syncHint = function () {
+          hint.textContent = panel.open ? HINT_OPEN : HINT_CLOSED;
+        };
+        panel.addEventListener('toggle', syncHint);
+        syncHint();
+      }
+
+      var label = btn.querySelector('.copy-label');
+      var idleLabel = label ? label.textContent : '가사 복사';
+      var timer = null;
+
+      function legacyCopy(text) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      function flash(ok) {
+        btn.classList.toggle('done', ok);
+        if (label) label.textContent = ok ? '복사됨 ✓' : '직접 복사해 주세요';
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          btn.classList.remove('done');
+          if (label) label.textContent = idleLabel;
+        }, 1900);
+      }
+
+      btn.addEventListener('click', function () {
+        var text = (box.textContent || '').replace(/\s+$/, '');
+        if (!text) return flash(false);
+
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(
+            function () { flash(true); },
+            function () { flash(legacyCopy(text)); }
+          );
+        } else {
+          flash(legacyCopy(text));
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
