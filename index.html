@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="AEBRYTS · Frostlune 공식 브랜드 킷 — 통합 로고(Dark·Light)와 «Fallen» 데뷔 싱글(2026.12.01 Out Now) 정보." />
-  <title>AEBRYTS · Frostlune — Brand Kit</title>
+  <meta name="description" content="AEBRYTS · Frostlune 공식 EPK(Electronic Press Kit) — 아티스트·레이블 바이오, «Fallen»(2026.12.01) 발매 정보와 가사, 로고·커버 다운로드, 컬러·타이포그래피·로고 사용 가이드, 공식 채널과 연락처." />
+  <title>AEBRYTS · Frostlune — Electronic Press Kit</title>
   <link rel="icon" type="image/png" href="assets/aebryts-dark-avatar.png" />
   <link rel="apple-touch-icon" href="assets/aebryts-dark-avatar.png" />
   <script>
@@ -76,9 +76,9 @@
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      padding-bottom: 28px;
+      padding-bottom: 24px;
       border-bottom: 1px solid var(--border);
-      margin-bottom: 36px;
+      margin-bottom: 18px;
       transition: border-color var(--transition);
     }
 
@@ -102,41 +102,16 @@
       letter-spacing: -0.02em;
     }
 
+    .brand-title .tagline {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
     .controls {
       display: flex;
       align-items: center;
       gap: 10px;
       flex-wrap: wrap;
-    }
-
-    .draft-link {
-      text-decoration: none;
-      font-size: 12.5px;
-      font-weight: 700;
-      letter-spacing: 0.01em;
-      color: var(--accent);
-      background: var(--accent-soft);
-      border: 1px solid rgba(255, 0, 122, 0.4);
-      padding: 8px 15px;
-      border-radius: 999px;
-      white-space: nowrap;
-      transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
-    }
-
-    .draft-link:hover {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
-
-    html[data-theme="light"] .draft-link {
-      background: #ffffff;
-      border-color: rgba(255, 0, 122, 0.45);
-    }
-
-    html[data-theme="light"] .draft-link:hover {
-      background: var(--accent);
-      color: #ffffff;
     }
 
     .mode-switch {
@@ -175,7 +150,34 @@
 
     .mode-btn:not(.active):hover { color: var(--text); }
 
+    /* Quick nav */
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 40px;
+    }
+
+    .quick-nav a {
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .quick-nav a:hover {
+      color: var(--accent);
+      border-color: rgba(255, 0, 122, 0.45);
+    }
+
     /* Section */
+    .block { margin-bottom: 46px; scroll-margin-top: 20px; }
+
     .section-head {
       display: flex;
       align-items: baseline;
@@ -202,7 +204,7 @@
       grid-template-columns: minmax(0, 1fr);
       gap: 20px;
       max-width: 620px;
-      margin: 0 auto 44px;
+      margin: 0 auto;
     }
 
     body.is-parallel .logo-grid {
@@ -285,40 +287,131 @@
       color: var(--accent);
     }
 
-    @media (max-width: 720px) {
-      body.is-parallel .logo-grid { gap: 10px; }
-
-      body.is-parallel .logo-stage {
-        padding: 12px;
-        min-height: 0;
-      }
-
-      body.is-parallel .logo-stage img {
-        max-width: 100%;
-      }
-
-      body.is-parallel .logo-meta {
-        padding: 10px 12px;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 8px;
-      }
-
-      body.is-parallel .logo-meta .title { font-size: 12.5px; }
-      body.is-parallel .logo-meta .sub { font-size: 11px; }
+    /* Bio */
+    .bio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 18px;
     }
 
-    @media (max-width: 560px) {
-      .mode-btn { font-size: 12px; padding: 7px 11px; }
+    .bio-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px 24px 24px;
+      box-shadow: var(--card-shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      transition: background var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
 
-      .logo-stage { padding: 14px; min-height: 200px; }
+    .bio-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--hairline);
+    }
 
-      .logo-meta {
-        padding: 14px 16px;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 10px;
-      }
+    .bio-head h3 {
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .bio-head .role {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .bio-lang { display: flex; flex-direction: column; gap: 8px; }
+
+    .bio-lang-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .bio-text {
+      font-size: 14px;
+      line-height: 1.78;
+      color: var(--text);
+    }
+
+    /* Copy buttons */
+    .copy-btn {
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text);
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      padding: 7px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .copy-btn svg { width: 13px; height: 13px; }
+
+    .copy-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .copy-btn.done {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .copy-lyrics {
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text);
+      background: var(--pill-bg);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+    }
+
+    .copy-lyrics svg { width: 14px; height: 14px; }
+
+    .copy-lyrics:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .copy-lyrics.done {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
     }
 
     /* Release Card */
@@ -522,36 +615,6 @@
       color: var(--muted);
     }
 
-    .copy-lyrics {
-      font-family: inherit;
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--text);
-      background: var(--pill-bg);
-      border: 1px solid var(--border);
-      padding: 8px 14px;
-      border-radius: 999px;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      white-space: nowrap;
-      transition: all 0.2s ease;
-    }
-
-    .copy-lyrics svg { width: 14px; height: 14px; }
-
-    .copy-lyrics:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    .copy-lyrics.done {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
-
     .lyrics-text {
       white-space: pre-wrap;
       font-size: 15px;
@@ -566,10 +629,394 @@
       transition: background var(--transition), border-color var(--transition), color var(--transition);
     }
 
+    /* Channels */
+    .channel-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+    }
+
+    .channel {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 15px 17px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      text-decoration: none;
+      color: var(--text);
+      transition: border-color 0.2s ease, transform 0.2s ease, background var(--transition);
+    }
+
+    .channel:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .channel .ch-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .channel .ch-value {
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .channel .ch-note {
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .contact-card {
+      margin-top: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding: 18px 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--card-shadow);
+    }
+
+    .contact-card .c-label {
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    .contact-card a.mail {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+      text-decoration: none;
+      letter-spacing: 0.01em;
+      word-break: break-all;
+    }
+
+    .contact-card a.mail:hover { color: var(--accent); }
+
+    .contact-card .c-note {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .contact-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    /* Press kit downloads */
+    .asset-group { margin-bottom: 22px; }
+    .asset-group:last-child { margin-bottom: 0; }
+
+    .asset-group > h3 {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .asset-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+      gap: 10px;
+    }
+
+    .asset-row {
+      display: grid;
+      grid-template-columns: 86px 1fr auto;
+      gap: 14px;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 10px 12px;
+      transition: border-color 0.2s ease, background var(--transition);
+    }
+
+    .asset-row:hover { border-color: rgba(255, 0, 122, 0.4); }
+
+    .asset-thumb {
+      width: 86px;
+      height: 56px;
+      border-radius: 8px;
+      border: 1px solid var(--hairline);
+      object-fit: contain;
+      padding: 4px;
+    }
+
+    .asset-thumb.on-dark { background: #000000; }
+    .asset-thumb.on-light { background: #ffffff; }
+    .asset-thumb.plain { background: var(--pill-bg); padding: 0; object-fit: cover; }
+
+    .asset-meta { min-width: 0; }
+
+    .asset-meta .a-name {
+      font-size: 13.5px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .asset-meta .a-spec {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+
+    .asset-row .dl-btn { justify-self: end; }
+
     @media (max-width: 560px) {
+      .asset-list { grid-template-columns: 1fr; }
+      .asset-row { grid-template-columns: 66px 1fr; }
+      .asset-thumb { width: 66px; height: 46px; }
+      .asset-row .dl-btn { grid-column: 2; justify-self: start; }
+    }
+
+    /* Brand specs — palette */
+    .palette-block { margin-bottom: 26px; }
+
+    .palette-block > h3 {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .palette {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 10px;
+    }
+
+    .swatch {
+      display: block;
+      text-align: left;
+      font-family: inherit;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .swatch:hover { border-color: var(--accent); transform: translateY(-1px); }
+
+    .swatch .chip {
+      height: 56px;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .swatch .sw-meta {
+      padding: 9px 11px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+
+    .swatch .sw-name { font-size: 12px; font-weight: 700; }
+
+    .swatch .hex {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    .swatch.done { border-color: var(--accent); }
+    .swatch.done .hex { color: var(--accent); font-weight: 700; }
+
+    .palette-hint {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+
+    /* Brand specs — type & logo rules */
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 16px;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px 22px;
+      box-shadow: var(--card-shadow);
+      transition: background var(--transition), border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .panel h3 {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      margin-bottom: 12px;
+    }
+
+    .type-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+      align-items: baseline;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--hairline);
+      font-size: 13px;
+    }
+
+    .type-row:last-child { border-bottom: none; }
+
+    .type-row .t-sample { font-weight: 600; }
+    .type-row .t-meta { font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+
+    .stack-line {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      line-height: 1.7;
+      color: var(--muted);
+      background: var(--pill-bg);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-top: 6px;
+      overflow-wrap: anywhere;
+    }
+
+    .rule-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .rule-list li {
+      position: relative;
+      padding-left: 18px;
+      color: var(--text);
+    }
+
+    .rule-list li::before {
+      content: "";
+      position: absolute;
+      left: 2px;
+      top: 8px;
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    .rule-list.deny li::before {
+      background: var(--muted);
+      border-radius: 1px;
+      height: 2px;
+      top: 11px;
+      width: 7px;
+    }
+
+    .rule-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin: -4px 0 10px;
+    }
+
+    .match-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .match-cell {
+      border-radius: 12px;
+      border: 1px solid var(--hairline);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      min-height: 78px;
+    }
+
+    .match-cell.dark { background: #000000; }
+    .match-cell.light { background: #ffffff; }
+    .match-cell img { width: 100%; max-width: 150px; height: auto; display: block; }
+
+    .match-caption {
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 560px) {
+      .mode-btn { font-size: 12px; padding: 7px 11px; }
+
+      .logo-stage { padding: 14px; min-height: 200px; }
+
+      .logo-meta {
+        padding: 14px 16px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
       .lyrics-box > summary { padding: 16px 18px; }
       .lyrics-body { padding: 0 18px 18px; }
       .lyrics-text { font-size: 14px; line-height: 2; padding: 18px 18px; }
+
+      .bio-card { padding: 20px; }
+      .panel { padding: 18px; }
+    }
+
+    @media (max-width: 720px) {
+      body.is-parallel .logo-grid { gap: 10px; }
+
+      body.is-parallel .logo-stage {
+        padding: 12px;
+        min-height: 0;
+      }
+
+      body.is-parallel .logo-stage img {
+        max-width: 100%;
+      }
+
+      body.is-parallel .logo-meta {
+        padding: 10px 12px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+
+      body.is-parallel .logo-meta .title { font-size: 12.5px; }
+      body.is-parallel .logo-meta .sub { font-size: 11px; }
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 11.5px;
+      color: var(--muted);
     }
   </style>
 </head>
@@ -577,12 +1024,12 @@
   <div class="container">
     <header>
       <div class="brand-title">
-        <span class="eyebrow">Official Brand Kit</span>
+        <span class="eyebrow">Electronic Press Kit</span>
         <h1>AEBRYTS · Frostlune</h1>
+        <span class="tagline">Official Brand Kit &amp; Press Kit · Debut Single «Fallen» · 2026.12.01</span>
       </div>
 
       <div class="controls">
-        <a class="draft-link" href="release-draft.html">Out Now · Announcements →</a>
         <div class="mode-switch" role="group" aria-label="테마 전환">
           <button class="mode-btn" id="btn-light" type="button" onclick="setMode('light')" aria-pressed="false">☀️ White (Light)</button>
           <button class="mode-btn" id="btn-dark" type="button" onclick="setMode('dark')" aria-pressed="false">🌙 Dark</button>
@@ -591,90 +1038,172 @@
       </div>
     </header>
 
-    <div class="section-head">
-      <h2>Artist &amp; Label Logos</h2>
-      <span id="mode-caption">아티스트와 레이블 통합 로고 · Dark / Light 2종</span>
-    </div>
+    <nav class="quick-nav" aria-label="섹션 이동">
+      <a href="#bio">Bio</a>
+      <a href="#logos">Logos</a>
+      <a href="#release">Release</a>
+      <a href="#channels">Channels &amp; Contact</a>
+      <a href="#downloads">Press Assets</a>
+      <a href="#brand">Palette &amp; Logo Usage</a>
+    </nav>
 
-    <div class="logo-grid" id="logo-grid">
-      <!-- Unified Dark -->
-      <div class="logo-card variant-dark">
-        <div class="logo-stage force-dark">
-          <img src="assets/aebryts-frostlune-dark.jpg" width="640" height="640"
-               alt="AEBRYTS · Frostlune 통합 로고 — Dark (검정 배경)" />
-        </div>
-        <div class="logo-meta">
-          <div>
-            <div class="title">AEBRYTS · Frostlune — Dark</div>
-            <div class="sub">Unified logo · On Black · 640 × 640 JPG</div>
+    <!-- ===== Bio ===== -->
+    <section class="block" id="bio">
+      <div class="section-head">
+        <h2>Artist &amp; Label Bio</h2>
+        <span>프레스용 소개 · EN / KO · 1클릭 복사</span>
+      </div>
+
+      <div class="bio-grid">
+        <article class="bio-card">
+          <div class="bio-head">
+            <h3>AEBRYTS</h3>
+            <span class="role">Artist · Virtual / AI Persona</span>
           </div>
-          <a class="dl-btn" href="assets/aebryts-frostlune-dark.jpg" download="AEBRYTS-Frostlune-v1-dark.jpg">저장</a>
-        </div>
-      </div>
 
-      <!-- Unified Light -->
-      <div class="logo-card variant-light">
-        <div class="logo-stage force-light">
-          <img src="assets/aebryts-frostlune-light.jpg" width="640" height="640"
-               alt="AEBRYTS · Frostlune 통합 로고 — Light (흰 배경)" />
-        </div>
-        <div class="logo-meta">
-          <div>
-            <div class="title">AEBRYTS · Frostlune — Light</div>
-            <div class="sub">Unified logo · On White · 640 × 640 JPG</div>
+          <div class="bio-lang">
+            <div class="bio-lang-head">
+              <span class="tag">Short Bio · EN</span>
+              <button class="copy-btn" type="button" data-copy="#bio-aebryts-en" aria-label="AEBRYTS 영문 바이오 복사">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" /><path d="M5.5 15H4.8A1.8 1.8 0 0 1 3 13.2V4.8A1.8 1.8 0 0 1 4.8 3h8.4A1.8 1.8 0 0 1 15 4.8v.7" /></svg>
+                <span class="copy-label">EN 복사</span>
+              </button>
+            </div>
+            <p class="bio-text" id="bio-aebryts-en">AEBRYTS is a virtual artist built on a dual world — a black stage and a white one, with a single voice moving between them. Japanese vocals sit over synthwave and rock-driven electronics: cinematic, cold, and made to be played loud. The debut single «Fallen» arrived on 1 December 2026 through Frostlune, the label behind its writing, production and mastering. Voice, music and visuals are AI-generated and directed as one persona.</p>
           </div>
-          <a class="dl-btn" href="assets/aebryts-frostlune-light.jpg" download="AEBRYTS-Frostlune-v1-light.jpg">저장</a>
+
+          <div class="bio-lang">
+            <div class="bio-lang-head">
+              <span class="tag">Short Bio · KO</span>
+              <button class="copy-btn" type="button" data-copy="#bio-aebryts-ko" aria-label="AEBRYTS 국문 바이오 복사">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" /><path d="M5.5 15H4.8A1.8 1.8 0 0 1 3 13.2V4.8A1.8 1.8 0 0 1 4.8 3h8.4A1.8 1.8 0 0 1 15 4.8v.7" /></svg>
+                <span class="copy-label">KO 복사</span>
+              </button>
+            </div>
+            <p class="bio-text" id="bio-aebryts-ko">AEBRYTS는 검은 무대와 흰 무대, 두 세계를 하나의 목소리로 오가는 버추얼 아티스트입니다. 일본어 보컬 위에 신스웨이브와 록 기반의 전자음을 얹어, 차갑고 시네마틱한 사운드를 만듭니다. 2026년 12월 1일, 레이블 Frostlune을 통해 데뷔 싱글 «Fallen»을 발표했습니다. 목소리·음악·비주얼은 AI로 생성해 하나의 페르소나로 연출합니다.</p>
+          </div>
+        </article>
+
+        <article class="bio-card">
+          <div class="bio-head">
+            <h3>Frostlune</h3>
+            <span class="role">Label · Production</span>
+          </div>
+
+          <div class="bio-lang">
+            <div class="bio-lang-head">
+              <span class="tag">Short Bio · EN</span>
+              <button class="copy-btn" type="button" data-copy="#bio-frostlune-en" aria-label="Frostlune 영문 바이오 복사">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" /><path d="M5.5 15H4.8A1.8 1.8 0 0 1 3 13.2V4.8A1.8 1.8 0 0 1 4.8 3h8.4A1.8 1.8 0 0 1 15 4.8v.7" /></svg>
+                <span class="copy-label">EN 복사</span>
+              </button>
+            </div>
+            <p class="bio-text" id="bio-frostlune-en">Frostlune is an independent label and the production credit behind AEBRYTS. It writes, produces and masters every release, and keeps the whole visual world — logos, artwork and stage — in one hand. «Fallen» (2026.12.01) is its first release.</p>
+          </div>
+
+          <div class="bio-lang">
+            <div class="bio-lang-head">
+              <span class="tag">Short Bio · KO</span>
+              <button class="copy-btn" type="button" data-copy="#bio-frostlune-ko" aria-label="Frostlune 국문 바이오 복사">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" /><path d="M5.5 15H4.8A1.8 1.8 0 0 1 3 13.2V4.8A1.8 1.8 0 0 1 4.8 3h8.4A1.8 1.8 0 0 1 15 4.8v.7" /></svg>
+                <span class="copy-label">KO 복사</span>
+              </button>
+            </div>
+            <p class="bio-text" id="bio-frostlune-ko">Frostlune은 AEBRYTS의 레이블이자 프로덕션 크레딧입니다. 모든 발매의 작사·작곡·프로듀싱과 마스터링을 맡고, 로고·아트워크·무대까지 하나의 손으로 관리합니다. 첫 발매는 «Fallen»(2026.12.01)입니다.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Logos ===== -->
+    <section class="block" id="logos">
+      <div class="section-head">
+        <h2>Artist &amp; Label Logos</h2>
+        <span id="mode-caption">아티스트와 레이블 통합 로고 · Dark / Light 2종</span>
+      </div>
+
+      <div class="logo-grid" id="logo-grid">
+        <!-- Unified Dark -->
+        <div class="logo-card variant-dark">
+          <div class="logo-stage force-dark">
+            <img src="assets/aebryts-frostlune-dark.jpg" width="640" height="640"
+                 alt="AEBRYTS · Frostlune 통합 로고 — Dark (검정 배경)" />
+          </div>
+          <div class="logo-meta">
+            <div>
+              <div class="title">AEBRYTS · Frostlune — Dark</div>
+              <div class="sub">Unified logo · On Black · 640 × 640 JPG</div>
+            </div>
+            <a class="dl-btn" href="assets/aebryts-frostlune-dark.jpg" download="AEBRYTS-Frostlune-logo-dark-640x640.jpg">저장</a>
+          </div>
+        </div>
+
+        <!-- Unified Light -->
+        <div class="logo-card variant-light">
+          <div class="logo-stage force-light">
+            <img src="assets/aebryts-frostlune-light.jpg" width="640" height="640"
+                 alt="AEBRYTS · Frostlune 통합 로고 — Light (흰 배경)" />
+          </div>
+          <div class="logo-meta">
+            <div>
+              <div class="title">AEBRYTS · Frostlune — Light</div>
+              <div class="sub">Unified logo · On White · 640 × 640 JPG</div>
+            </div>
+            <a class="dl-btn" href="assets/aebryts-frostlune-light.jpg" download="AEBRYTS-Frostlune-logo-light-640x640.jpg">저장</a>
+          </div>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="section-head">
-      <h2>Debut Single</h2>
-      <span>Frostlune · DistroKid · Out Now</span>
-    </div>
+    <!-- ===== Release ===== -->
+    <section class="block" id="release">
+      <div class="section-head">
+        <h2>Debut Single</h2>
+        <span>Frostlune · DistroKid · Out Now</span>
+      </div>
 
-    <div class="release-card">
-      <img class="release-cover" src="assets/fallen-cover.png" alt="AEBRYTS Fallen Album Cover" />
-      <div class="release-info">
-        <span class="badge">Out Now · 2026.12.01</span>
-        <h3>«Fallen»</h3>
-        <p>Dark Symphonic Synthwave · Electronic (Progressive House) · J-Pop · Japanese Vocal</p>
-        <div class="specs">
-          <div class="spec-item"><strong>Tempo / Length</strong>148 BPM · 03:30</div>
-          <div class="spec-item"><strong>Audio Spec</strong>24-bit · 48 kHz WAV</div>
-          <div class="spec-item"><strong>ISRC</strong><span class="isrc">QTAFC2668087</span></div>
-          <div class="spec-item"><strong>Credits</strong>Music &amp; Lyrics by Frostlune</div>
-          <div class="spec-item"><strong>AI Persona</strong>AEBRYTS (All audio)</div>
-        </div>
-        <div class="links">
-          <a class="link-btn primary" href="https://open.spotify.com/album/3MJ5DYQ88ff7FQ48ArTDWQ" target="_blank" rel="noopener">Spotify — Listen Now</a>
-          <a class="link-btn primary" href="https://music.youtube.com/playlist?list=OLAK5uy_l9TJq5RjPqpzIYkXALsz3PeOF6jKFKZwY" target="_blank" rel="noopener">▶ YouTube Music — Listen Now</a>
-          <a class="link-btn" href="https://distrokid.com/hyperfollow/aebryts/fallen" target="_blank" rel="noopener">HyperFollow (All Links)</a>
-          <a class="link-btn" href="https://suno.com/song/4e28d961-f0b9-4d78-bfaa-81ced3ee4f10" target="_blank" rel="noopener">Suno 원곡 듣기</a>
-          <a class="link-btn" href="https://distrokid.com/lyrics/track/?id=E07DC297-CD97-4F12-848A4F6987CC0A39,1" target="_blank" rel="noopener">DistroKid 가사</a>
+      <div class="release-card">
+        <img class="release-cover" src="assets/fallen-cover.png" alt="AEBRYTS Fallen Album Cover" />
+        <div class="release-info">
+          <span class="badge">Out Now · 2026.12.01</span>
+          <h3>«Fallen»</h3>
+          <p>Dark Symphonic Synthwave · Electronic (Progressive House) · J-Pop · Japanese Vocal</p>
+          <div class="specs">
+            <div class="spec-item"><strong>Tempo / Length</strong>148 BPM · 03:30</div>
+            <div class="spec-item"><strong>Audio Spec</strong>24-bit · 48 kHz WAV</div>
+            <div class="spec-item"><strong>ISRC</strong><span class="isrc">QTAFC2668087</span></div>
+            <div class="spec-item"><strong>Credits</strong>Music &amp; Lyrics by Frostlune</div>
+            <div class="spec-item"><strong>AI Persona</strong>AEBRYTS (All audio)</div>
+          </div>
+          <div class="links">
+            <a class="link-btn primary" href="https://open.spotify.com/album/3MJ5DYQ88ff7FQ48ArTDWQ" target="_blank" rel="noopener">Spotify — Listen Now</a>
+            <a class="link-btn primary" href="https://music.youtube.com/playlist?list=OLAK5uy_l9TJq5RjPqpzIYkXALsz3PeOF6jKFKZwY" target="_blank" rel="noopener">▶ YouTube Music — Listen Now</a>
+            <a class="link-btn" href="https://distrokid.com/hyperfollow/aebryts/fallen" target="_blank" rel="noopener">HyperFollow (All Links)</a>
+            <a class="link-btn" href="https://suno.com/song/4e28d961-f0b9-4d78-bfaa-81ced3ee4f10" target="_blank" rel="noopener">Suno 원곡 듣기</a>
+            <a class="link-btn" href="https://distrokid.com/lyrics/track/?id=E07DC297-CD97-4F12-848A4F6987CC0A39,1" target="_blank" rel="noopener">DistroKid 가사</a>
+          </div>
         </div>
       </div>
-    </div>
 
-    <details class="lyrics-box">
-      <summary>
-        <span class="lyrics-summary-text">
-          <span class="label">Official Lyrics · Japanese</span>
-          <span class="sub" id="lyrics-hint">«Fallen» 정식 가사 · 눌러서 펼치기</span>
-        </span>
-        <span class="lyrics-chevron" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
-        </span>
-      </summary>
-      <div class="lyrics-body">
-        <div class="lyrics-toolbar">
-          <span class="lyrics-meta">ISRC · QTAFC2668087</span>
-          <button class="copy-lyrics" id="copy-lyrics" type="button">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" /><path d="M5.5 15H4.8A1.8 1.8 0 0 1 3 13.2V4.8A1.8 1.8 0 0 1 4.8 3h8.4A1.8 1.8 0 0 1 15 4.8v.7" /></svg>
-            <span class="copy-label">가사 복사</span>
-          </button>
-        </div>
-        <div class="lyrics-text" id="lyrics-text">今、この世界で 君に出会い
+      <details class="lyrics-box">
+        <summary>
+          <span class="lyrics-summary-text">
+            <span class="label">Official Lyrics · Japanese</span>
+            <span class="sub" id="lyrics-hint">«Fallen» 정식 가사 · 눌러서 펼치기</span>
+          </span>
+          <span class="lyrics-chevron" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6" /></svg>
+          </span>
+        </summary>
+        <div class="lyrics-body">
+          <div class="lyrics-toolbar">
+            <span class="lyrics-meta">ISRC · QTAFC2668087</span>
+            <button class="copy-lyrics" id="copy-lyrics" type="button" data-copy="#lyrics-text" aria-label="«Fallen» 가사 복사">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" /><path d="M5.5 15H4.8A1.8 1.8 0 0 1 3 13.2V4.8A1.8 1.8 0 0 1 4.8 3h8.4A1.8 1.8 0 0 1 15 4.8v.7" /></svg>
+              <span class="copy-label">가사 복사</span>
+            </button>
+          </div>
+          <div class="lyrics-text" id="lyrics-text">今、この世界で 君に出会い
 今日まで生き抜いた 張り裂けそうな胸を掴んで
 終わらない闇さえ 切り裂いていく
 君がいる ただそれだけで 何度でも立ち上がれる
@@ -707,8 +1236,317 @@
 この命 燃やし尽くしても 君と生きてく
 
 この世界で、ただ君と</div>
+        </div>
+      </details>
+    </section>
+
+    <!-- ===== Channels & Contact ===== -->
+    <section class="block" id="channels">
+      <div class="section-head">
+        <h2>Official Channels &amp; Contact</h2>
+        <span>공식 채널 5곳 · 프레스·라이선스 문의</span>
       </div>
-    </details>
+
+      <div class="channel-grid">
+        <a class="channel" href="https://open.spotify.com/artist/30TfvZJQyioUApX40Y3LwP" target="_blank" rel="noopener">
+          <span class="ch-label">Spotify · Artist</span>
+          <span class="ch-value">AEBRYTS ↗</span>
+          <span class="ch-note">아티스트 페이지 · «Fallen» 수록</span>
+        </a>
+        <a class="channel" href="https://music.youtube.com/channel/UCfVwrhvPkKxDGfvqEjaLTzw" target="_blank" rel="noopener">
+          <span class="ch-label">YouTube Music · Channel</span>
+          <span class="ch-value">AEBRYTS ↗</span>
+          <span class="ch-note">아티스트 채널</span>
+        </a>
+        <a class="channel" href="https://x.com/AEBRYTS_artist" target="_blank" rel="noopener">
+          <span class="ch-label">X (Twitter)</span>
+          <span class="ch-value">@AEBRYTS_artist ↗</span>
+          <span class="ch-note">공지 · 짧은 소식</span>
+        </a>
+        <a class="channel" href="https://www.instagram.com/aebryts/" target="_blank" rel="noopener">
+          <span class="ch-label">Instagram · Artist</span>
+          <span class="ch-value">@aebryts ↗</span>
+          <span class="ch-note">아티스트 피드</span>
+        </a>
+        <a class="channel" href="https://www.instagram.com/frostlune.aebryts/" target="_blank" rel="noopener">
+          <span class="ch-label">Instagram · Label</span>
+          <span class="ch-value">@frostlune.aebryts ↗</span>
+          <span class="ch-note">레이블 피드</span>
+        </a>
+      </div>
+
+      <div class="contact-card">
+        <div>
+          <div class="c-label">Press · Licensing · Booking</div>
+          <a class="mail" href="mailto:aebryts2026@gmail.com">aebryts2026@gmail.com</a>
+          <div class="c-note">인터뷰·기사·사용 허락 문의는 이 주소로 보내 주세요. (영문/국문 모두 가능)</div>
+        </div>
+        <div class="contact-actions">
+          <button class="copy-btn" type="button" data-copy-text="aebryts2026@gmail.com" aria-label="이메일 주소 복사">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2.5" /><path d="M5.5 15H4.8A1.8 1.8 0 0 1 3 13.2V4.8A1.8 1.8 0 0 1 4.8 3h8.4A1.8 1.8 0 0 1 15 4.8v.7" /></svg>
+            <span class="copy-label">주소 복사</span>
+          </button>
+          <a class="link-btn" href="mailto:aebryts2026@gmail.com">메일 쓰기</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Press kit downloads ===== -->
+    <section class="block" id="downloads">
+      <div class="section-head">
+        <h2>Press Kit — Asset Downloads</h2>
+        <span>원본 파일 그대로 · 규격 표기 · 클릭하면 바로 저장</span>
+      </div>
+
+      <div class="asset-group">
+        <h3>Unified Logo · AEBRYTS + Frostlune</h3>
+        <div class="asset-list">
+          <div class="asset-row">
+            <img class="asset-thumb on-dark" src="assets/aebryts-frostlune-dark.jpg" alt="통합 로고 다크 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">Unified Logo — Dark</div>
+              <div class="a-spec">640 × 640 · JPG · 44 KB · 검정 배경 전용</div>
+            </div>
+            <a class="dl-btn" href="assets/aebryts-frostlune-dark.jpg" download="AEBRYTS-Frostlune-logo-dark-640x640.jpg">JPG ↓</a>
+          </div>
+
+          <div class="asset-row">
+            <img class="asset-thumb on-light" src="assets/aebryts-frostlune-light.jpg" alt="통합 로고 라이트 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">Unified Logo — Light</div>
+              <div class="a-spec">640 × 640 · JPG · 47 KB · 흰 배경 전용</div>
+            </div>
+            <a class="dl-btn" href="assets/aebryts-frostlune-light.jpg" download="AEBRYTS-Frostlune-logo-light-640x640.jpg">JPG ↓</a>
+          </div>
+
+          <div class="asset-row">
+            <img class="asset-thumb on-dark" src="assets/aebryts-frostlune-v1.gif" alt="움직이는 통합 로고 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">Unified Logo — Animated</div>
+              <div class="a-spec">620 × 620 · GIF · 369 KB · 움직이는 버전</div>
+            </div>
+            <a class="dl-btn" href="assets/aebryts-frostlune-v1.gif" download="AEBRYTS-Frostlune-logo-animated-620x620.gif">GIF ↓</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="asset-group">
+        <h3>Artist Wordmark</h3>
+        <div class="asset-list">
+          <div class="asset-row">
+            <img class="asset-thumb on-dark" src="assets/aebryts-dark.png" alt="AEBRYTS 워드마크 다크 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">AEBRYTS Wordmark — Dark</div>
+              <div class="a-spec">760 × 380 · PNG · 71 KB · 검정 배경 전용</div>
+            </div>
+            <a class="dl-btn" href="assets/aebryts-dark.png" download="AEBRYTS-wordmark-dark-760x380.png">PNG ↓</a>
+          </div>
+
+          <div class="asset-row">
+            <img class="asset-thumb on-light" src="assets/aebryts-light.png" alt="AEBRYTS 워드마크 라이트 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">AEBRYTS Wordmark — Light</div>
+              <div class="a-spec">760 × 380 · PNG · 184 KB · 흰 배경 전용</div>
+            </div>
+            <a class="dl-btn" href="assets/aebryts-light.png" download="AEBRYTS-wordmark-light-760x380.png">PNG ↓</a>
+          </div>
+
+          <div class="asset-row">
+            <img class="asset-thumb on-dark" src="assets/aebryts-dark-avatar.png" alt="AEBRYTS 아바타 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">AEBRYTS Avatar</div>
+              <div class="a-spec">760 × 760 · PNG · 56 KB · 프로필·파비콘용 정사각형</div>
+            </div>
+            <a class="dl-btn" href="assets/aebryts-dark-avatar.png" download="AEBRYTS-avatar-760x760.png">PNG ↓</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="asset-group">
+        <h3>Label Logo · Frostlune</h3>
+        <div class="asset-list">
+          <div class="asset-row">
+            <img class="asset-thumb on-dark" src="assets/frostlune-dark.jpg" alt="Frostlune 로고 다크 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">Frostlune Logo — Dark</div>
+              <div class="a-spec">1254 × 1254 · JPG · 126 KB · 검정 배경 전용</div>
+            </div>
+            <a class="dl-btn" href="assets/frostlune-dark.jpg" download="Frostlune-logo-dark-1254x1254.jpg">JPG ↓</a>
+          </div>
+
+          <div class="asset-row">
+            <img class="asset-thumb on-light" src="assets/frostlune-light.jpg" alt="Frostlune 로고 라이트 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">Frostlune Logo — Light</div>
+              <div class="a-spec">1254 × 1254 · JPG · 181 KB · 흰 배경 전용</div>
+            </div>
+            <a class="dl-btn" href="assets/frostlune-light.jpg" download="Frostlune-logo-light-1254x1254.jpg">JPG ↓</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="asset-group">
+        <h3>«Fallen» Artwork</h3>
+        <div class="asset-list">
+          <div class="asset-row">
+            <img class="asset-thumb plain" src="assets/fallen-cover.png" alt="«Fallen» 커버 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">«Fallen» — Album Cover</div>
+              <div class="a-spec">1400 × 1400 · PNG · 3.1 MB · 1:1 아트워크</div>
+            </div>
+            <a class="dl-btn" href="assets/fallen-cover.png" download="AEBRYTS-Fallen-cover-1400x1400.png">PNG ↓</a>
+          </div>
+
+          <div class="asset-row">
+            <img class="asset-thumb plain" src="assets/fallen-banner.png" alt="«Fallen» 배너 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">«Fallen» — Wide Banner</div>
+              <div class="a-spec">1500 × 500 · PNG · 413 KB · 3:1 배너·OG 이미지용</div>
+            </div>
+            <a class="dl-btn" href="assets/fallen-banner.png" download="AEBRYTS-Fallen-banner-1500x500.png">PNG ↓</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Brand specs ===== -->
+    <section class="block" id="brand">
+      <div class="section-head">
+        <h2>Color Palette &amp; Typography</h2>
+        <span>스와치를 누르면 HEX가 복사됩니다</span>
+      </div>
+
+      <div class="palette-block">
+        <h3>Core · Brand accent</h3>
+        <div class="palette">
+          <button class="swatch" type="button" data-copy-text="#FF007A" aria-label="Accent #FF007A 복사">
+            <span class="chip" style="background:#ff007a"></span>
+            <span class="sw-meta"><span class="sw-name">Accent · Debut Pink</span><span class="hex">#FF007A</span></span>
+          </button>
+          <button class="swatch" type="button" data-copy-text="#000000" aria-label="Stage Black 복사">
+            <span class="chip" style="background:#000000;border-bottom-color:rgba(255,255,255,0.14)"></span>
+            <span class="sw-meta"><span class="sw-name">Stage · Black</span><span class="hex">#000000</span></span>
+          </button>
+          <button class="swatch" type="button" data-copy-text="#FFFFFF" aria-label="Stage White 복사">
+            <span class="chip" style="background:#ffffff"></span>
+            <span class="sw-meta"><span class="sw-name">Stage · White</span><span class="hex">#FFFFFF</span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="palette-block">
+        <h3>Dark theme · W/D 기본</h3>
+        <div class="palette">
+          <button class="swatch" type="button" data-copy-text="#07070B" aria-label="Dark background 복사">
+            <span class="chip" style="background:#07070b;border-bottom-color:rgba(255,255,255,0.14)"></span>
+            <span class="sw-meta"><span class="sw-name">Background</span><span class="hex">#07070B</span></span>
+          </button>
+          <button class="swatch" type="button" data-copy-text="#0F1017" aria-label="Dark surface 복사">
+            <span class="chip" style="background:#0f1017;border-bottom-color:rgba(255,255,255,0.14)"></span>
+            <span class="sw-meta"><span class="sw-name">Surface / Card</span><span class="hex">#0F1017</span></span>
+          </button>
+          <button class="swatch" type="button" data-copy-text="#171924" aria-label="Dark pill 복사">
+            <span class="chip" style="background:#171924;border-bottom-color:rgba(255,255,255,0.14)"></span>
+            <span class="sw-meta"><span class="sw-name">Pill / Chip</span><span class="hex">#171924</span></span>
+          </button>
+          <button class="swatch" type="button" data-copy-text="#F5F6FA" aria-label="Dark text 복사">
+            <span class="chip" style="background:#f5f6fa"></span>
+            <span class="sw-meta"><span class="sw-name">Text</span><span class="hex">#F5F6FA</span></span>
+          </button>
+          <button class="swatch" type="button" data-copy-text="#9AA0B4" aria-label="Dark muted 복사">
+            <span class="chip" style="background:#9aa0b4"></span>
+            <span class="sw-meta"><span class="sw-name">Muted text</span><span class="hex">#9AA0B4</span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="palette-block">
+        <h3>Light theme · White</h3>
+        <div class="palette">
+          <button class="swatch" type="button" data-copy-text="#F4F5F9" aria-label="Light background 복사">
+            <span class="chip" style="background:#f4f5f9"></span>
+            <span class="sw-meta"><span class="sw-name">Background</span><span class="hex">#F4F5F9</span></span>
+          </button>
+          <button class="swatch" type="button" data-copy-text="#FFFFFF" aria-label="Light surface 복사">
+            <span class="chip" style="background:#ffffff"></span>
+            <span class="sw-meta"><span class="sw-name">Surface / Card</span><span class="hex">#FFFFFF</span></span>
+          </button>
+          <button class="swatch" type="button" data-copy-text="#E8EAF2" aria-label="Light pill 복사">
+            <span class="chip" style="background:#e8eaf2"></span>
+            <span class="sw-meta"><span class="sw-name">Pill / Chip</span><span class="hex">#E8EAF2</span></span>
+          </button>
+          <button class="swatch" type="button" data-copy-text="#0D1021" aria-label="Light text 복사">
+            <span class="chip" style="background:#0d1021"></span>
+            <span class="sw-meta"><span class="sw-name">Text</span><span class="hex">#0D1021</span></span>
+          </button>
+          <button class="swatch" type="button" data-copy-text="#5A6178" aria-label="Light muted 복사">
+            <span class="chip" style="background:#5a6178"></span>
+            <span class="sw-meta"><span class="sw-name">Muted text</span><span class="hex">#5A6178</span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="spec-grid">
+        <div class="panel">
+          <h3>Typography</h3>
+          <div class="type-row">
+            <span class="t-sample" style="font-size:22px;font-weight:800;letter-spacing:-0.02em">AEBRYTS · Frostlune</span>
+            <span class="t-meta">Display / H1 · 800 · -0.02em</span>
+          </div>
+          <div class="type-row">
+            <span class="t-sample" style="font-size:18px;font-weight:700">Debut Single</span>
+            <span class="t-meta">H2 · 700 · -0.01em</span>
+          </div>
+          <div class="type-row">
+            <span class="t-sample" style="font-size:14px">Body copy · 본문 텍스트</span>
+            <span class="t-meta">Body · 14–16px · 1.6–1.78</span>
+          </div>
+          <div class="type-row">
+            <span class="t-sample" style="font-size:12px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase">Official Brand Kit</span>
+            <span class="t-meta">Eyebrow · 700 · 0.16em</span>
+          </div>
+          <div class="type-row">
+            <span class="t-sample" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;font-weight:700;letter-spacing:0.05em">QTAFC2668087</span>
+            <span class="t-meta">Mono · ui-monospace</span>
+          </div>
+          <div class="stack-line">-apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", Roboto, sans-serif</div>
+          <p class="rule-sub" style="margin:8px 0 0">웹폰트를 불러오지 않고 시스템 산세리프만 사용합니다. 인쇄물에서는 Pretendard 또는 Helvetica Neue 계열로 대체해 주세요.</p>
+        </div>
+
+        <div class="panel">
+          <h3>Logo Usage</h3>
+          <div class="match-pair">
+            <div>
+              <div class="match-cell dark"><img src="assets/aebryts-frostlune-dark.jpg" alt="검정 배경에 놓인 다크 로고 예시" /></div>
+              <div class="match-caption">Dark logo → Black</div>
+            </div>
+            <div>
+              <div class="match-cell light"><img src="assets/aebryts-frostlune-light.jpg" alt="흰 배경에 놓인 라이트 로고 예시" /></div>
+              <div class="match-caption">Light logo → White</div>
+            </div>
+          </div>
+          <ul class="rule-list">
+            <li>다크 로고는 검정(#000000) 또는 다크 배경(#07070B)에만, 라이트 로고는 흰색(#FFFFFF) 또는 #F4F5F9에만 놓습니다.</li>
+            <li>여백은 로고 높이의 1/4 이상 비웁니다. 글자·이미지·재단선이 이 안으로 들어오지 않게 하세요.</li>
+            <li>최소 크기는 디지털 가로 120px, 인쇄 30mm입니다. 그보다 작게 쓸 때는 워드마크만 사용합니다.</li>
+            <li>미리보기에는 저해상도 사본을, 인쇄·보도자료에는 위 원본 파일을 사용합니다.</li>
+          </ul>
+          <p class="rule-sub" style="margin:12px 0 8px">하지 말 것</p>
+          <ul class="rule-list deny">
+            <li>늘리거나 눌러 비율을 바꾸지 않습니다.</li>
+            <li>색을 바꾸거나 회전·기울이지 않습니다.</li>
+            <li>그림자·글로우·외곽선을 덧붙이지 않습니다.</li>
+            <li>복잡한 사진 위에 얹지 않습니다 — 그럴 때는 «Fallen» 배너를 쓰세요.</li>
+            <li>레터마크 일부를 잘라내거나 다시 조판하지 않습니다.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 Frostlune · AEBRYTS. All artwork, logos and audio © Frostlune.</span>
+      <span>Updated 2026.12.01 · <a href="mailto:aebryts2026@gmail.com" style="color:inherit">aebryts2026@gmail.com</a></span>
+    </footer>
   </div>
 
   <script>
@@ -747,27 +1585,22 @@
       setMode(saved === 'light' ? 'light' : 'dark');
     })();
 
-    (function initLyricsCopy() {
-      var btn = document.getElementById('copy-lyrics');
-      var box = document.getElementById('lyrics-text');
-      if (!btn || !box) return;
-
-      var panel = btn.closest('.lyrics-box');
+    (function initLyricsHint() {
+      var panel = document.querySelector('.lyrics-box');
       var hint = document.getElementById('lyrics-hint');
-      if (panel && hint) {
-        var HINT_OPEN = '«Fallen» 정식 가사 · 눌러서 접기';
-        var HINT_CLOSED = '«Fallen» 정식 가사 · 눌러서 펼치기';
-        var syncHint = function () {
-          hint.textContent = panel.open ? HINT_OPEN : HINT_CLOSED;
-        };
-        panel.addEventListener('toggle', syncHint);
-        syncHint();
-      }
+      if (!panel || !hint) return;
 
-      var label = btn.querySelector('.copy-label');
-      var idleLabel = label ? label.textContent : '가사 복사';
-      var timer = null;
+      var HINT_OPEN = '«Fallen» 정식 가사 · 눌러서 접기';
+      var HINT_CLOSED = '«Fallen» 정식 가사 · 눌러서 펼치기';
+      var syncHint = function () {
+        hint.textContent = panel.open ? HINT_OPEN : HINT_CLOSED;
+      };
+      panel.addEventListener('toggle', syncHint);
+      syncHint();
+    })();
 
+    /* 복사: 클립보드 API → 실패하면 execCommand 폴백 */
+    (function initCopies() {
       function legacyCopy(text) {
         var ta = document.createElement('textarea');
         ta.value = text;
@@ -783,28 +1616,47 @@
         return ok;
       }
 
-      function flash(ok) {
-        btn.classList.toggle('done', ok);
-        if (label) label.textContent = ok ? '복사됨 ✓' : '직접 복사해 주세요';
-        clearTimeout(timer);
-        timer = setTimeout(function () {
-          btn.classList.remove('done');
-          if (label) label.textContent = idleLabel;
-        }, 1900);
+      function copyText(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          return navigator.clipboard.writeText(text).then(
+            function () { return true; },
+            function () { return legacyCopy(text); }
+          );
+        }
+        return Promise.resolve(legacyCopy(text));
       }
 
-      btn.addEventListener('click', function () {
-        var text = (box.textContent || '').replace(/\s+$/, '');
-        if (!text) return flash(false);
+      var buttons = document.querySelectorAll('[data-copy], [data-copy-text]');
+      Array.prototype.forEach.call(buttons, function (btn) {
+        var label = btn.querySelector('.copy-label');
+        var hex = btn.querySelector('.hex');
+        var idleLabel = label ? label.textContent : null;
+        var idleHex = hex ? hex.textContent : null;
+        var timer = null;
 
-        if (navigator.clipboard && window.isSecureContext) {
-          navigator.clipboard.writeText(text).then(
-            function () { flash(true); },
-            function () { flash(legacyCopy(text)); }
-          );
-        } else {
-          flash(legacyCopy(text));
-        }
+        btn.addEventListener('click', function () {
+          var selector = btn.getAttribute('data-copy');
+          var target = selector ? document.querySelector(selector) : null;
+          var text = target
+            ? (target.textContent || '')
+            : (btn.getAttribute('data-copy-text') || '');
+          text = text.replace(/^\s+|\s+$/g, '');
+
+          function flash(ok) {
+            btn.classList.toggle('done', ok);
+            if (label) label.textContent = ok ? '복사됨 ✓' : '직접 복사해 주세요';
+            if (hex) hex.textContent = ok ? '복사됨 ✓' : idleHex;
+            clearTimeout(timer);
+            timer = setTimeout(function () {
+              btn.classList.remove('done');
+              if (label) label.textContent = idleLabel;
+              if (hex) hex.textContent = idleHex;
+            }, 1800);
+          }
+
+          if (!text) { flash(false); return; }
+          copyText(text).then(flash);
+        });
       });
     })();
   </script>
