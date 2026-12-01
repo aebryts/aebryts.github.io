@@ -632,8 +632,16 @@
     /* Channels */
     .channel-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 12px;
+    }
+
+    @media (max-width: 860px) {
+      .channel-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 560px) {
+      .channel-grid { grid-template-columns: minmax(0, 1fr); }
     }
 
     .channel {
@@ -673,7 +681,7 @@
     }
 
     .contact-card {
-      margin-top: 12px;
+      grid-column: span 3;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -714,6 +722,14 @@
 
     .contact-actions { display: flex; gap: 8px; flex-wrap: wrap; }
 
+    @media (max-width: 860px) {
+      .contact-card { grid-column: span 2; }
+    }
+
+    @media (max-width: 560px) {
+      .contact-card { grid-column: span 1; flex-direction: column; align-items: flex-start; }
+    }
+
     /* Press kit downloads */
     .asset-group { margin-bottom: 22px; }
     .asset-group:last-child { margin-bottom: 0; }
@@ -729,27 +745,27 @@
 
     .asset-list {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+      grid-template-columns: minmax(0, 1fr);
       gap: 10px;
     }
 
     .asset-row {
       display: grid;
-      grid-template-columns: 86px 1fr auto;
-      gap: 14px;
+      grid-template-columns: 104px 1fr auto;
+      gap: 16px;
       align-items: center;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 10px 12px;
+      padding: 10px 16px 10px 10px;
       transition: border-color 0.2s ease, background var(--transition);
     }
 
     .asset-row:hover { border-color: rgba(255, 0, 122, 0.4); }
 
     .asset-thumb {
-      width: 86px;
-      height: 56px;
+      width: 104px;
+      height: 66px;
       border-radius: 8px;
       border: 1px solid var(--hairline);
       object-fit: contain;
@@ -777,7 +793,6 @@
     .asset-row .dl-btn { justify-self: end; }
 
     @media (max-width: 560px) {
-      .asset-list { grid-template-columns: 1fr; }
       .asset-row { grid-template-columns: 66px 1fr; }
       .asset-thumb { width: 66px; height: 46px; }
       .asset-row .dl-btn { grid-column: 2; justify-self: start; }
@@ -1275,9 +1290,8 @@
           <span class="ch-value">@frostlune.aebryts ↗</span>
           <span class="ch-note">레이블 피드</span>
         </a>
-      </div>
 
-      <div class="contact-card">
+        <div class="contact-card">
         <div>
           <div class="c-label">Press · Licensing · Booking</div>
           <a class="mail" href="mailto:aebryts2026@gmail.com">aebryts2026@gmail.com</a>
@@ -1289,6 +1303,7 @@
             <span class="copy-label">주소 복사</span>
           </button>
           <a class="link-btn" href="mailto:aebryts2026@gmail.com">메일 쓰기</a>
+        </div>
         </div>
       </div>
     </section>
