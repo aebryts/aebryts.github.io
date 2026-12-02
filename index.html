@@ -225,12 +225,12 @@
 
     .logo-grid.official {
       max-width: none;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
     }
 
     body.is-parallel .logo-grid.official {
       max-width: none;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
     }
 
     .logo-card.official .logo-stage {
