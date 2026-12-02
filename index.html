@@ -218,16 +218,56 @@
       border-radius: 20px;
       overflow: hidden;
       box-shadow: var(--card-shadow);
-      display: none;
+      display: flex;
       flex-direction: column;
       transition: background var(--transition), border-color var(--transition), box-shadow var(--transition);
     }
 
-    html[data-theme="dark"] .logo-card.variant-dark { display: flex; }
-    html[data-theme="light"] .logo-card.variant-light { display: flex; }
+    .logo-grid.official {
+      max-width: none;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
 
-    body.is-parallel .logo-card.variant-dark,
-    body.is-parallel .logo-card.variant-light { display: flex; }
+    body.is-parallel .logo-grid.official {
+      max-width: none;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+
+    .logo-card.official .logo-stage {
+      height: 236px;
+      padding: 22px;
+    }
+
+    .logo-card.official .logo-stage img {
+      width: auto;
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+    }
+
+    .logo-meta.stacked {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 10px;
+    }
+
+    .dl-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .dl-row .dl-btn {
+      font-size: 11.5px;
+      padding: 6px 10px;
+    }
+
+    .logo-note {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 16px;
+      text-align: center;
+    }
 
     .logo-stage {
       padding: 24px;
@@ -972,6 +1012,7 @@
 
     .match-cell.dark { background: #000000; }
     .match-cell.light { background: #ffffff; }
+    .match-cell.offwhite { background: #f4f5f9; }
     .match-cell img { width: 100%; max-width: 150px; height: auto; display: block; }
 
     .match-caption {
@@ -986,6 +1027,8 @@
       .mode-btn { font-size: 12px; padding: 7px 11px; }
 
       .logo-stage { padding: 14px; min-height: 200px; }
+
+      .logo-card.official .logo-stage { height: 190px; padding: 16px; }
 
       .logo-meta {
         padding: 14px 16px;
@@ -1158,40 +1201,72 @@
     <section class="block" id="logos">
       <div class="section-head">
         <h2>Artist &amp; Label Logos</h2>
-        <span id="mode-caption">아티스트와 레이블 통합 로고 · Dark / Light 2종</span>
+        <span id="mode-caption">공식 로고 3종 · PNG(투명/화이트) · SVG(투명/화이트)</span>
       </div>
 
-      <div class="logo-grid" id="logo-grid">
-        <!-- Unified Dark -->
-        <div class="logo-card variant-dark">
-          <div class="logo-stage force-dark">
-            <img src="assets/aebryts-frostlune-dark.jpg" width="640" height="640"
-                 alt="AEBRYTS · Frostlune 통합 로고 — Dark (검정 배경)" />
-          </div>
-          <div class="logo-meta">
-            <div>
-              <div class="title">AEBRYTS · Frostlune — Dark</div>
-              <div class="sub">Unified logo · On Black · 640 × 640 JPG</div>
-            </div>
-            <a class="dl-btn" href="assets/aebryts-frostlune-dark.jpg" download="AEBRYTS-Frostlune-logo-dark-640x640.jpg">저장</a>
-          </div>
-        </div>
-
-        <!-- Unified Light -->
-        <div class="logo-card variant-light">
+      <div class="logo-grid official" id="logo-grid">
+        <!-- AEBRYTS · Primary (vertical) -->
+        <article class="logo-card official">
           <div class="logo-stage force-light">
-            <img src="assets/aebryts-frostlune-light.jpg" width="640" height="640"
-                 alt="AEBRYTS · Frostlune 통합 로고 — Light (흰 배경)" />
+            <img src="assets/logos/aebryts/AEBRYTS_Transparent.png" width="1536" height="768"
+                 alt="AEBRYTS 기본형 로고 — 네이비 워드마크, 투명 배경" />
           </div>
-          <div class="logo-meta">
+          <div class="logo-meta stacked">
             <div>
-              <div class="title">AEBRYTS · Frostlune — Light</div>
-              <div class="sub">Unified logo · On White · 640 × 640 JPG</div>
+              <div class="title">AEBRYTS — 기본형</div>
+              <div class="sub">Vertical lockup · 1536 × 768</div>
             </div>
-            <a class="dl-btn" href="assets/aebryts-frostlune-light.jpg" download="AEBRYTS-Frostlune-logo-light-640x640.jpg">저장</a>
+            <div class="dl-row">
+              <a class="dl-btn" href="assets/logos/aebryts/AEBRYTS_Transparent.png" download="AEBRYTS_Transparent.png">PNG · 투명</a>
+              <a class="dl-btn" href="assets/logos/aebryts/AEBRYTS_White.png" download="AEBRYTS_White.png">PNG · 화이트</a>
+              <a class="dl-btn" href="assets/logos/aebryts/AEBRYTS_Transparent.svg" download="AEBRYTS_Transparent.svg">SVG · 투명</a>
+              <a class="dl-btn" href="assets/logos/aebryts/AEBRYTS_White.svg" download="AEBRYTS_White.svg">SVG · 화이트</a>
+            </div>
           </div>
-        </div>
+        </article>
+
+        <!-- AEBRYTS · Horizontal -->
+        <article class="logo-card official">
+          <div class="logo-stage force-light">
+            <img src="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_Transparent.png" width="2560" height="1164"
+                 alt="AEBRYTS 가로형 로고 — 네이비 워드마크, 투명 배경" />
+          </div>
+          <div class="logo-meta stacked">
+            <div>
+              <div class="title">AEBRYTS — 가로형</div>
+              <div class="sub">Horizontal lockup · 2560 × 1164</div>
+            </div>
+            <div class="dl-row">
+              <a class="dl-btn" href="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_Transparent.png" download="AEBRYTS_Horizontal_Transparent.png">PNG · 투명</a>
+              <a class="dl-btn" href="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_White.png" download="AEBRYTS_Horizontal_White.png">PNG · 화이트</a>
+              <a class="dl-btn" href="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_Transparent.svg" download="AEBRYTS_Horizontal_Transparent.svg">SVG · 투명</a>
+              <a class="dl-btn" href="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_White.svg" download="AEBRYTS_Horizontal_White.svg">SVG · 화이트</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Frostlune · Label -->
+        <article class="logo-card official">
+          <div class="logo-stage force-light">
+            <img src="assets/logos/frostlune/Frostlune_Transparent.png" width="1254" height="1254"
+                 alt="Frostlune 레이블 로고 — 네이비와 핑크, 투명 배경" />
+          </div>
+          <div class="logo-meta stacked">
+            <div>
+              <div class="title">Frostlune — 레이블</div>
+              <div class="sub">Label logo · 1254 × 1254</div>
+            </div>
+            <div class="dl-row">
+              <a class="dl-btn" href="assets/logos/frostlune/Frostlune_Transparent.png" download="Frostlune_Transparent.png">PNG · 투명</a>
+              <a class="dl-btn" href="assets/logos/frostlune/Frostlune_White.png" download="Frostlune_White.png">PNG · 화이트</a>
+              <a class="dl-btn" href="assets/logos/frostlune/Frostlune_Transparent.svg" download="Frostlune_Transparent.svg">SVG · 투명</a>
+              <a class="dl-btn" href="assets/logos/frostlune/Frostlune_White.svg" download="Frostlune_White.svg">SVG · 화이트</a>
+            </div>
+          </div>
+        </article>
       </div>
+
+      <p class="logo-note">2026.12 공식 세트 · 모두 순수 벡터(SVG) 원본입니다. ‘투명’은 배경 없이 네이비 로고만 담긴 파일, ‘화이트’는 흰 배경이 포함된 파일이라 어두운 배경에는 그대로 쓰지 않습니다. 미리보기는 투명 PNG 기준입니다.</p>
     </section>
 
     <!-- ===== Release ===== -->
@@ -1345,7 +1420,7 @@
       </div>
 
       <div class="asset-group">
-        <h3>Unified Logo · AEBRYTS + Frostlune</h3>
+        <h3>Unified Logo · AEBRYTS + Frostlune (통합 락업)</h3>
         <div class="asset-list">
           <div class="asset-row">
             <img class="asset-thumb on-dark" src="assets/aebryts-frostlune-dark.jpg" alt="통합 로고 다크 미리보기" loading="lazy" />
@@ -1377,26 +1452,90 @@
       </div>
 
       <div class="asset-group">
-        <h3>Artist Wordmark</h3>
+        <h3>Artist Logo · AEBRYTS — 기본형 (Vertical)</h3>
         <div class="asset-list">
           <div class="asset-row">
-            <img class="asset-thumb on-dark" src="assets/aebryts-dark.png" alt="AEBRYTS 워드마크 다크 미리보기" loading="lazy" />
+            <img class="asset-thumb on-light" src="assets/logos/aebryts/AEBRYTS_Transparent.png" alt="AEBRYTS 기본형 로고 PNG 투명 미리보기" loading="lazy" />
             <div class="asset-meta">
-              <div class="a-name">AEBRYTS Wordmark — Dark</div>
-              <div class="a-spec">760 × 380 · PNG · 71 KB · 검정 배경 전용</div>
+              <div class="a-name">AEBRYTS 기본형 — PNG · 투명</div>
+              <div class="a-spec">1536 × 768 · PNG · 65 KB · 배경 없음</div>
             </div>
-            <a class="dl-btn" href="assets/aebryts-dark.png" download="AEBRYTS-wordmark-dark-760x380.png">PNG ↓</a>
+            <a class="dl-btn" href="assets/logos/aebryts/AEBRYTS_Transparent.png" download="AEBRYTS_Transparent.png">PNG ↓</a>
           </div>
 
           <div class="asset-row">
-            <img class="asset-thumb on-light" src="assets/aebryts-light.png" alt="AEBRYTS 워드마크 라이트 미리보기" loading="lazy" />
+            <img class="asset-thumb on-light" src="assets/logos/aebryts/AEBRYTS_White.png" alt="AEBRYTS 기본형 로고 PNG 화이트 미리보기" loading="lazy" />
             <div class="asset-meta">
-              <div class="a-name">AEBRYTS Wordmark — Light</div>
-              <div class="a-spec">760 × 380 · PNG · 184 KB · 흰 배경 전용</div>
+              <div class="a-name">AEBRYTS 기본형 — PNG · 화이트</div>
+              <div class="a-spec">1536 × 768 · PNG · 68 KB · 흰 배경 포함</div>
             </div>
-            <a class="dl-btn" href="assets/aebryts-light.png" download="AEBRYTS-wordmark-light-760x380.png">PNG ↓</a>
+            <a class="dl-btn" href="assets/logos/aebryts/AEBRYTS_White.png" download="AEBRYTS_White.png">PNG ↓</a>
           </div>
 
+          <div class="asset-row">
+            <img class="asset-thumb on-light" src="assets/logos/aebryts/AEBRYTS_Transparent.svg" alt="AEBRYTS 기본형 로고 SVG 투명 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">AEBRYTS 기본형 — SVG · 투명</div>
+              <div class="a-spec">1536 × 768 · SVG · 11 KB · 벡터 원본</div>
+            </div>
+            <a class="dl-btn" href="assets/logos/aebryts/AEBRYTS_Transparent.svg" download="AEBRYTS_Transparent.svg">SVG ↓</a>
+          </div>
+
+          <div class="asset-row">
+            <img class="asset-thumb on-light" src="assets/logos/aebryts/AEBRYTS_White.svg" alt="AEBRYTS 기본형 로고 SVG 화이트 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">AEBRYTS 기본형 — SVG · 화이트</div>
+              <div class="a-spec">1536 × 768 · SVG · 11 KB · 흰 배경 포함 벡터</div>
+            </div>
+            <a class="dl-btn" href="assets/logos/aebryts/AEBRYTS_White.svg" download="AEBRYTS_White.svg">SVG ↓</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="asset-group">
+        <h3>Artist Logo · AEBRYTS — 가로형 (Horizontal)</h3>
+        <div class="asset-list">
+          <div class="asset-row">
+            <img class="asset-thumb on-light" src="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_Transparent.png" alt="AEBRYTS 가로형 로고 PNG 투명 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">AEBRYTS 가로형 — PNG · 투명</div>
+              <div class="a-spec">2560 × 1164 · PNG · 75 KB · 배경 없음</div>
+            </div>
+            <a class="dl-btn" href="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_Transparent.png" download="AEBRYTS_Horizontal_Transparent.png">PNG ↓</a>
+          </div>
+
+          <div class="asset-row">
+            <img class="asset-thumb on-light" src="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_White.png" alt="AEBRYTS 가로형 로고 PNG 화이트 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">AEBRYTS 가로형 — PNG · 화이트</div>
+              <div class="a-spec">2560 × 1164 · PNG · 78 KB · 흰 배경 포함</div>
+            </div>
+            <a class="dl-btn" href="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_White.png" download="AEBRYTS_Horizontal_White.png">PNG ↓</a>
+          </div>
+
+          <div class="asset-row">
+            <img class="asset-thumb on-light" src="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_Transparent.svg" alt="AEBRYTS 가로형 로고 SVG 투명 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">AEBRYTS 가로형 — SVG · 투명</div>
+              <div class="a-spec">2560 × 1164 · SVG · 29 KB · 벡터 원본</div>
+            </div>
+            <a class="dl-btn" href="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_Transparent.svg" download="AEBRYTS_Horizontal_Transparent.svg">SVG ↓</a>
+          </div>
+
+          <div class="asset-row">
+            <img class="asset-thumb on-light" src="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_White.svg" alt="AEBRYTS 가로형 로고 SVG 화이트 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">AEBRYTS 가로형 — SVG · 화이트</div>
+              <div class="a-spec">2560 × 1164 · SVG · 29 KB · 흰 배경 포함 벡터</div>
+            </div>
+            <a class="dl-btn" href="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_White.svg" download="AEBRYTS_Horizontal_White.svg">SVG ↓</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="asset-group">
+        <h3>Artist Avatar · Profile Image</h3>
+        <div class="asset-list">
           <div class="asset-row">
             <img class="asset-thumb on-dark" src="assets/aebryts-dark-avatar.png" alt="AEBRYTS 아바타 미리보기" loading="lazy" />
             <div class="asset-meta">
@@ -1412,21 +1551,39 @@
         <h3>Label Logo · Frostlune</h3>
         <div class="asset-list">
           <div class="asset-row">
-            <img class="asset-thumb on-dark" src="assets/frostlune-dark.jpg" alt="Frostlune 로고 다크 미리보기" loading="lazy" />
+            <img class="asset-thumb on-light" src="assets/logos/frostlune/Frostlune_Transparent.png" alt="Frostlune 로고 PNG 투명 미리보기" loading="lazy" />
             <div class="asset-meta">
-              <div class="a-name">Frostlune Logo — Dark</div>
-              <div class="a-spec">1254 × 1254 · JPG · 126 KB · 검정 배경 전용</div>
+              <div class="a-name">Frostlune — PNG · 투명</div>
+              <div class="a-spec">1254 × 1254 · PNG · 64 KB · 배경 없음</div>
             </div>
-            <a class="dl-btn" href="assets/frostlune-dark.jpg" download="Frostlune-logo-dark-1254x1254.jpg">JPG ↓</a>
+            <a class="dl-btn" href="assets/logos/frostlune/Frostlune_Transparent.png" download="Frostlune_Transparent.png">PNG ↓</a>
           </div>
 
           <div class="asset-row">
-            <img class="asset-thumb on-light" src="assets/frostlune-light.jpg" alt="Frostlune 로고 라이트 미리보기" loading="lazy" />
+            <img class="asset-thumb on-light" src="assets/logos/frostlune/Frostlune_White.png" alt="Frostlune 로고 PNG 화이트 미리보기" loading="lazy" />
             <div class="asset-meta">
-              <div class="a-name">Frostlune Logo — Light</div>
-              <div class="a-spec">1254 × 1254 · JPG · 181 KB · 흰 배경 전용</div>
+              <div class="a-name">Frostlune — PNG · 화이트</div>
+              <div class="a-spec">1254 × 1254 · PNG · 69 KB · 흰 배경 포함</div>
             </div>
-            <a class="dl-btn" href="assets/frostlune-light.jpg" download="Frostlune-logo-light-1254x1254.jpg">JPG ↓</a>
+            <a class="dl-btn" href="assets/logos/frostlune/Frostlune_White.png" download="Frostlune_White.png">PNG ↓</a>
+          </div>
+
+          <div class="asset-row">
+            <img class="asset-thumb on-light" src="assets/logos/frostlune/Frostlune_Transparent.svg" alt="Frostlune 로고 SVG 투명 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">Frostlune — SVG · 투명</div>
+              <div class="a-spec">1254 × 1254 · SVG · 16 KB · 벡터 원본</div>
+            </div>
+            <a class="dl-btn" href="assets/logos/frostlune/Frostlune_Transparent.svg" download="Frostlune_Transparent.svg">SVG ↓</a>
+          </div>
+
+          <div class="asset-row">
+            <img class="asset-thumb on-light" src="assets/logos/frostlune/Frostlune_White.svg" alt="Frostlune 로고 SVG 화이트 미리보기" loading="lazy" />
+            <div class="asset-meta">
+              <div class="a-name">Frostlune — SVG · 화이트</div>
+              <div class="a-spec">1254 × 1254 · SVG · 16 KB · 흰 배경 포함 벡터</div>
+            </div>
+            <a class="dl-btn" href="assets/logos/frostlune/Frostlune_White.svg" download="Frostlune_White.svg">SVG ↓</a>
           </div>
         </div>
       </div>
@@ -1563,19 +1720,20 @@
           <h3>Logo Usage</h3>
           <div class="match-pair">
             <div>
-              <div class="match-cell dark"><img src="assets/aebryts-frostlune-dark.jpg" alt="검정 배경에 놓인 다크 로고 예시" /></div>
-              <div class="match-caption">Dark logo → Black</div>
+              <div class="match-cell offwhite"><img src="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_Transparent.png" alt="밝은 회색 배경에 놓인 AEBRYTS 가로형 로고 예시" /></div>
+              <div class="match-caption">Transparent → 밝은 배경</div>
             </div>
             <div>
-              <div class="match-cell light"><img src="assets/aebryts-frostlune-light.jpg" alt="흰 배경에 놓인 라이트 로고 예시" /></div>
-              <div class="match-caption">Light logo → White</div>
+              <div class="match-cell light"><img src="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_White.png" alt="흰 배경에 놓인 AEBRYTS 가로형 로고(White) 예시" /></div>
+              <div class="match-caption">White 파일 → 흰 배경</div>
             </div>
           </div>
           <ul class="rule-list">
-            <li>다크 로고는 검정(#000000) 또는 다크 배경(#07070B)에만, 라이트 로고는 흰색(#FFFFFF) 또는 #F4F5F9에만 놓습니다.</li>
+            <li>공식 로고는 네이비(#0A0B25)와 핑크 액센트로 이루어져 있어 흰색(#FFFFFF)이나 #F4F5F9 같은 밝은 배경에만 놓습니다. 배경을 직접 잡을 때는 ‘투명’ 파일, 흰 배경이 필요할 때는 ‘White’ 파일을 씁니다.</li>
             <li>여백은 로고 높이의 1/4 이상 비웁니다. 글자·이미지·재단선이 이 안으로 들어오지 않게 하세요.</li>
-            <li>최소 크기는 디지털 가로 120px, 인쇄 30mm입니다. 그보다 작게 쓸 때는 워드마크만 사용합니다.</li>
-            <li>미리보기에는 저해상도 사본을, 인쇄·보도자료에는 위 원본 파일을 사용합니다.</li>
+            <li>최소 크기는 기본형 디지털 가로 120px·인쇄 30mm, 가로형 디지털 가로 220px·인쇄 55mm입니다. 그보다 작게 쓸 때는 심볼을 빼고 워드마크만 사용합니다.</li>
+            <li>어두운 배경(검정·#07070B)과 사진 위에는 로고를 얹지 않습니다 — 현재 세트에는 어두운 배경용 리버스 버전이 없습니다. 그럴 때는 «Fallen» 배너를 쓰세요.</li>
+            <li>미리보기에는 저해상도 사본을, 인쇄·보도자료에는 위 원본 파일(SVG 우선)을 사용합니다.</li>
           </ul>
           <p class="rule-sub" style="margin:12px 0 8px">하지 말 것</p>
           <ul class="rule-list deny">
@@ -1591,16 +1749,16 @@
 
     <footer>
       <span>© 2026 Frostlune · AEBRYTS. All artwork, logos and audio © Frostlune.</span>
-      <span>Updated 2026.12.01 · <a href="mailto:aebryts2026@gmail.com" style="color:inherit">aebryts2026@gmail.com</a></span>
+      <span>Updated 2026.12.02 · <a href="mailto:aebryts2026@gmail.com" style="color:inherit">aebryts2026@gmail.com</a></span>
     </footer>
   </div>
 
   <script>
     var THEME_KEY = 'aebryts_theme';
     var CAPTIONS = {
-      dark: '아티스트와 레이블 통합 로고 · Dark / Light 2종',
-      light: '아티스트와 레이블 통합 로고 · Dark / Light 2종',
-      parallel: '다크 & 라이트 통합 로고 2종 나란히 비교 중'
+      dark: '공식 로고 3종 · PNG(투명/화이트) · SVG(투명/화이트)',
+      light: '공식 로고 3종 · PNG(투명/화이트) · SVG(투명/화이트)',
+      parallel: '공식 로고 3종을 한눈에 비교 중'
     };
 
     function setMode(mode) {
