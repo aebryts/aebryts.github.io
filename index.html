@@ -149,7 +149,7 @@ p{margin:0}
 }
 
 /* ============================================================
-   NAV — dark stage trim, logo on its light plate
+   NAV — dark stage trim, reverse lockup set straight on the stage
    ============================================================ */
 .nav{
   position:fixed;top:0;left:0;right:0;z-index:100;
@@ -165,9 +165,9 @@ p{margin:0}
   background:radial-gradient(60% 140% at 12% 0%,rgba(255,0,122,.16),rgba(255,0,122,0) 70%);
 }
 .nav-in{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;height:64px}
-.brand{display:inline-flex;align-items:center;background:#F5F6FA;border-radius:4px;padding:7px 10px;box-shadow:0 8px 22px -14px rgba(0,0,0,.9)}
-.brand img{height:17px;width:auto;display:block}
-@media (max-width:640px){.brand{padding:6px 8px}.brand img{height:14px}}
+.brand{display:inline-flex;align-items:center;padding:4px 0}
+.brand img{height:19px;width:auto;display:block;filter:drop-shadow(0 6px 20px rgba(0,0,0,.6))}
+@media (max-width:640px){.brand img{height:16px}}
 .nav-links{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px)}
 .nav-links a{
   font-family:var(--display);font-size:.72rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
@@ -244,17 +244,12 @@ p{margin:0}
   .hero-eyebrow .sep{display:none}
 }
 
-/* the official lockup sits on a light plate: the mark is navy, for light grounds only */
+/* official lockup sits straight on the stage: the dark-ground (reverse) SVG is white mark + pink accent */
 .hero-mark{margin:0 0 clamp(20px,3.2vh,30px);line-height:0}
-.mark-plate{
-  display:inline-flex;align-items:center;justify-content:center;
-  background:#F5F6FA;border-radius:3px;
-  padding:clamp(13px,1.9vw,20px) clamp(18px,2.6vw,30px);
-  box-shadow:0 30px 70px -34px rgba(255,0,122,.55),0 0 0 1px rgba(255,255,255,.06);
+.hero-mark img{
+  display:block;width:clamp(210px,31vw,384px);height:auto;max-width:100%;
+  filter:drop-shadow(0 20px 46px rgba(255,0,122,.26))
 }
-.mark-plate img{display:block;width:clamp(196px,29vw,356px);height:auto;max-width:100%}
-.mark-plate--sm{padding:10px 14px;border-radius:3px;box-shadow:0 18px 40px -28px rgba(255,0,122,.45)}
-.mark-plate--sm img{width:clamp(84px,9vw,104px)}
 
 .tagline{
   font-family:var(--display);font-weight:300;
@@ -330,7 +325,7 @@ p{margin:0}
   .hero-inner{padding-top:clamp(12px,2vh,28px);padding-bottom:clamp(10px,2vh,24px)}
   .hero-eyebrow{font-size:.58rem;letter-spacing:.2em;gap:.5em}
   .hero-eyebrow .sep{width:12px}
-  .hero-mark .mark-plate img{width:min(62vw,270px)}
+  .hero-mark img{width:min(66vw,290px)}
   .tagline{font-size:1.02rem;max-width:24ch}
   .hero-sub{font-size:.9rem}
   .hero-actions{gap:10px;margin-top:16px}
@@ -513,7 +508,8 @@ section[id]{scroll-margin-top:84px}
 .facts dd{margin:0;font-size:.86rem;text-align:right}
 .label-panel{grid-template-columns:auto minmax(0,1fr);align-items:center;gap:16px}
 .label-panel .label-copy{display:grid;gap:6px;min-width:0}
-.label-panel .mark-plate{flex:0 0 auto}
+.label-panel .label-mark{flex:0 0 auto;display:inline-flex;align-items:center}
+.label-panel .label-mark img{display:block;width:clamp(78px,8.6vw,98px);height:auto}
 @media (max-width:560px){.label-panel{grid-template-columns:1fr;justify-items:start;gap:12px}}
 .label-panel p{font-size:.82rem;line-height:1.65;color:rgba(245,246,250,.6)}
 .channels{margin-top:18px;border-top:1px solid var(--hair);padding-top:22px}
@@ -553,9 +549,17 @@ section[id]{scroll-margin-top:84px}
 .marks{display:grid;gap:16px;margin-top:clamp(30px,4vw,48px);grid-template-columns:minmax(0,1fr)}
 @media (min-width:760px){.marks{grid-template-columns:1fr 1fr}}
 .mark-card{border:1px solid var(--line);border-radius:4px;overflow:hidden;background:rgba(255,255,255,.02)}
-.mark-stage{display:flex;align-items:center;justify-content:center;height:200px;padding:26px;background:#F5F6FA}
-.mark-stage img{max-width:100%;max-height:100%;width:auto;object-fit:contain}
-.mark-stage img.is-square{max-height:148px}
+.mark-stage{display:grid;grid-template-columns:1fr 1fr;height:200px}
+.mark-half{display:flex;align-items:center;justify-content:center;min-width:0;padding:24px}
+.mark-half--light{background:#F5F6FA}
+.mark-half--dark{background:#07070B}
+.mark-half img{max-width:100%;max-height:100%;width:auto;object-fit:contain}
+.mark-half img.is-square{max-height:140px}
+@media (max-width:640px){
+  .mark-stage{grid-template-columns:1fr;height:auto}
+  .mark-half{padding:20px 18px;min-height:112px}
+  .mark-half img.is-square{max-height:120px}
+}
 .mark-label{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:12px 16px;font-size:.78rem}
 .mark-label span{font-family:var(--display);font-size:.56rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,246,250,.4)}
 .marks-note{margin-top:14px;font-size:.74rem;line-height:1.7;color:rgba(245,246,250,.42);max-width:70ch}
@@ -596,7 +600,7 @@ section[id]{scroll-margin-top:84px}
 <header class="nav">
   <div class="wrap nav-in">
     <a class="brand" href="#top" aria-label="AEBRYTS — back to top">
-      <img src="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_Trimmed.svg" alt="AEBRYTS" width="1764" height="313" />
+      <img src="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_Dark.svg" alt="AEBRYTS" width="1764" height="313" />
     </a>
     <nav class="nav-links" aria-label="Sections">
       <a href="#releases">Releases</a>
@@ -618,7 +622,7 @@ section[id]{scroll-margin-top:84px}
           </p>
 
           <h1 class="hero-mark reveal">
-            <span class="mark-plate"><img src="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_Trimmed.svg" alt="AEBRYTS" width="1764" height="313" /></span>
+            <img src="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_Dark.svg" alt="AEBRYTS" width="1764" height="313" />
           </h1>
 
           <p class="tagline reveal">One voice, two extremes.</p>
@@ -831,7 +835,7 @@ section[id]{scroll-margin-top:84px}
           </div>
 
           <div class="panel label-panel reveal">
-            <span class="mark-plate mark-plate--sm"><img src="assets/logos/frostlune/Frostlune_Trimmed.svg" alt="Frostlune" width="935" height="709" loading="lazy" /></span>
+            <span class="label-mark"><img src="assets/logos/frostlune/Frostlune_Dark.svg" alt="Frostlune" width="935" height="709" loading="lazy" /></span>
             <div class="label-copy">
               <p class="panel-k">Label</p>
               <p>Frostlune은 AEBRYTS의 레이블이자 올인원 프로덕션 하우스입니다. 음악과 비주얼의 경계 없이 모든 제작 과정을 하나의 시선으로 설계합니다.</p>
@@ -889,15 +893,21 @@ section[id]{scroll-margin-top:84px}
 
       <div class="marks">
         <article class="mark-card reveal">
-          <div class="mark-stage"><img src="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_Trimmed.svg" alt="AEBRYTS — horizontal lockup, navy wordmark with pink accent" width="1764" height="313" loading="lazy" /></div>
-          <p class="mark-label">AEBRYTS — 가로형 <span>Horizontal lockup</span></p>
+          <div class="mark-stage">
+            <div class="mark-half mark-half--light"><img src="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_Light.svg" alt="AEBRYTS — horizontal lockup on a light ground: navy wordmark with pink accent" width="1764" height="313" loading="lazy" /></div>
+            <div class="mark-half mark-half--dark"><img src="assets/logos/aebryts-horizontal/AEBRYTS_Horizontal_Dark.svg" alt="AEBRYTS — horizontal lockup on a dark ground: white wordmark with pink accent" width="1764" height="313" loading="lazy" /></div>
+          </div>
+          <p class="mark-label">AEBRYTS — 가로형 <span>Horizontal · light / dark</span></p>
         </article>
         <article class="mark-card reveal">
-          <div class="mark-stage"><img class="is-square" src="assets/logos/frostlune/Frostlune_Trimmed.svg" alt="Frostlune — label mark, navy and pink" width="935" height="709" loading="lazy" /></div>
-          <p class="mark-label">Frostlune — 레이블 <span>Label mark</span></p>
+          <div class="mark-stage">
+            <div class="mark-half mark-half--light"><img class="is-square" src="assets/logos/frostlune/Frostlune_Light.svg" alt="Frostlune — label mark on a light ground: navy and pink" width="935" height="709" loading="lazy" /></div>
+            <div class="mark-half mark-half--dark"><img class="is-square" src="assets/logos/frostlune/Frostlune_Dark.svg" alt="Frostlune — label mark on a dark ground: white and pink" width="935" height="709" loading="lazy" /></div>
+          </div>
+          <p class="mark-label">Frostlune — 레이블 <span>Label · light / dark</span></p>
         </article>
       </div>
-      <p class="marks-note reveal">공식 로고 2종, 모두 순수 벡터 원본입니다. 네이비·핑크 단색이라 밝은 배경 전용이며, 어두운 배경용 리버스 버전은 아직 없습니다. 여백은 로고 높이의 1/4 이상 비우고 색·비율은 바꾸지 않습니다. 원본 SVG와 고해상도 PNG는 문의 시 제공합니다.</p>
+      <p class="marks-note reveal">공식 로고 2종, 모두 순수 벡터입니다. 밝은 배경에는 네이비 원본(Light), 어두운 배경에는 네이비를 화이트로 바꾼 리버스(Dark)를 씁니다. 리버스는 형태·비율·핑크 액센트가 원본과 같습니다. 여백은 로고 높이의 1/4 이상 비우고 색·비율은 바꾸지 않습니다. 원본 SVG와 고해상도 PNG는 문의 시 제공합니다.</p>
     </div>
   </section>
 </main>
