@@ -549,14 +549,14 @@ section[id]{scroll-margin-top:84px}
 .marks{display:grid;gap:16px;margin-top:clamp(30px,4vw,48px);grid-template-columns:minmax(0,1fr)}
 @media (min-width:760px){.marks{grid-template-columns:1fr 1fr}}
 .mark-card{border:1px solid var(--line);border-radius:4px;overflow:hidden;background:rgba(255,255,255,.02)}
-.mark-stage{display:grid;grid-template-columns:1fr 1fr;height:200px}
-.mark-half{display:flex;align-items:center;justify-content:center;min-width:0;padding:24px}
+.mark-stage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr);height:200px}
+.mark-half{display:flex;align-items:center;justify-content:center;min-width:0;min-height:0;padding:24px}
 .mark-half--light{background:#F5F6FA}
 .mark-half--dark{background:#07070B}
-.mark-half img{max-width:100%;max-height:100%;width:auto;object-fit:contain}
+.mark-half img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 .mark-half img.is-square{max-height:140px}
 @media (max-width:640px){
-  .mark-stage{grid-template-columns:1fr;height:auto}
+  .mark-stage{grid-template-columns:1fr;grid-template-rows:none;height:auto}
   .mark-half{padding:20px 18px;min-height:112px}
   .mark-half img.is-square{max-height:120px}
 }
