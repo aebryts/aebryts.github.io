@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta http-equiv="cache-control" content="no-store" />
 <title>_view — 390×844 preview</title>
 <style>
   html,body{margin:0;height:100%;background:#1b1d24;display:flex;align-items:center;justify-content:center;font-family:-apple-system,sans-serif}
@@ -12,6 +13,7 @@
 </style>
 </head>
 <body>
-<div class="phone"><div class="screen"><iframe src="/?v=phone5" title="AEBRYTS mobile preview"></iframe></div></div>
+<div class="phone"><div class="screen"><iframe id="pv" title="AEBRYTS mobile preview"></iframe></div></div>
+<script>document.getElementById('pv').src='/?v='+Date.now();</script>
 </body>
 </html>
