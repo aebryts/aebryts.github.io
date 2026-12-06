@@ -248,7 +248,7 @@ p{margin:0}
 }
 .mark-plate img{display:block;width:clamp(196px,29vw,356px);height:auto;max-width:100%}
 .mark-plate--sm{padding:10px 14px;border-radius:3px;box-shadow:0 18px 40px -28px rgba(255,0,122,.45)}
-.mark-plate--sm img{width:clamp(96px,11vw,126px)}
+.mark-plate--sm img{width:clamp(84px,9vw,104px)}
 
 .tagline{
   font-family:var(--display);font-weight:300;
@@ -468,29 +468,29 @@ section[id]{scroll-margin-top:84px}
     linear-gradient(180deg,#0F1017 0%,#0B0C12 100%);
 }
 .about-grid{display:grid;gap:18px}
-@media (min-width:900px){.about-grid{grid-template-columns:1.15fr .85fr;align-items:start}}
+@media (min-width:900px){.about-grid{grid-template-columns:1.15fr .85fr}}
 .panel{
   background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:4px;
   padding:clamp(20px,3vw,28px);display:grid;gap:16px;align-content:start
 }
 .panel-k{font-family:var(--display);font-size:.6rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:rgba(245,246,250,.45)}
-.bio-tabs{display:inline-flex;gap:4px;background:rgba(255,255,255,.04);border:1px solid var(--hair);border-radius:999px;padding:4px;width:max-content}
-.tab{
+.bio-tabs{display:inline-flex;gap:4px;background:rgba(255,255,255,.04);border:1px solid var(--hair);border-radius:999px;padding:4px;width:max-content}.tab{
   font-family:var(--display);font-size:.66rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;
   color:rgba(245,246,250,.55);padding:7px 14px;border-radius:999px;transition:background .25s var(--ease),color .25s var(--ease)
 }
 .tab:hover{color:var(--text)}
 .tab[aria-pressed="true"]{background:var(--accent);color:#fff}
-.bio-body{min-height:11.5em}
+.bio-card{grid-template-rows:auto auto 1fr;align-content:stretch}
+.bio-body{min-height:9em}
 .bio-text{font-size:clamp(.95rem,1.3vw,1.04rem);line-height:1.8;color:rgba(245,246,250,.82)}
-.bio-foot{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bio-foot{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;align-self:end}
 .bio-hint{font-size:.72rem;color:rgba(245,246,250,.4)}
 .about-side{display:grid;gap:18px;align-content:start}
 .facts{margin:0;border-top:1px solid var(--hair)}
 .facts div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid var(--hair)}
 .facts dt{font-family:var(--display);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,246,250,.42);padding-top:3px}
 .facts dd{margin:0;font-size:.86rem;text-align:right}
-.label-panel{grid-template-columns:auto minmax(0,1fr);align-items:center;gap:18px}
+.label-panel{grid-template-columns:auto minmax(0,1fr);align-items:center;gap:16px}
 .label-panel .label-copy{display:grid;gap:6px}
 .label-panel p{font-size:.82rem;line-height:1.65;color:rgba(245,246,250,.6)}
 .channels{margin-top:18px;border-top:1px solid var(--hair);padding-top:22px}
@@ -532,7 +532,7 @@ section[id]{scroll-margin-top:84px}
 .mark-card{border:1px solid var(--line);border-radius:4px;overflow:hidden;background:rgba(255,255,255,.02)}
 .mark-stage{display:flex;align-items:center;justify-content:center;height:200px;padding:26px;background:#F5F6FA}
 .mark-stage img{max-width:100%;max-height:100%;width:auto;object-fit:contain}
-.mark-stage img.is-square{max-height:132px}
+.mark-stage img.is-square{max-height:148px}
 .mark-label{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:12px 16px;font-size:.78rem}
 .mark-label span{font-family:var(--display);font-size:.56rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,246,250,.4)}
 .marks-note{margin-top:14px;font-size:.74rem;line-height:1.7;color:rgba(245,246,250,.42);max-width:70ch}
@@ -663,8 +663,8 @@ section[id]{scroll-margin-top:84px}
           </dl>
           <div class="links">
             <a class="link-btn primary" href="https://open.spotify.com/album/3MJ5DYQ88ff7FQ48ArTDWQ" target="_blank" rel="noopener">Spotify</a>
-            <a class="link-btn primary" href="https://music.youtube.com/playlist?list=OLAK5uy_l9TJq5RjPqpzIYkXALsz3PeOF6jKFKZwY" target="_blank" rel="noopener">YouTube Music</a>
-            <a class="link-btn primary" href="https://www.youtube.com/watch?v=5e8NqyHDkO4" target="_blank" rel="noopener">Music video</a>
+            <a class="link-btn" href="https://music.youtube.com/playlist?list=OLAK5uy_l9TJq5RjPqpzIYkXALsz3PeOF6jKFKZwY" target="_blank" rel="noopener">YouTube Music</a>
+            <a class="link-btn" href="https://www.youtube.com/watch?v=5e8NqyHDkO4" target="_blank" rel="noopener">Music video</a>
           </div>
           <div class="sub-links">
             <a href="https://www.youtube.com/watch?v=yAvWgHB-0WM" target="_blank" rel="noopener">Official audio</a>
