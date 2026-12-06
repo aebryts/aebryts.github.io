@@ -237,6 +237,10 @@ p{margin:0}
   color:rgba(245,246,250,.52);margin-bottom:clamp(20px,3.4vh,36px)
 }
 .hero-eyebrow .sep{width:20px;height:1px;background:rgba(245,246,250,.28)}
+@media (max-width:560px){
+  .hero-eyebrow{flex-direction:column;align-items:flex-start;gap:.3em}
+  .hero-eyebrow .sep{display:none}
+}
 
 /* the official lockup sits on a light plate: the mark is navy, for light grounds only */
 .hero-mark{margin:0 0 clamp(20px,3.2vh,30px);line-height:0}
@@ -321,15 +325,17 @@ p{margin:0}
   .hero-copy{text-align:left}
 }
 @media (max-width:640px){
-  .hero-inner{padding-top:clamp(18px,3vh,36px);padding-bottom:clamp(14px,3vh,30px)}
-  .hero-eyebrow{font-size:.6rem;letter-spacing:.2em;gap:.6em}
+  .hero-inner{padding-top:clamp(12px,2vh,28px);padding-bottom:clamp(10px,2vh,24px)}
+  .hero-eyebrow{font-size:.58rem;letter-spacing:.2em;gap:.5em}
   .hero-eyebrow .sep{width:12px}
-  .mark-plate img{width:min(62vw,270px)}
+  .hero-mark .mark-plate img{width:min(62vw,270px)}
   .tagline{font-size:1.02rem;max-width:24ch}
   .hero-sub{font-size:.9rem}
   .hero-actions{gap:10px;margin-top:20px}
   .btn{padding:12px 18px;font-size:.7rem;letter-spacing:.14em}
-  .hero-cover{width:min(70%,300px)}
+  .tab{padding:6px 11px;font-size:.62rem;letter-spacing:.14em}
+  .btn--sm{padding:9px 13px;font-size:.64rem}
+  .hero-cover{width:min(66%,284px)}
   .listen{padding:8px 14px 8px 8px;gap:10px}
   .listen-btn{width:34px;height:34px}
   .listen-title{font-size:.7rem}
@@ -383,6 +389,12 @@ section[id]{scroll-margin-top:84px}
 .album-facts{margin:6px 0 0;border-top:1px solid var(--hair)}
 .album-facts div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--hair)}
 .album-facts dt{font-family:var(--display);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,246,250,.42)}
+@media (max-width:520px){
+  .album-facts div{flex-direction:column;gap:2px}
+  .album-facts dd{text-align:left}
+  .next-card{grid-template-columns:1fr;gap:14px}
+  .next-title{font-size:1.7rem}
+}
 .album-facts dd{margin:0;font-size:.9rem;text-align:right}
 .album-facts dd.isrc{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.04em}
 
@@ -434,6 +446,7 @@ section[id]{scroll-margin-top:84px}
 @media (min-width:880px){.duo{grid-template-columns:1.25fr .75fr}}
 .next-card{
   display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,34px);align-items:center;
+  min-width:0;
   padding:clamp(20px,3vw,30px);border:1px solid var(--line);border-radius:4px;
   background:
     radial-gradient(90% 120% at 0% 0%,rgba(255,0,122,.10) 0%,rgba(255,0,122,0) 60%),
@@ -491,7 +504,9 @@ section[id]{scroll-margin-top:84px}
 .facts dt{font-family:var(--display);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,246,250,.42);padding-top:3px}
 .facts dd{margin:0;font-size:.86rem;text-align:right}
 .label-panel{grid-template-columns:auto minmax(0,1fr);align-items:center;gap:16px}
-.label-panel .label-copy{display:grid;gap:6px}
+.label-panel .label-copy{display:grid;gap:6px;min-width:0}
+.label-panel .mark-plate{flex:0 0 auto}
+@media (max-width:560px){.label-panel{grid-template-columns:1fr;justify-items:start;gap:12px}}
 .label-panel p{font-size:.82rem;line-height:1.65;color:rgba(245,246,250,.6)}
 .channels{margin-top:18px;border-top:1px solid var(--hair);padding-top:22px}
 .ch-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
