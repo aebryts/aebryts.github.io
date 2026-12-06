@@ -468,7 +468,8 @@ section[id]{scroll-margin-top:84px}
     linear-gradient(180deg,#0F1017 0%,#0B0C12 100%);
 }
 .about-grid{display:grid;gap:18px}
-@media (min-width:900px){.about-grid{grid-template-columns:1.15fr .85fr}}
+.bio-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.bio-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .panel{
   background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:4px;
   padding:clamp(20px,3vw,28px);display:grid;gap:16px;align-content:start
@@ -480,12 +481,11 @@ section[id]{scroll-margin-top:84px}
 }
 .tab:hover{color:var(--text)}
 .tab[aria-pressed="true"]{background:var(--accent);color:#fff}
-.bio-card{grid-template-rows:auto auto 1fr;align-content:stretch}
-.bio-body{min-height:9em}
-.bio-text{font-size:clamp(.95rem,1.3vw,1.04rem);line-height:1.8;color:rgba(245,246,250,.82)}
-.bio-foot{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;align-self:end}
+.bio-body{min-height:7.5em}
+.bio-text{font-size:clamp(.95rem,1.3vw,1.04rem);line-height:1.8;color:rgba(245,246,250,.82);max-width:78ch}
 .bio-hint{font-size:.72rem;color:rgba(245,246,250,.4)}
 .about-side{display:grid;gap:18px;align-content:start}
+@media (min-width:760px){.about-side{grid-template-columns:1fr 1fr;align-items:stretch}}
 .facts{margin:0;border-top:1px solid var(--hair)}
 .facts div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid var(--hair)}
 .facts dt{font-family:var(--display);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,246,250,.42);padding-top:3px}
@@ -762,20 +762,23 @@ section[id]{scroll-margin-top:84px}
 
       <div class="about-grid">
         <div class="panel bio-card reveal">
-          <div class="bio-tabs" role="group" aria-label="Bio language">
-            <button class="tab" type="button" aria-pressed="true" data-lang="ko">KO</button>
-            <button class="tab" type="button" aria-pressed="false" data-lang="en">EN</button>
-            <button class="tab" type="button" aria-pressed="false" data-lang="jp">JP</button>
+          <div class="bio-head">
+            <p class="panel-k">Official bio</p>
+            <div class="bio-tools">
+              <div class="bio-tabs" role="group" aria-label="Bio language">
+                <button class="tab" type="button" aria-pressed="true" data-lang="ko">KO</button>
+                <button class="tab" type="button" aria-pressed="false" data-lang="en">EN</button>
+                <button class="tab" type="button" aria-pressed="false" data-lang="jp">JP</button>
+              </div>
+              <button class="btn btn--quiet btn--sm" type="button" id="copy-bio" data-label="Bio">Copy bio</button>
+            </div>
           </div>
           <div class="bio-body">
             <p class="bio-text" data-bio="ko" lang="ko">AEBRYTS는 거칠고 묵직한 록 사운드와 차갑고 투명한 일렉트로닉, 극단적인 두 결을 하나의 목소리로 아우르는 버추얼 아티스트입니다. 일본어 보컬을 중심으로 시네마틱한 사운드를 구축하며, 목소리·음악·비주얼 전반을 AI로 정교하게 연출해 하나의 입체적인 페르소나를 완성했습니다. 2026년 12월 1일, 레이블 Frostlune을 통해 데뷔 싱글 «Fallen»을 선보였습니다.</p>
             <p class="bio-text" data-bio="en" lang="en" hidden>AEBRYTS is a virtual artist who unites two contrasting sonic textures&mdash;raw, heavy rock and cold, crystalline electronics&mdash;under a single voice. Centered around Japanese vocals, AEBRYTS constructs a cinematic soundscape, meticulously shaping voice, music, and visuals through AI into one multidimensional persona. On December 1, 2026, AEBRYTS released their debut single, &ldquo;Fallen,&rdquo; via the label Frostlune.</p>
             <p class="bio-text" data-bio="jp" lang="ja" hidden>AEBRYTSは、荒々しく重厚なロックサウンドと冷たく透明感のあるエレクトロニックという対極の質感を、ひとつの歌声で結びつけるバーチャルアーティストです。日本語ボーカルを軸にシネマティックなサウンドを構築し、歌声・音楽・ビジュアルのすべてをAIで緻密に演出することで、ひとつの立体的なペルソナを完成させました。2026年12月1日、レーベル「Frostlune」よりデビューシングル「Fallen」をリリースしました。</p>
           </div>
-          <div class="bio-foot">
-            <button class="btn btn--quiet btn--sm" type="button" id="copy-bio" data-label="Bio">Copy bio</button>
-            <span class="bio-hint">선택한 언어의 바이오를 복사합니다.</span>
-          </div>
+          <p class="bio-hint">선택한 언어의 공식 바이오를 복사합니다. EN·JP는 프레스용 원문입니다.</p>
         </div>
 
         <div class="about-side">
