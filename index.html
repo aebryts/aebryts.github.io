@@ -449,6 +449,17 @@ section[id]{scroll-margin-top:84px}
     radial-gradient(90% 120% at 0% 0%,rgba(255,0,122,.10) 0%,rgba(255,0,122,0) 60%),
     linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.01));
 }
+.next-lead{display:flex;align-items:center;gap:clamp(14px,2.4vw,20px);min-width:0}
+.next-cover{flex:none;width:clamp(84px,15vw,132px);margin:0}
+.next-cover img{
+  display:block;width:100%;height:auto;aspect-ratio:1/1;border-radius:2px;background:#0B0C12;
+  outline:1px solid rgba(255,255,255,.12);outline-offset:-1px;
+  box-shadow:0 18px 34px -20px rgba(0,0,0,.85)
+}
+@media (min-width:880px){
+  .next-lead{flex-direction:column;align-items:flex-start;gap:14px}
+  .next-cover{width:clamp(118px,8.4vw,148px)}
+}
 .next-date{
   font-family:var(--serif);font-weight:300;line-height:.9;letter-spacing:.02em;
   font-size:clamp(2.6rem,6vw,3.9rem);
@@ -748,7 +759,12 @@ section[id]{scroll-margin-top:84px}
 
       <div class="duo">
         <article class="next-card reveal">
-          <p class="next-date">12.15<span>2026</span></p>
+          <div class="next-lead">
+            <figure class="next-cover">
+              <img src="assets/overwritten-cover.jpg" alt="«Overwritten» — second single cover artwork: a dark wave cutting through frosted ice, edged with a single magenta filament" width="1200" height="1200" loading="lazy" decoding="async" />
+            </figure>
+            <p class="next-date">12.15<span>2026</span></p>
+          </div>
           <div class="next-info">
             <p class="next-kicker mono" style="color:rgba(245,246,250,.42);font-size:.58rem;letter-spacing:.22em">Next release</p>
             <p class="next-title">&laquo;Overwritten&raquo;</p>
