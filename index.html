@@ -390,12 +390,6 @@ section[id]{scroll-margin-top:84px}
 .album-facts{margin:6px 0 0;border-top:1px solid var(--hair)}
 .album-facts div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--hair)}
 .album-facts dt{font-family:var(--display);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,246,250,.42)}
-@media (max-width:520px){
-  .album-facts div{flex-direction:column;gap:2px}
-  .album-facts dd{text-align:left}
-  .next-card{grid-template-columns:1fr;gap:14px}
-  .next-title{font-size:1.7rem}
-}
 .album-facts dd{margin:0;font-size:.9rem;text-align:right}
 .album-facts dd.isrc{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.04em}
 
@@ -571,6 +565,15 @@ section[id]{scroll-margin-top:84px}
   backdrop-filter:blur(8px)
 }
 .toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- narrow screens: last word ---------- */
+@media (max-width:520px){
+  .album-facts div{flex-direction:column;gap:2px}
+  .album-facts dd{text-align:left}
+  .next-card{grid-template-columns:1fr;gap:14px}
+  .next-date{font-size:3.1rem}
+  .next-title{font-size:1.7rem}
+}
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
