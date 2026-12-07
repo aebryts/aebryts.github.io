@@ -7,6 +7,7 @@ The public AEBRYTS site: **Hero → 01 Releases → 02 About → 03 Press & Cont
 - `index.html` — the whole site (styles and script are inline).
 - `release-draft.html` — the 2026.12.01 announcement draft, kept as a record.
 - `assets/fallen-cover-1200.jpg` — web copy of the «Fallen» cover (1200 px, from `assets/fallen-cover.png`).
+- `assets/ep01-still.jpg` — 1200×675 (16:9) still from the music drama EP.01, used in the `#ep01` card.
 - `assets/logos/…` — the official marks. The `*_Trimmed.svg` files are the same
   vectors with the viewBox cropped to the mark (`AEBRYTS_Horizontal`, `Frostlune`)
   so the wordmark is not lost inside the original canvas margins; the original
