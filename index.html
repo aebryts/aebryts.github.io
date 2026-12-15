@@ -288,9 +288,12 @@ p{margin:0}
 .hero-actions .btn--wire{padding:14px 18px;font-size:.72rem;letter-spacing:.14em}
 .hero-more{align-self:center;font-family:var(--display);font-size:.66rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:rgba(245,246,250,.52);border-bottom:1px solid rgba(245,246,250,.2);padding-bottom:2px;transition:color .3s var(--ease),border-color .3s var(--ease)}
 .hero-more:hover{color:var(--accent-text);border-color:var(--accent)}
-.hero-jp{margin-top:18px;font-size:.8rem;line-height:1.75;letter-spacing:.02em;color:rgba(245,246,250,.48);max-width:52ch}
-.hero-jp a{color:rgba(245,246,250,.78);border-bottom:1px solid rgba(245,246,250,.22);padding-bottom:1px;transition:color .3s var(--ease),border-color .3s var(--ease)}
-.hero-jp a:hover{color:var(--accent-text);border-color:var(--accent)}
+/* the Japanese line under the hero: the same record, for the JP visitors, with the two links they need */
+.jp-band{border-top:1px solid var(--hair);background:#0A0B10}
+.jp-band .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding-block:15px}
+.jp-band p{margin:0;font-size:.8rem;line-height:1.7;letter-spacing:.02em;color:rgba(245,246,250,.5)}
+.jp-band a{color:rgba(245,246,250,.8);border-bottom:1px solid rgba(245,246,250,.22);padding-bottom:1px;transition:color .3s var(--ease),border-color .3s var(--ease)}
+.jp-band a:hover{color:var(--accent-text);border-color:var(--accent)}
 
 /* cover + listen bar */
 .hero-art{display:grid;gap:16px;justify-items:end;width:min(100%,430px);justify-self:end}
@@ -700,11 +703,6 @@ section[id]{scroll-margin-top:84px}
             <a class="btn btn--wire" href="https://youtu.be/j_r_o1y2Xvg" target="_blank" rel="noopener">Watch MV</a>
             <a class="hero-more" href="#releases">Releases <span aria-hidden="true">&darr;</span></a>
           </div>
-
-          <p class="hero-jp reveal" lang="ja">上書きを拒んだ戦闘アンドロイドの記録 — 配信・MV公開中。
-            <a href="https://music.amazon.co.jp/tracks/B0HTYXW68X" target="_blank" rel="noopener">Amazon Music JP</a> ・
-            <a href="https://youtu.be/j_r_o1y2Xvg" target="_blank" rel="noopener">MV</a>
-          </p>
         </div>
 
         <div class="hero-art reveal">
@@ -736,6 +734,15 @@ section[id]{scroll-margin-top:84px}
       </div>
     </div>
   </section>
+
+  <div class="jp-band">
+    <div class="wrap">
+      <p lang="ja">上書きを拒んだ戦闘アンドロイドの記録 — 配信・MV公開中。
+        <a href="https://music.amazon.co.jp/tracks/B0HTYXW68X" target="_blank" rel="noopener">Amazon Music JP</a> ・
+        <a href="https://youtu.be/j_r_o1y2Xvg" target="_blank" rel="noopener">MV</a>
+      </p>
+    </div>
+  </div>
 
   <!-- ================= 01 RELEASES ================= -->
   <section class="section releases" id="releases">
