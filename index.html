@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>AEBRYTS — Virtual Artist · Frostlune</title>
-<meta name="description" content="AEBRYTS · Frostlune — Japanese-vocal virtual artist. Debut single «Fallen» out now (2026.12.01), second single «Overwritten» on 2026.12.15. Official channels, music drama EP.01, and press contact." />
+<meta name="description" content="AEBRYTS · Frostlune — Japanese-vocal virtual artist. Second single «Overwritten» out now (2026.12.15), with the music drama 《Even the End Needs Romance》 EP.02. Direct links, official channels, and press contact." />
 <link rel="canonical" href="https://aebryts.github.io/" />
 <meta name="theme-color" content="#07070B" />
 <meta name="color-scheme" content="dark" />
@@ -13,18 +13,18 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="AEBRYTS" />
 <meta property="og:title" content="AEBRYTS — Virtual Artist · Frostlune" />
-<meta property="og:description" content="Japanese-vocal virtual artist from Frostlune. Debut single «Fallen» out now, second single «Overwritten» on 2026.12.15." />
+<meta property="og:description" content="Japanese-vocal virtual artist from Frostlune. Second single «Overwritten» out now (2026.12.15), with the music drama 《Even the End Needs Romance》 EP.02." />
 <meta property="og:url" content="https://aebryts.github.io/" />
-<meta property="og:image" content="https://aebryts.github.io/assets/fallen-cover-1200.jpg" />
+<meta property="og:image" content="https://aebryts.github.io/assets/overwritten-cover.jpg" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="1200" />
-<meta property="og:image:alt" content="«Fallen» — the debut single cover by AEBRYTS" />
+<meta property="og:image:alt" content="«Overwritten» — the second single cover by AEBRYTS" />
 <meta property="og:locale" content="ko_KR" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="AEBRYTS — Virtual Artist · Frostlune" />
-<meta name="twitter:description" content="Japanese-vocal virtual artist from Frostlune. «Fallen» out now, «Overwritten» on 2026.12.15." />
-<meta name="twitter:image" content="https://aebryts.github.io/assets/fallen-cover-1200.jpg" />
+<meta name="twitter:description" content="Japanese-vocal virtual artist from Frostlune. «Overwritten» out now (2026.12.15), with the music drama 《Even the End Needs Romance》 EP.02." />
+<meta name="twitter:image" content="https://aebryts.github.io/assets/overwritten-cover.jpg" />
 
 <!-- Icons -->
 <link rel="icon" type="image/png" href="assets/logos/aebryts/AEBRYTS_Avatar_White_760.png" />
@@ -40,7 +40,7 @@
   "@type": "MusicGroup",
   "name": "AEBRYTS",
   "url": "https://aebryts.github.io/",
-  "image": "https://aebryts.github.io/assets/fallen-cover-1200.jpg",
+  "image": "https://aebryts.github.io/assets/overwritten-cover.jpg",
   "description": "AEBRYTS is a Japanese-vocal virtual artist who unites two contrasting sonic textures — raw, heavy rock and cold, crystalline electronics — under a single voice, shaping voice, music, and visuals end to end with AI.",
   "genre": ["Dark Symphonic Synthwave", "Electronic", "J-Rock"],
   "email": "aebryts2026@gmail.com",
@@ -52,14 +52,24 @@
     "https://www.instagram.com/aebryts/",
     "https://www.facebook.com/aebryts"
   ],
-  "track": {
-    "@type": "MusicRecording",
-    "name": "Fallen",
-    "datePublished": "2026-12-01",
-    "isrcCode": "QTAFC2668087",
-    "duration": "PT3M30S",
-    "byArtist": { "@type": "MusicGroup", "name": "AEBRYTS" }
-  }
+  "track": [
+    {
+      "@type": "MusicRecording",
+      "name": "Overwritten",
+      "datePublished": "2026-12-15",
+      "isrcCode": "QTAJD2667285",
+      "duration": "PT3M57S",
+      "byArtist": { "@type": "MusicGroup", "name": "AEBRYTS" }
+    },
+    {
+      "@type": "MusicRecording",
+      "name": "Fallen",
+      "datePublished": "2026-12-01",
+      "isrcCode": "QTAFC2668087",
+      "duration": "PT3M30S",
+      "byArtist": { "@type": "MusicGroup", "name": "AEBRYTS" }
+    }
+  ]
 }
 </script>
 
@@ -276,6 +286,11 @@ p{margin:0}
 .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(26px,4vh,38px)}
 /* the pair reads as one decision: keep both pills on the same line where there is room */
 .hero-actions .btn--wire{padding:14px 18px;font-size:.72rem;letter-spacing:.14em}
+.hero-more{align-self:center;font-family:var(--display);font-size:.66rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:rgba(245,246,250,.52);border-bottom:1px solid rgba(245,246,250,.2);padding-bottom:2px;transition:color .3s var(--ease),border-color .3s var(--ease)}
+.hero-more:hover{color:var(--accent-text);border-color:var(--accent)}
+.hero-jp{margin-top:18px;font-size:.8rem;line-height:1.75;letter-spacing:.02em;color:rgba(245,246,250,.48);max-width:52ch}
+.hero-jp a{color:rgba(245,246,250,.78);border-bottom:1px solid rgba(245,246,250,.22);padding-bottom:1px;transition:color .3s var(--ease),border-color .3s var(--ease)}
+.hero-jp a:hover{color:var(--accent-text);border-color:var(--accent)}
 
 /* cover + listen bar */
 .hero-art{display:grid;gap:16px;justify-items:end;width:min(100%,430px);justify-self:end}
@@ -367,7 +382,7 @@ p{margin:0}
    ============================================================ */
 .section{position:relative;padding:clamp(64px,10vh,120px) 0}
 section[id]{scroll-margin-top:84px}
-#ep01{scroll-margin-top:96px}
+#drama{scroll-margin-top:96px}
 .section + .section{border-top:1px solid var(--hair)}
 .section-head{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(18px,3vw,28px);margin-bottom:clamp(34px,5.6vw,60px)}
 .section-head h2{max-width:24ch;margin-top:18px}
@@ -402,6 +417,9 @@ section[id]{scroll-margin-top:84px}
 }
 .album-kind{font-family:var(--display);font-size:.72rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:rgba(245,246,250,.5)}
 .release-info > p.album-lead{max-width:46ch;font-size:.93rem;line-height:1.7;color:rgba(245,246,250,.66);font-weight:300}
+.release-info > p.album-jp{max-width:46ch;font-size:.8rem;line-height:1.75;color:rgba(245,246,250,.5)}
+.release-info > p.album-jp a{color:rgba(245,246,250,.8);border-bottom:1px solid rgba(245,246,250,.22);padding-bottom:1px;transition:color .3s var(--ease),border-color .3s var(--ease)}
+.release-info > p.album-jp a:hover{color:var(--accent-text);border-color:var(--accent)}
 .album-facts{margin:6px 0 0;border-top:1px solid var(--hair)}
 .album-facts div{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--hair)}
 .album-facts dt{font-family:var(--display);font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,246,250,.42)}
@@ -451,44 +469,49 @@ section[id]{scroll-margin-top:84px}
   overflow-wrap:break-word
 }
 
-/* next release + watch row */
+/* previous release + watch row */
 .duo{display:grid;gap:18px;margin-top:18px;grid-template-columns:minmax(0,1fr)}
 @media (min-width:880px){.duo{grid-template-columns:1.05fr .95fr}}
-/* with the drama card carrying a still, the next-release card fills its column top (cover) to bottom (date) */
-@media (min-width:880px){
-  .next-card{align-items:stretch}
-  .next-lead{justify-content:space-between;height:100%}
-  .next-info{align-content:center}
-}
-.next-card{
+/* the two drama episodes sit as a pair: same width, same height, EP.01 first */
+@media (min-width:760px){.drama-row{grid-template-columns:1fr 1fr}}
+.mini-card{
   display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,3vw,34px);align-items:center;
   min-width:0;
+  margin-top:18px;
   padding:clamp(20px,3vw,30px);border:1px solid var(--line);border-radius:4px;
   background:
     radial-gradient(90% 120% at 0% 0%,rgba(255,0,122,.10) 0%,rgba(255,0,122,0) 60%),
     linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.01));
 }
-.next-lead{display:flex;align-items:center;gap:clamp(14px,2.4vw,20px);min-width:0}
-.next-cover{flex:none;width:clamp(96px,15vw,132px);margin:0}
-.next-cover img{
+.mini-lead{display:flex;align-items:center;gap:clamp(14px,2.4vw,20px);min-width:0}
+.mini-cover{flex:none;width:clamp(96px,15vw,132px);margin:0}
+.mini-cover img{
   display:block;width:100%;height:auto;aspect-ratio:1/1;border-radius:2px;background:#0B0C12;
   outline:1px solid rgba(255,255,255,.12);outline-offset:-1px;
   box-shadow:0 18px 34px -20px rgba(0,0,0,.85)
 }
 @media (min-width:640px){
-  .next-lead{flex-direction:column;align-items:flex-start;gap:14px}
-  .next-cover{width:clamp(112px,8.4vw,148px)}
+  .mini-lead{flex-direction:column;align-items:flex-start;gap:14px}
+  .mini-cover{width:clamp(112px,8.4vw,148px)}
 }
-.next-date{
+/* the previous single alone on the row: cover and date, the facts, then the links to the right */
+.mini-card--wide{grid-template-columns:minmax(0,1fr);gap:clamp(16px,2.6vw,30px)}
+.mini-card--wide .mini-lead{flex-direction:row;align-items:center;gap:clamp(14px,2.4vw,20px)}
+.mini-card--wide .links{margin-top:0}
+@media (min-width:900px){
+  .mini-card--wide{grid-template-columns:auto minmax(0,1fr) auto;align-items:center}
+  .mini-card--wide .links{justify-content:flex-end;max-width:360px}
+}
+.mini-date{
   font-family:var(--serif);font-weight:300;line-height:.9;letter-spacing:.02em;
   font-size:clamp(2.6rem,6vw,3.9rem);
   background:linear-gradient(180deg,#FFFFFF 0%,#FF9BC4 70%,#FF007A 100%);
   -webkit-background-clip:text;background-clip:text;color:transparent;
 }
-.next-date span{display:block;font-family:var(--display);font-size:.58rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--accent-text);-webkit-text-fill-color:var(--accent-text);margin-top:8px}
-.next-info{display:grid;gap:8px;min-width:0}
-.next-title{font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:.06em;line-height:1.05}
-.next-note{font-size:.82rem;line-height:1.6;color:rgba(245,246,250,.55)}
+.mini-date span{display:block;font-family:var(--display);font-size:.58rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--accent-text);-webkit-text-fill-color:var(--accent-text);margin-top:8px}
+.mini-info{display:grid;gap:8px;min-width:0}
+.mini-title{font-family:var(--serif);font-weight:400;font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:.06em;line-height:1.05}
+.mini-note{font-size:.82rem;line-height:1.6;color:rgba(245,246,250,.55)}
 /* EP.01 — the still gives the drama a face, the hook gives it a reason to click */
 .watch-card{
   display:flex;flex-direction:column;min-height:100%;overflow:hidden;
@@ -605,6 +628,9 @@ section[id]{scroll-margin-top:84px}
 /* ---------- footer ---------- */
 .footer{background:#040407;border-top:1px solid var(--hair);padding:clamp(32px,5vw,52px) 0}
 .footer-in{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.footer-channels{display:flex;flex-wrap:wrap;gap:10px 24px;padding-bottom:20px;margin-bottom:20px;border-bottom:1px solid var(--hair)}
+.footer-channels a{font-family:var(--display);font-size:.66rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:rgba(245,246,250,.5);transition:color .3s var(--ease)}
+.footer-channels a:hover{color:var(--accent-text)}
 .footer p{font-size:.73rem;line-height:1.7;color:rgba(245,246,250,.38);max-width:56ch}
 .footer-links{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
 .footer-links a{font-size:.73rem;color:rgba(245,246,250,.45);transition:color .3s var(--ease)}
@@ -625,9 +651,9 @@ section[id]{scroll-margin-top:84px}
 @media (max-width:520px){
   .album-facts div{flex-direction:column;gap:2px}
   .album-facts dd{text-align:left}
-  .next-card{grid-template-columns:1fr;gap:14px}
-  .next-date{font-size:3.1rem}
-  .next-title{font-size:1.7rem}
+  .mini-card{grid-template-columns:1fr;gap:14px}
+  .mini-date{font-size:3.1rem}
+  .mini-title{font-size:1.7rem}
 }
 </style>
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
@@ -643,7 +669,7 @@ section[id]{scroll-margin-top:84px}
     <nav class="nav-links" aria-label="Sections">
       <a href="#releases"><span class="nav-wide">Releases</span><span class="nav-narrow">Music</span></a>
       <a class="nav-about" href="#about">About</a>
-      <a href="#ep01">Watch</a>
+      <a href="#drama">Watch</a>
       <a class="nav-cta" href="#press">Press</a>
     </nav>
   </div>
@@ -668,26 +694,32 @@ section[id]{scroll-margin-top:84px}
           <p class="hero-sub reveal">A Japanese-vocal virtual artist from Frostlune &mdash; raw rock and cold electronics in one persona, with voice, music, and visuals directed end to end with AI.</p>
 
           <div class="hero-actions reveal">
-            <a class="btn btn--solid" href="https://open.spotify.com/album/3MJ5DYQ88ff7FQ48ArTDWQ" target="_blank" rel="noopener">
-              <span class="ico-play" aria-hidden="true"></span> Listen to &laquo;Fallen&raquo;
+            <a class="btn btn--solid" href="https://www.youtube.com/watch?v=8zwNEDZJls8" target="_blank" rel="noopener">
+              <span class="ico-play" aria-hidden="true"></span> Listen to &laquo;Overwritten&raquo;
             </a>
-            <a class="btn btn--wire" href="https://distrokid.com/hyperfollow/aebryts/overwritten" target="_blank" rel="noopener">Pre-save &laquo;Overwritten&raquo; <span class="arw" aria-hidden="true">&#8599;</span></a>
+            <a class="btn btn--wire" href="https://youtu.be/j_r_o1y2Xvg" target="_blank" rel="noopener">Watch MV</a>
+            <a class="hero-more" href="#releases">Releases <span aria-hidden="true">&darr;</span></a>
           </div>
+
+          <p class="hero-jp reveal" lang="ja">上書きを拒んだ戦闘アンドロイドの記録 — 配信・MV公開中。
+            <a href="https://music.amazon.co.jp/tracks/B0HTYXW68X" target="_blank" rel="noopener">Amazon Music JP</a> ・
+            <a href="https://youtu.be/j_r_o1y2Xvg" target="_blank" rel="noopener">MV</a>
+          </p>
         </div>
 
         <div class="hero-art reveal">
           <figure class="hero-cover">
-            <img src="assets/fallen-cover-1200.jpg" alt="«Fallen» — the debut single cover: a break in the clouds over a dark horizon" width="1200" height="1200" />
-            <figcaption><span>Debut single</span><span>2026.12.01</span></figcaption>
+            <img src="assets/overwritten-cover.jpg" alt="«Overwritten» — the second single cover: a dark wave cutting through frosted ice, edged with a single magenta filament" width="1200" height="1200" />
+            <figcaption><span>2nd single</span><span>2026.12.15</span></figcaption>
           </figure>
 
-          <a class="listen" href="https://www.youtube.com/watch?v=5e8NqyHDkO4" target="_blank" rel="noopener">
+          <a class="listen" href="https://youtu.be/j_r_o1y2Xvg" target="_blank" rel="noopener">
             <span class="listen-btn" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
             </span>
             <span class="listen-main">
-              <span class="listen-title">Fallen &mdash; Official music video</span>
-              <span class="listen-meta">YouTube &middot; 3:35</span>
+              <span class="listen-title">Overwritten &mdash; Official music video</span>
+              <span class="listen-meta">YouTube &middot; 4:01</span>
             </span>
             <span class="listen-arw" aria-hidden="true">&#8599;</span>
           </a>
@@ -711,41 +743,102 @@ section[id]{scroll-margin-top:84px}
       <div class="section-head reveal">
         <div>
           <p class="kicker"><span class="num">01</span> Releases</p>
-          <h2>Fallen is out. Overwritten is next.</h2>
+          <h2>Overwritten is out now.</h2>
         </div>
-        <p class="lede">The debut single is on every store now, and the second single arrives December 15, 2026 &mdash; both on Frostlune.</p>
+        <p class="lede">The second single arrived on December 15, 2026, the same night the full episode of the music drama went live. Both singles are on Frostlune, and every link here plays straight from the source.</p>
       </div>
 
       <article class="release-card reveal">
         <figure class="album-cover">
-          <img src="assets/fallen-cover-1200.jpg" alt="«Fallen» — debut single cover" width="1200" height="1200" loading="lazy" />
+          <img src="assets/overwritten-cover.jpg" alt="«Overwritten» — second single cover: a dark wave cutting through frosted ice, edged with a single magenta filament" width="1200" height="1200" loading="lazy" />
         </figure>
         <div class="release-info">
           <div class="release-meta">
-            <span>Frostlune &middot; 2026.12.01</span>
+            <span>Frostlune &middot; 2026.12.15</span>
             <span class="pill"><span class="pdot" aria-hidden="true"></span>Out now</span>
           </div>
-          <p class="album-title">&laquo;Fallen&raquo;</p>
-          <p class="album-kind">Debut single &middot; Japanese vocal &middot; 3:30</p>
-          <p class="album-lead">A break in the clouds: heavy rock guitars and crystalline electronics under a Japanese vocal, written for the moment someone decides to stand up again.</p>
+          <p class="album-title">&laquo;Overwritten&raquo;</p>
+          <p class="album-kind">2nd single &middot; Japanese vocal &middot; 3:57</p>
+          <p class="album-lead">The song behind &#12298;Even the End Needs Romance&#12299; EP.02: a combat android logs &ldquo;かわいい&rdquo; 128 times and chooses not to be overwritten. A progressive-house pulse under a Japanese vocal, with rock at the edge.</p>
+          <p class="album-jp" lang="ja">上書きを拒んだ戦闘アンドロイドの記録 — 配信・MV公開中。
+            <a href="https://music.amazon.co.jp/tracks/B0HTYXW68X" target="_blank" rel="noopener">Amazon Music JP</a> ・
+            <a href="https://youtu.be/j_r_o1y2Xvg" target="_blank" rel="noopener">MV</a>
+          </p>
           <dl class="album-facts">
-            <div><dt>Genre</dt><dd>Dark Symphonic Synthwave &middot; Electronic &middot; J-Pop</dd></div>
-            <div><dt>Tempo / Length</dt><dd>148 BPM &middot; 03:30</dd></div>
-            <div><dt>ISRC</dt><dd class="isrc">QTAFC2668087</dd></div>
+            <div><dt>Genre</dt><dd>Electronic (Progressive House) &middot; Rock</dd></div>
+            <div><dt>Length</dt><dd>03:57</dd></div>
+            <div><dt>ISRC</dt><dd class="isrc">QTAJD2667285</dd></div>
             <div><dt>Credits</dt><dd>Music &amp; lyrics by Frostlune</dd></div>
             <div><dt>AI persona</dt><dd>AEBRYTS &middot; all audio</dd></div>
           </dl>
           <div class="links">
-            <a class="link-btn primary" href="https://open.spotify.com/album/3MJ5DYQ88ff7FQ48ArTDWQ" target="_blank" rel="noopener">Spotify</a>
-            <a class="link-btn" href="https://music.youtube.com/playlist?list=OLAK5uy_l9TJq5RjPqpzIYkXALsz3PeOF6jKFKZwY" target="_blank" rel="noopener">YouTube Music</a>
-            <a class="link-btn" href="https://www.youtube.com/watch?v=5e8NqyHDkO4" target="_blank" rel="noopener">Music video</a>
+            <a class="link-btn primary" href="https://www.youtube.com/watch?v=8zwNEDZJls8" target="_blank" rel="noopener">YouTube</a>
+            <a class="link-btn" href="https://music.youtube.com/watch?v=8zwNEDZJls8" target="_blank" rel="noopener">YouTube Music</a>
+            <a class="link-btn" href="https://open.spotify.com/track/0VBQhvqkxulP9etWnetl0L" target="_blank" rel="noopener">Spotify</a>
+            <a class="link-btn" href="https://music.amazon.co.jp/tracks/B0HTYXW68X" target="_blank" rel="noopener">Amazon Music JP</a>
           </div>
           <div class="sub-links">
-            <a href="https://www.youtube.com/watch?v=yAvWgHB-0WM" target="_blank" rel="noopener">Official audio</a>
-            <a href="https://distrokid.com/hyperfollow/aebryts/fallen" target="_blank" rel="noopener">HyperFollow</a>
-            <a href="https://suno.com/song/4e28d961-f0b9-4d78-bfaa-81ced3ee4f10" target="_blank" rel="noopener">Suno 원곡</a>
-            <a href="https://distrokid.com/lyrics/track/?id=E07DC297-CD97-4F12-848A4F6987CC0A39,1" target="_blank" rel="noopener">DistroKid lyrics</a>
+            <a href="https://youtu.be/j_r_o1y2Xvg" target="_blank" rel="noopener">Official MV</a>
+            <a href="https://www.youtube.com/watch?v=rmgiiP6k7Ck" target="_blank" rel="noopener">EP.02 Full drama</a>
           </div>
+        </div>
+      </article>
+
+      <div class="duo drama-row" id="drama">
+        <article class="watch-card reveal">
+          <figure class="watch-still">
+            <img src="assets/ep02-still.jpg" alt="«Even the End Needs Romance» EP.02 poster — Mira beside the engineer, a red flare in her right eye, the episode title over a red-lit corridor" width="1280" height="720" loading="lazy" decoding="async" />
+            <figcaption class="watch-tag">EP.02 &middot; New episode</figcaption>
+          </figure>
+          <div class="watch-body">
+            <p class="watch-k">Even the End Needs Romance</p>
+            <p class="watch-hook">「かわいい」128回。その記録は、エラーか、感情か。</p>
+            <p class="watch-hook-en">128 logs of &ldquo;cute&rdquo; &mdash; an error, or a feeling?</p>
+            <p class="watch-title">EP.02 &mdash; False Positive</p>
+            <p class="watch-meta">YouTube &middot; 12:19 &middot; Full episode</p>
+          </div>
+          <div class="watch-links">
+            <a class="link-btn primary" href="https://www.youtube.com/watch?v=rmgiiP6k7Ck" target="_blank" rel="noopener">Watch EP.02 <span aria-hidden="true">&#8599;</span></a>
+            <a class="link-btn" href="https://youtu.be/j_r_o1y2Xvg" target="_blank" rel="noopener">MV &middot; &laquo;Overwritten&raquo;</a>
+          </div>
+        </article>
+
+        <article class="watch-card reveal">
+          <figure class="watch-still">
+            <img src="assets/ep01-still.jpg" alt="«Even the End Needs Romance» EP.01 still — Mira smiling up at the engineer, the red evening sky behind her" width="1200" height="675" loading="lazy" decoding="async" />
+            <figcaption class="watch-tag">EP.01 &middot; Music drama</figcaption>
+          </figure>
+          <div class="watch-body">
+            <p class="watch-k">Even the End Needs Romance</p>
+            <p class="watch-hook">미라는 왜 그 사람 앞에서만 자꾸 고장 날까?</p>
+            <p class="watch-hook-en">Why does Mira only break down in front of that one engineer?</p>
+            <p class="watch-title">EP.01 &mdash; &laquo;회피 응답&raquo;</p>
+            <p class="watch-meta">YouTube &middot; 5:13 &middot; Short film</p>
+          </div>
+          <div class="watch-links">
+            <a class="link-btn primary" href="https://youtu.be/TcMka9tsxGM" target="_blank" rel="noopener">Watch EP.01 <span aria-hidden="true">&#8599;</span></a>
+            <a class="link-btn" href="https://www.youtube.com/watch?v=5e8NqyHDkO4" target="_blank" rel="noopener">Official MV &middot; &laquo;Fallen&raquo;</a>
+          </div>
+        </article>
+      </div>
+
+      <article class="mini-card mini-card--wide reveal">
+        <div class="mini-lead">
+          <figure class="mini-cover">
+            <img src="assets/fallen-cover-1200.jpg" alt="«Fallen» — debut single cover: a break in the clouds over a dark horizon" width="1200" height="1200" loading="lazy" decoding="async" />
+          </figure>
+          <p class="mini-date">12.01<span>2026</span></p>
+        </div>
+        <div class="mini-info">
+          <p class="mini-kicker mono" style="color:rgba(245,246,250,.42);font-size:.58rem;letter-spacing:.22em">Previous release &middot; Debut single</p>
+          <p class="mini-title">&laquo;Fallen&raquo;</p>
+          <p class="mini-note">Dark symphonic synthwave &middot; Japanese vocal &middot; 3:30</p>
+        </div>
+        <div class="links">
+          <a class="link-btn primary" href="https://open.spotify.com/album/3MJ5DYQ88ff7FQ48ArTDWQ" target="_blank" rel="noopener">Spotify</a>
+          <a class="link-btn" href="https://music.youtube.com/playlist?list=OLAK5uy_l9TJq5RjPqpzIYkXALsz3PeOF6jKFKZwY" target="_blank" rel="noopener">YouTube Music</a>
+          <a class="link-btn" href="https://www.youtube.com/watch?v=5e8NqyHDkO4" target="_blank" rel="noopener">Music video</a>
+          <a class="link-btn" href="https://www.youtube.com/watch?v=yAvWgHB-0WM" target="_blank" rel="noopener">Official audio</a>
         </div>
       </article>
 
@@ -799,43 +892,6 @@ section[id]{scroll-margin-top:84px}
 この世界で、ただ君と</div>
         </div>
       </details>
-
-      <div class="duo">
-        <article class="next-card reveal">
-          <div class="next-lead">
-            <figure class="next-cover">
-              <img src="assets/overwritten-cover.jpg" alt="«Overwritten» — second single cover artwork: a dark wave cutting through frosted ice, edged with a single magenta filament" width="1200" height="1200" loading="lazy" decoding="async" />
-            </figure>
-            <p class="next-date">12.15<span>2026</span></p>
-          </div>
-          <div class="next-info">
-            <p class="next-kicker mono" style="color:rgba(245,246,250,.42);font-size:.58rem;letter-spacing:.22em">Next release</p>
-            <p class="next-title">&laquo;Overwritten&raquo;</p>
-            <p class="next-note">Electronic (Progressive House) &middot; Rock &middot; Japanese vocal &middot; 3:57</p>
-            <div class="links" style="margin-top:4px">
-              <a class="link-btn" href="https://distrokid.com/hyperfollow/aebryts/overwritten" target="_blank" rel="noopener">Pre-save &middot; HyperFollow <span aria-hidden="true">&#8599;</span></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="watch-card reveal" id="ep01">
-          <figure class="watch-still">
-            <img src="assets/ep01-still.jpg" alt="«Even the End Needs Romance» EP.01 still — Mira smiling up at the engineer, the red evening sky behind her" width="1200" height="675" loading="lazy" decoding="async" />
-            <figcaption class="watch-tag">EP.01 &middot; Music drama</figcaption>
-          </figure>
-          <div class="watch-body">
-            <p class="watch-k">Even the End Needs Romance</p>
-            <p class="watch-hook">미라는 왜 그 사람 앞에서만 자꾸 고장 날까?</p>
-            <p class="watch-hook-en">Why does Mira only break down in front of that one engineer?</p>
-            <p class="watch-title">EP.01 &mdash; &laquo;회피 응답&raquo;</p>
-            <p class="watch-meta">YouTube &middot; 5:13 &middot; Short film</p>
-          </div>
-          <div class="watch-links">
-            <a class="link-btn primary" href="https://youtu.be/TcMka9tsxGM" target="_blank" rel="noopener">Watch EP.01 <span aria-hidden="true">&#8599;</span></a>
-            <a class="link-btn" href="https://www.youtube.com/watch?v=5e8NqyHDkO4" target="_blank" rel="noopener">Official MV &middot; &laquo;Fallen&raquo;</a>
-          </div>
-        </article>
-      </div>
     </div>
   </section>
 
@@ -864,9 +920,9 @@ section[id]{scroll-margin-top:84px}
             </div>
           </div>
           <div class="bio-body">
-            <p class="bio-text" data-bio="ko" lang="ko">AEBRYTS는 거칠고 묵직한 록 사운드와 차갑고 투명한 일렉트로닉, 극단적인 두 결을 하나의 목소리로 아우르는 버추얼 아티스트입니다. 일본어 보컬을 중심으로 시네마틱한 사운드를 구축하며, 목소리·음악·비주얼 전반을 AI로 정교하게 연출해 하나의 입체적인 페르소나를 완성했습니다. 2026년 12월 1일, 레이블 Frostlune을 통해 데뷔 싱글 «Fallen»을 선보였습니다.</p>
-            <p class="bio-text" data-bio="en" lang="en" hidden>AEBRYTS is a virtual artist who unites two contrasting sonic textures&mdash;raw, heavy rock and cold, crystalline electronics&mdash;under a single voice. Centered around Japanese vocals, AEBRYTS constructs a cinematic soundscape, meticulously shaping voice, music, and visuals through AI into one multidimensional persona. On December 1, 2026, AEBRYTS released their debut single, &ldquo;Fallen,&rdquo; via the label Frostlune.</p>
-            <p class="bio-text" data-bio="jp" lang="ja" hidden>AEBRYTSは、荒々しく重厚なロックサウンドと冷たく透明感のあるエレクトロニックという対極の質感を、ひとつの歌声で結びつけるバーチャルアーティストです。日本語ボーカルを軸にシネマティックなサウンドを構築し、歌声・音楽・ビジュアルのすべてをAIで緻密に演出することで、ひとつの立体的なペルソナを完成させました。2026年12月1日、レーベル「Frostlune」よりデビューシングル「Fallen」をリリースしました。</p>
+            <p class="bio-text" data-bio="ko" lang="ko">AEBRYTS는 거칠고 묵직한 록 사운드와 차갑고 투명한 일렉트로닉, 극단적인 두 결을 하나의 목소리로 아우르는 버추얼 아티스트입니다. 일본어 보컬을 중심으로 시네마틱한 사운드를 구축하며, 목소리·음악·비주얼 전반을 AI로 정교하게 연출해 하나의 입체적인 페르소나를 완성했습니다. 2026년 12월 1일, 레이블 Frostlune을 통해 데뷔 싱글 «Fallen»을 선보였고, 12월 15일에는 두 번째 싱글 «Overwritten»과 뮤직드라마 《종말에도 로맨스는 필요해》 EP.02를 함께 공개했습니다.</p>
+            <p class="bio-text" data-bio="en" lang="en" hidden>AEBRYTS is a virtual artist who unites two contrasting sonic textures&mdash;raw, heavy rock and cold, crystalline electronics&mdash;under a single voice. Centered around Japanese vocals, AEBRYTS constructs a cinematic soundscape, meticulously shaping voice, music, and visuals through AI into one multidimensional persona. On December 1, 2026, AEBRYTS released their debut single, &ldquo;Fallen,&rdquo; via the label Frostlune; the second single, &ldquo;Overwritten,&rdquo; followed on December 15, 2026, alongside EP.02 of the music drama 《Even the End Needs Romance》.</p>
+            <p class="bio-text" data-bio="jp" lang="ja" hidden>AEBRYTSは、荒々しく重厚なロックサウンドと冷たく透明感のあるエレクトロニックという対極の質感を、ひとつの歌声で結びつけるバーチャルアーティストです。日本語ボーカルを軸にシネマティックなサウンドを構築し、歌声・音楽・ビジュアルのすべてをAIで緻密に演出することで、ひとつの立体的なペルソナを完成させました。2026年12月1日、レーベル「Frostlune」よりデビューシングル「Fallen」をリリースし、12月15日にはセカンドシングル「Overwritten」とミュージックドラマ《Even the End Needs Romance》EP.02を同時に発表しました。</p>
           </div>
           <p class="bio-hint">선택한 언어의 공식 바이오를 복사합니다. EN·JP는 프레스용 원문입니다.</p>
         </div>
@@ -879,6 +935,7 @@ section[id]{scroll-margin-top:84px}
               <div><dt>Type</dt><dd>Virtual artist &middot; AI persona</dd></div>
               <div><dt>Label</dt><dd>Frostlune</dd></div>
               <div><dt>Debut</dt><dd>2026.12.01 &middot; &laquo;Fallen&raquo;</dd></div>
+              <div><dt>Latest</dt><dd>2026.12.15 &middot; &laquo;Overwritten&raquo;</dd></div>
               <div><dt>Vocal</dt><dd>Japanese</dd></div>
               <div><dt>Genre</dt><dd>Dark symphonic synthwave</dd></div>
             </dl>
@@ -895,14 +952,15 @@ section[id]{scroll-margin-top:84px}
       </div>
 
       <div class="channels reveal">
-        <p class="panel-k">Channels</p>
+        <p class="panel-k">Official channels</p>
         <div class="ch-row">
-          <a class="ch" href="https://open.spotify.com/artist/30TfvZJQyioUApX40Y3LwP" target="_blank" rel="noopener"><span class="ch-k">Spotify</span> AEBRYTS</a>
           <a class="ch" href="https://www.youtube.com/@AEBRYTS" target="_blank" rel="noopener"><span class="ch-k">YouTube</span> @AEBRYTS</a>
           <a class="ch" href="https://music.youtube.com/channel/UCfVwrhvPkKxDGfvqEjaLTzw" target="_blank" rel="noopener"><span class="ch-k">YouTube Music</span> AEBRYTS</a>
+          <a class="ch" href="https://open.spotify.com/artist/30TfvZJQyioUApX40Y3LwP" target="_blank" rel="noopener"><span class="ch-k">Spotify</span> AEBRYTS</a>
+          <a class="ch" href="https://music.amazon.co.jp/tracks/B0HTYXW68X" target="_blank" rel="noopener"><span class="ch-k">Amazon Music JP</span> &laquo;Overwritten&raquo;</a>
+          <a class="ch" href="https://x.com/AEBRYTS_artist" target="_blank" rel="noopener"><span class="ch-k">X</span> @AEBRYTS_artist</a>
           <a class="ch" href="https://www.instagram.com/aebryts/" target="_blank" rel="noopener"><span class="ch-k">Instagram</span> @aebryts</a>
           <a class="ch" href="https://www.instagram.com/frostlune.aebryts/" target="_blank" rel="noopener"><span class="ch-k">Instagram</span> @frostlune.aebryts</a>
-          <a class="ch" href="https://x.com/AEBRYTS_artist" target="_blank" rel="noopener"><span class="ch-k">X</span> @AEBRYTS_artist</a>
           <a class="ch" href="https://www.facebook.com/aebryts" target="_blank" rel="noopener"><span class="ch-k">Facebook</span> /aebryts</a>
         </div>
       </div>
@@ -935,7 +993,7 @@ section[id]{scroll-margin-top:84px}
           <p class="press-lead">Artist bio, cover artwork, and official logos.</p>
           <p class="press-note">Press kit &amp; high-res assets available upon request.</p>
           <div class="press-actions">
-            <button class="btn btn--quiet" type="button" data-copy-text="AEBRYTS is a virtual artist who unites two contrasting sonic textures—raw, heavy rock and cold, crystalline electronics—under a single voice. Centered around Japanese vocals, AEBRYTS constructs a cinematic soundscape, meticulously shaping voice, music, and visuals through AI into one multidimensional persona. On December 1, 2026, AEBRYTS released their debut single, &quot;Fallen,&quot; via the label Frostlune." data-label="English bio">Copy English Bio</button>
+            <button class="btn btn--quiet" type="button" data-copy-text="AEBRYTS is a virtual artist who unites two contrasting sonic textures—raw, heavy rock and cold, crystalline electronics—under a single voice. Centered around Japanese vocals, AEBRYTS constructs a cinematic soundscape, meticulously shaping voice, music, and visuals through AI into one multidimensional persona. On December 1, 2026, AEBRYTS released their debut single, &quot;Fallen,&quot; via the label Frostlune; the second single, &quot;Overwritten,&quot; followed on December 15, 2026, alongside EP.02 of the music drama 《Even the End Needs Romance》." data-label="English bio">Copy English Bio</button>
             <a class="btn btn--solid" href="mailto:aebryts2026@gmail.com?subject=Press%20kit%20request%20%E2%80%94%20AEBRYTS">Request press kit</a>
           </div>
         </div>
@@ -963,11 +1021,22 @@ section[id]{scroll-margin-top:84px}
 </main>
 
 <footer class="footer">
-  <div class="wrap footer-in">
-    <p>&copy; <span id="yr">2026</span> Frostlune. AEBRYTS, its wordmark and artwork are property of the label. &middot; Updated 2026.12.08</p>
-    <div class="footer-links">
-      <a href="mailto:aebryts2026@gmail.com">aebryts2026@gmail.com</a>
-      <a class="to-top" href="#top">Back to top &uarr;</a>
+  <div class="wrap">
+    <nav class="footer-channels" aria-label="Official channels">
+      <a href="https://www.youtube.com/@AEBRYTS" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://music.youtube.com/channel/UCfVwrhvPkKxDGfvqEjaLTzw" target="_blank" rel="noopener">YouTube Music</a>
+      <a href="https://open.spotify.com/artist/30TfvZJQyioUApX40Y3LwP" target="_blank" rel="noopener">Spotify</a>
+      <a href="https://music.amazon.co.jp/tracks/B0HTYXW68X" target="_blank" rel="noopener">Amazon Music JP</a>
+      <a href="https://x.com/AEBRYTS_artist" target="_blank" rel="noopener">X</a>
+      <a href="https://www.instagram.com/aebryts/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/aebryts" target="_blank" rel="noopener">Facebook</a>
+    </nav>
+    <div class="footer-in">
+      <p>&copy; <span id="yr">2026</span> Frostlune. AEBRYTS, its wordmark and artwork are property of the label. &middot; Updated 2026.12.15</p>
+      <div class="footer-links">
+        <a href="mailto:aebryts2026@gmail.com">aebryts2026@gmail.com</a>
+        <a class="to-top" href="#top">Back to top &uarr;</a>
+      </div>
     </div>
   </div>
 </footer>
